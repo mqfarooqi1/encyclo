@@ -16,8 +16,8 @@ Nothing here touches the network.
 from __future__ import annotations
 
 import contextlib
+import errno
 import logging
-import socket
 import sys
 import threading
 import time
@@ -41,21 +41,6 @@ BANNER = r"""
 """
 
 
-def _free_port(host: str, preferred: int) -> int:
-    """Return `preferred` if it is free, otherwise any free port.
-
-    A second copy of the app, or anything else already on 8000, must not make
-    the application fail to start with a stack trace.
-    """
-    for candidate in (preferred, 0):
-        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
-            probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-            try:
-                probe.bind((host, candidate))
-            except OSError:
-                continue
-            return probe.getsockname()[1]
-    raise SystemExit("No free port available on 127.0.0.1")
 
 
 def _needs_build(config: Config) -> bool:
@@ -120,6 +105,8 @@ def _serve(config: Config, host: str, port: int) -> WSGIServer:
 
     class ThreadingWSGIServer(ThreadingMixIn, WSGIServer):
         daemon_threads = True
+        # Winsock allows SO_REUSEADDR to bind over a listening socket.
+        allow_reuse_address = sys.platform != "win32"
 
     class QuietHandler(WSGIRequestHandler):
         def log_message(self, fmt: str, *args: object) -> None:
@@ -157,17 +144,20 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     host = config.host
-    port = _free_port(host, config.port)
-    url = f"http://{host}:{port}"
-
     try:
-        server = _serve(config, host, port)
+        try:
+            server = _serve(config, host, config.port)
+        except OSError as exc:
+            if config.port == 0 or exc.errno != errno.EADDRINUSE:
+                raise
+            server = _serve(config, host, 0)
     except Exception as exc:
         log.exception("could not start the server")
         print(f"\n  Could not start the server: {exc}\n", flush=True)
         _wait_for_exit()
         return 1
 
+    url = f"http://{host}:{server.server_port}"
     count = Database(config.content_db, config.user_db).scalar(
         "SELECT COUNT(*) AS n FROM article WHERE status='published'"
     )
