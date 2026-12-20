@@ -1,10 +1,15 @@
 import { el, hashString } from './dom.js';
+import { mathsPractice } from './maths-practice.js';
 
 const SUBJECTS = {
   science: { name: 'Science', icon: '🔍', description: 'Observe, predict and test your ideas.' },
   maths: { name: 'Maths', icon: '📐', description: 'Find patterns and explain your solutions.' },
   english: { name: 'English', icon: '✏️', description: 'Read for clues and write for real readers.' },
   hass: { name: 'Humanities', icon: '🗺️', description: 'Investigate places, people and their stories.' },
+  technology: { name: 'Technologies', icon: '⚙️', description: 'Write instructions, test designs and use data.' },
+  arts: { name: 'The Arts', icon: '🎨', description: 'Make and interpret pictures, stories and rhythms.' },
+  health: { name: 'Health & PE', icon: '🤝', description: 'Explore teamwork, movement and ways to support others.' },
+  languages: { name: 'Languages', icon: '💬', description: 'Explore how people communicate across languages.' },
   thinking: { name: 'Thinking challenges', icon: '💡', description: 'Make, puzzle and try a different approach.' },
 };
 
@@ -15,9 +20,14 @@ const SOURCES = {
   maths: `${SOURCE_BASE}mathematics/`,
   english: `${SOURCE_BASE}english/`,
   hass: `${SOURCE_BASE}humanities-and-social-sciences/`,
+  technology: `${SOURCE_BASE}technologies/`,
+  arts: `${SOURCE_BASE}the-arts/`,
+  health: `${SOURCE_BASE}health-and-physical-education/`,
+  languages: `${SOURCE_BASE}languages/`,
 };
 const url = (year, slug) => `#/curriculum/${year}${slug ? `/${slug}` : ''}`;
 const cache = new Map();
+const filters = new Map();
 
 async function loadLessons(year) {
   if (!cache.has(year)) {
@@ -74,6 +84,52 @@ function yearNavigation(active) {
     }, `Year ${year}`)));
 }
 
+function lessonCatalogue(year, lessons, completed) {
+  const saved = filters.get(year);
+  const search = el('input', { type: 'search', id: 'lesson-search', placeholder: 'Fractions, shadows, stories…' });
+  const subject = el('select', { id: 'lesson-subject' }, el('option', { value: '' }, 'All lessons'),
+    el('option', { value: 'projects' }, 'Hands-on projects'),
+    Object.entries(SUBJECTS).map(([key, value]) => el('option', { value: key }, value.name)));
+  search.value = saved?.query ?? '';
+  subject.value = saved?.subject ?? '';
+  const results = el('div', { class: 'curriculum-results' });
+  const count = el('p', { class: 'curriculum-result-count', role: 'status' });
+
+  function update() {
+    filters.set(year, { query: search.value, subject: subject.value });
+    const words = search.value.trim().toLocaleLowerCase('en-AU').split(/\s+/).filter(Boolean);
+    const matched = lessons.filter((lesson) => {
+      if (subject.value === 'projects' ? !lesson.steps : subject.value && subject.value !== lesson.subject) return false;
+      const text = [lesson.title, lesson.learn, lesson.question, lesson.activity, lesson.code, SUBJECTS[lesson.subject].name]
+        .join(' ').toLocaleLowerCase('en-AU');
+      return words.every((word) => text.includes(word));
+    });
+    count.textContent = `${matched.length} ${matched.length === 1 ? 'lesson' : 'lessons'}`;
+    const sections = Object.entries(SUBJECTS).map(([key, subjectInfo]) => {
+      const group = matched.filter((lesson) => lesson.subject === key);
+      if (!group.length) return null;
+      return el('section', { class: 'curriculum-group' },
+        el('h2', {}, el('span', { 'aria-hidden': 'true' }, subjectInfo.icon), subjectInfo.name),
+        el('p', {}, subjectInfo.description),
+        el('ul', { class: 'curriculum-cards' }, group.map((lesson) =>
+          el('li', {}, el('a', { href: url(year, lesson.id) },
+            el('strong', {}, lesson.title),
+            completed.has(lesson.id) ? el('span', {}, '✓ Check completed')
+              : lesson.steps && el('span', {}, 'Hands-on project'))))));
+    }).filter(Boolean);
+    results.replaceChildren(...sections);
+    if (!sections.length) results.append(el('p', {}, 'No lessons match. Try a different word or subject.'));
+  }
+
+  search.addEventListener('input', update);
+  subject.addEventListener('change', update);
+  update();
+  return el('section', { class: 'curriculum-catalogue', 'aria-label': 'Lesson catalogue' },
+    el('div', { class: 'curriculum-filters' },
+      el('label', { for: 'lesson-search' }, 'Find a lesson', search),
+      el('label', { for: 'lesson-subject' }, 'Show', subject)), count, results);
+}
+
 function overview(year, lessons) {
   const completed = completedLessons(year);
   const count = lessons.filter((lesson) => completed.has(lesson.id)).length;
@@ -90,26 +146,13 @@ function overview(year, lessons) {
         el('strong', {}, `Year ${year} progress`),
         el('progress', { value: count, max: lessons.length, 'aria-label': `Year ${year} quick checks completed` }),
         el('p', {}, `${count} of ${lessons.length} quick checks completed`),
-        el('button', { class: 'btn primary', type: 'button', onclick: () => {
-          const lesson = draw[Math.floor(Math.random() * draw.length)];
-          window.location.hash = url(year, lesson.id);
-        } }, 'Surprise me'))),
-    el('nav', { class: 'curriculum-subjects', 'aria-label': 'Jump to subject' },
-      Object.entries(SUBJECTS).map(([key, subject]) => el('button', {
-        class: 'chip-btn', type: 'button', onclick: () => {
-          const heading = document.getElementById(`curriculum-${key}`);
-          heading.focus({ preventScroll: true });
-          heading.scrollIntoView({ block: 'start' });
-        },
-      }, subject.name))),
-    Object.entries(SUBJECTS).map(([key, subject]) => el('section', { class: 'curriculum-group' },
-      el('h2', { id: `curriculum-${key}`, tabindex: '-1' },
-        el('span', { 'aria-hidden': 'true' }, subject.icon), subject.name),
-      el('p', {}, subject.description),
-      el('ul', { class: 'curriculum-cards' }, lessons.filter((lesson) => lesson.subject === key).map((lesson) =>
-        el('li', {}, el('a', { href: url(year, lesson.id) },
-          el('strong', {}, lesson.title),
-          completed.has(lesson.id) && el('span', {}, '✓ Check completed'))))))),
+        el('div', { class: 'curriculum-actions' },
+          el('button', { class: 'btn primary', type: 'button', onclick: () => {
+            const lesson = draw[Math.floor(Math.random() * draw.length)];
+            window.location.hash = url(year, lesson.id);
+          } }, 'Surprise me'),
+          el('a', { class: 'btn ghost', href: url(year, 'practice') }, 'Practise maths')))),
+    lessonCatalogue(year, lessons, completed),
     parentNotes(year));
 }
 
@@ -154,12 +197,15 @@ function lessonView(year, lesson, lessons) {
       el('h1', {}, lesson.title), el('p', {}, lesson.learn)),
     el('div', { class: 'curriculum-lesson-panels' }, quickCheck(year, lesson),
       el('section', { class: 'curriculum-panel curriculum-activity' },
-        el('h2', {}, 'Try it yourself'), el('p', {}, lesson.activity))),
+        el('h2', {}, lesson.steps ? 'Project' : 'Try it yourself'), el('p', {}, lesson.activity),
+        lesson.steps && el('ol', {}, lesson.steps.map((step) => el('li', {}, step))),
+        lesson.stretch && el('p', {}, el('strong', {}, 'Go further. '), lesson.stretch))),
     parentNotes(year, lesson),
     next && el('a', { class: 'btn ghost curriculum-next', href: url(year, next.id) }, `Next lesson · ${next.title} →`));
 }
 
 export async function curriculumView(year = '3', slug) {
+  if (slug === 'practice') return mathsPractice(year, url(year));
   const lessons = await loadLessons(year);
   if (!slug) return overview(year, lessons);
   const lesson = lessons.find((item) => item.id === slug);

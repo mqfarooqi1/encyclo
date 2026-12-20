@@ -107,9 +107,10 @@ jobs:
           files: assets/*
           generate_release_notes: true
           body: |
-            Open **Years 3 & 5** for Australian Curriculum v9.0 lessons in
-            maths, science, English and humanities, plus thinking challenges.
-            Lessons and the encyclopaedia work offline after download.
+            Open **Years 3 & 5** for Australian Curriculum v9.0 lessons across
+            nine subject and thinking areas. Find activities by topic, try a
+            longer hands-on project, or generate fresh maths practice questions.
+            The lessons and encyclopaedia work offline after download.
 
             | Machine | File |
             |---|---|
