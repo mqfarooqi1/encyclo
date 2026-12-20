@@ -4,6 +4,7 @@ import { api, state, setKids, setTheme, applyTheme, onStateChange } from './api.
 import { el, clear } from './dom.js';
 import * as views from './views.js';
 import * as game from './game.js';
+import { curriculumView } from './curriculum.js';
 
 const main = document.getElementById('main');
 const searchInput = document.getElementById('q');
@@ -11,6 +12,7 @@ const suggestBox = document.getElementById('suggest');
 
 const ROUTES = [
   [/^\/?$/,                       () => views.homeView()],
+  [/^\/curriculum(?:\/(3|5)(?:\/([a-z0-9-]+))?)?$/, (m) => curriculumView(m[1], m[2])],
   [/^\/search\/(.+)$/,            (m) => views.searchView(decodeURIComponent(m[1]))],
   [/^\/article\/([^/]+)$/,        (m) => views.articleView(m[1])],
   [/^\/history\/([^/]+)$/,        (m) => views.historyView(m[1])],
@@ -33,6 +35,7 @@ const ROUTES = [
 
 const TABS = [
   ['#/', 'Home'],
+  ['#/curriculum', 'Years 3 & 5'],
   ['#/trails', 'Explorer Trails'],
   ['#/categories', 'Browse'],
   ['#/timeline', 'Timeline'],
@@ -45,7 +48,7 @@ const TABS = [
 
 // Kids Mode shows fewer, larger choices, and no unsupervised AI surface.
 const KIDS_TABS = new Set([
-  '#/', '#/trails', '#/categories', '#/timeline', '#/badges', '#/library',
+  '#/', '#/curriculum', '#/trails', '#/categories', '#/timeline', '#/badges', '#/library',
 ]);
 
 function renderTabs() {
