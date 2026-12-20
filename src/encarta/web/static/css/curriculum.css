@@ -55,7 +55,7 @@
 .curriculum-field { display: grid; gap: .35rem; min-width: min(100%, 13rem); }
 .curriculum-field label { font-weight: 700; }
 .curriculum-field:has(input) { flex: 1; }
-.curriculum-filters input, .curriculum-filters select, .practice-panel input {
+.curriculum-filters input, .curriculum select, .practice-panel input {
   min-height: 2.75rem;
   padding: .55rem .75rem;
   border: 1px solid var(--line-strong);
@@ -124,6 +124,21 @@
 .practice-panel input { display: block; margin: .7rem 0; max-width: 10rem; }
 .practice-hint { margin: .65rem 0 1rem; }
 .practice-hint summary { cursor: pointer; }
+
+.lesson-model { margin-bottom: 1rem; }
+.lesson-model output { display: block; margin-top: .85rem; font-weight: 700; }
+.lesson-model .model-controls { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; margin: .85rem 0; }
+.lesson-model input[type="range"] { width: min(100%, 15rem); min-height: 2rem; accent-color: var(--accent); }
+.model-slider { width: min(100%, 15rem); }
+.model-counters { display: grid; gap: clamp(.15rem, 1vw, .4rem); width: fit-content; max-width: 100%; }
+.model-counters span { width: clamp(.9rem, 4.5vw, 1.55rem); aspect-ratio: 1; border-radius: 50%; background: var(--accent); }
+.model-fraction-bar { display: grid; min-height: 2rem; max-width: 36rem; border: 1px solid var(--line-strong); border-radius: .35rem; overflow: hidden; }
+.model-fraction-bar span { background: var(--paper-2); }
+.model-fraction-bar span + span { border-left: 1px solid var(--line-strong); }
+.model-fraction-bar .filled { background: var(--accent); }
+.lesson-model fieldset { margin: .75rem 0; padding: .75rem; border: 1px solid var(--line); min-width: 0; }
+.lesson-model legend { font-weight: 700; }
+.lesson-model canvas { display: block; max-width: 100%; height: auto; margin-top: .85rem; border-radius: var(--r-md); }
 
 @media (max-width: 680px) {
   body:has(.curriculum) .masthead { position: static; }

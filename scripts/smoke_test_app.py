@@ -150,16 +150,18 @@ def _run_checks() -> None:
         _check("curriculum styles are wired into the app", b"/css/curriculum.css" in response.read())
     with urllib.request.urlopen(f"{BASE}/js/curriculum.js", timeout=10) as response:
         _check("serves the curriculum module", "javascript" in response.headers["Content-Type"])
-    with urllib.request.urlopen(f"{BASE}/js/maths-practice.js", timeout=10) as response:
-        _check("serves the maths practice module", "javascript" in response.headers["Content-Type"])
+    for module in ("maths-practice", "lesson-models"):
+        with urllib.request.urlopen(f"{BASE}/js/{module}.js", timeout=10) as response:
+            _check(f"serves the {module} module", "javascript" in response.headers["Content-Type"])
     for year in (3, 5):
         with urllib.request.urlopen(f"{BASE}/curriculum/year-{year}.json", timeout=10) as response:
             lessons = json.load(response)
-        _check(f"bundles Year {year} lessons", len(lessons) >= 70, f"{len(lessons)} lessons")
+        _check(f"bundles Year {year} lessons", len(lessons) >= 100, f"{len(lessons)} lessons")
         _check(f"Year {year} includes every subject", {lesson["subject"] for lesson in lessons} == {
             "science", "maths", "english", "hass", "technology", "arts", "health", "languages", "thinking",
         })
         _check(f"Year {year} includes hands-on projects", sum(bool(lesson.get("steps")) for lesson in lessons) >= 4)
+        _check(f"Year {year} includes interactive models", sum(bool(lesson.get("model")) for lesson in lessons) >= 4)
 
 
 def main(argv: list[str]) -> int:

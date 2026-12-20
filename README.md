@@ -42,14 +42,15 @@ Landing page: **<https://mqfarooqi1.github.io/encyclo/>**.
 
 ## Australian Curriculum · Years 3 & 5
 
-Open **Years 3 & 5** from the main navigation or Kids Mode. There are **150
-lessons**, with 72 for Year 3 and 78 for Year 5. Search for a topic or
-filter by subject or hands-on project. The lessons cover maths, science, English,
+Open **Years 3 & 5** from the main navigation or Kids Mode. There are **220
+lessons**, with 106 for Year 3 and 114 for Year 5. Search for a topic or filter
+by subject, hands-on project or interactive model. The lessons cover maths, science, English,
 humanities, technologies, the arts, health and physical education, languages and
 thinking skills. Each pairs a worked example or explanation with a quick check
 and a practical or discussion challenge. Longer projects include step-by-step
-instructions and an extension. **Practise maths** generates fresh problems with
-hints at each year level.
+instructions and an extension. Interactive models let children change the size
+of an array, compare fraction bars and explore shadows. **Practise maths**
+generates fresh problems with hints for 16 skills across the two years.
 
 Progress is saved separately by year in the browser used to open the app.
 **For grown-ups** shows Version 9.0 content codes where a lesson is mapped to a

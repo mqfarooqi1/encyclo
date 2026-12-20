@@ -1,5 +1,6 @@
 import { el, hashString } from './dom.js';
 import { mathsPractice } from './maths-practice.js';
+import { lessonModels } from './lesson-models.js';
 
 const SUBJECTS = {
   science: { name: 'Science', icon: '🔍', description: 'Observe, predict and test your ideas.' },
@@ -89,6 +90,7 @@ function lessonCatalogue(year, lessons, completed) {
   const search = el('input', { type: 'search', id: 'lesson-search', placeholder: 'Fractions, shadows, stories…' });
   const subject = el('select', { id: 'lesson-subject' }, el('option', { value: '' }, 'All lessons'),
     el('option', { value: 'projects' }, 'Hands-on projects'),
+    el('option', { value: 'models' }, 'Interactive models'),
     Object.entries(SUBJECTS).map(([key, value]) => el('option', { value: key }, value.name)));
   search.value = saved?.query ?? '';
   subject.value = saved?.subject ?? '';
@@ -99,7 +101,9 @@ function lessonCatalogue(year, lessons, completed) {
     filters.set(year, { query: search.value, subject: subject.value });
     const words = search.value.trim().toLocaleLowerCase('en-AU').split(/\s+/).filter(Boolean);
     const matched = lessons.filter((lesson) => {
-      if (subject.value === 'projects' ? !lesson.steps : subject.value && subject.value !== lesson.subject) return false;
+      if (subject.value && ![
+        lesson.subject, lesson.steps ? 'projects' : null, lesson.model ? 'models' : null,
+      ].includes(subject.value)) return false;
       const text = [lesson.title, lesson.learn, lesson.question, lesson.activity, lesson.code, SUBJECTS[lesson.subject].name]
         .join(' ').toLocaleLowerCase('en-AU');
       return words.every((word) => text.includes(word));
@@ -115,7 +119,8 @@ function lessonCatalogue(year, lessons, completed) {
           el('li', {}, el('a', { href: url(year, lesson.id) },
             el('strong', {}, lesson.title),
             completed.has(lesson.id) ? el('span', {}, '✓ Check completed')
-              : lesson.steps && el('span', {}, 'Hands-on project'))))));
+              : lesson.steps ? el('span', {}, 'Hands-on project')
+                : lesson.model && el('span', {}, 'Interactive model'))))));
     }).filter(Boolean);
     results.replaceChildren(...sections);
     if (!sections.length) results.append(el('p', {}, 'No lessons match. Try a different word or subject.'));
@@ -171,7 +176,8 @@ function quickCheck(year, lesson) {
     if (selected === null) return;
     const correct = options[Number(selected)] === lesson.answer;
     if (!correct) {
-      feedback.textContent = 'Try another answer. You can reread the lesson for a clue.';
+      feedback.textContent = lesson.hint ? `Try again. ${lesson.hint}`
+        : 'Try another answer. You can reread the lesson for a clue.';
       feedback.dataset.result = 'retry';
       return;
     }
@@ -183,7 +189,9 @@ function quickCheck(year, lesson) {
     feedback.tabIndex = -1;
     feedback.focus({ preventScroll: true });
     check.disabled = true;
-  } }, el('h2', {}, 'Quick check'), answers, check, feedback);
+  } }, el('h2', {}, 'Quick check'), answers,
+    lesson.hint && el('details', { class: 'practice-hint' }, el('summary', {}, 'Show a hint'), el('p', {}, lesson.hint)),
+    check, feedback);
 }
 
 function lessonView(year, lesson, lessons) {
@@ -195,6 +203,7 @@ function lessonView(year, lesson, lessons) {
     el('header', { class: 'curriculum-lesson-title' },
       el('p', { class: 'eyebrow' }, `Year ${year} · ${subject.name}`),
       el('h1', {}, lesson.title), el('p', {}, lesson.learn)),
+    lesson.model && lessonModels[lesson.model]?.(year),
     el('div', { class: 'curriculum-lesson-panels' }, quickCheck(year, lesson),
       el('section', { class: 'curriculum-panel curriculum-activity' },
         el('h2', {}, lesson.steps ? 'Project' : 'Try it yourself'), el('p', {}, lesson.activity),

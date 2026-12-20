@@ -45,6 +45,32 @@ const SKILLS = {
         hint: 'Find the total for each coin type, then add the two totals.',
       };
     },
+    'Missing addends'() {
+      const known = between(24, 75);
+      const missing = between(12, 57);
+      return {
+        prompt: `What number goes in the box? ${known} + □ = ${known + missing}`,
+        answer: missing,
+        hint: `Subtract the known part (${known}) from the total.`,
+      };
+    },
+    'Division into equal groups'() {
+      const people = [3, 4, 5, 10][between(0, 3)];
+      const each = between(2, 10);
+      return {
+        prompt: `${people * each} counters are shared equally among ${people} people. How many counters does each person get?`,
+        answer: each,
+        hint: `Find the number that makes ${people} equal groups add to ${people * each}.`,
+      };
+    },
+    'Tenths that make a whole'() {
+      const shaded = between(1, 9);
+      return {
+        prompt: `A whole is divided into 10 equal parts and ${shaded} are shaded. How many parts are unshaded?`,
+        answer: 10 - shaded,
+        hint: 'Count on from the shaded parts until you reach ten.',
+      };
+    },
   },
   5: {
     'Multi-digit multiplication'() {
@@ -94,6 +120,44 @@ const SKILLS = {
         prompt: `A recipe uses ${a}/${denominator} of a litre of one liquid and ${b}/${denominator} of a litre of another. How many pieces of size 1/${denominator} of a litre is that altogether?`,
         answer: a + b,
         hint: 'The pieces have the same size. Add the numerators to count the pieces.',
+      };
+    },
+    'Fractions with related denominators'() {
+      const smaller = between(2, 4);
+      const larger = smaller * 2;
+      const a = between(1, smaller - 1);
+      const b = between(1, larger - 2 * a);
+      return {
+        prompt: `What is ${a}/${smaller} + ${b}/${larger}? Enter the number of parts of size 1/${larger} in the total.`,
+        answer: 2 * a + b,
+        hint: `Each piece of size 1/${smaller} can be split into two pieces of size 1/${larger}.`,
+      };
+    },
+    'Benchmark percentages'() {
+      const percent = [25, 50, 75][between(0, 2)];
+      const count = 4 * between(3, 32);
+      return {
+        prompt: `There are ${count} tiles. ${percent}% of the tiles are blue. How many blue tiles are there?`,
+        answer: count * percent / 100,
+        hint: 'Find how many are in one quarter. 25% is one quarter, 50% is two quarters and 75% is three quarters.',
+      };
+    },
+    'Metres and centimetres'() {
+      const metres = between(1, 12);
+      const cm = between(12, 95);
+      return {
+        prompt: `A rope is ${metres} m and ${cm} cm long. How long is it in centimetres?`,
+        answer: metres * 100 + cm,
+        hint: 'Each metre counts as 100 centimetres. Add the extra centimetres after converting the metres.',
+      };
+    },
+    '24-hour time'() {
+      const hour = between(1, 11);
+      const minute = between(10, 59);
+      return {
+        prompt: `A train departs at ${hour}:${minute} pm. What number should replace ${hour} for the hour in 24-hour time?`,
+        answer: hour + 12,
+        hint: 'For 1 pm to 11 pm, add 12 to the hour. Leave the minutes unchanged.',
       };
     },
   },
