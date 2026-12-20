@@ -14,12 +14,14 @@ cloud account.
 
 ## Download the app
 
-No installer, no Python, no internet connection, nothing to configure. Download
-the file for your machine and open it.
+On Windows, run the installer to add Modern Encarta to your Start menu and
+desktop. The portable build opens directly. All builds run offline after download
+and include their own Python runtime.
 
 | Machine | Download |
 |---|---|
-| **Windows** | [ModernEncarta-windows.exe](https://github.com/mqfarooqi1/encyclo/releases/latest/download/ModernEncarta-windows.exe) |
+| **Windows 64-bit installer** | [ModernEncarta-windows-setup.exe](https://github.com/mqfarooqi1/encyclo/releases/latest/download/ModernEncarta-windows-setup.exe) |
+| **Windows portable** | [ModernEncarta-windows.exe](https://github.com/mqfarooqi1/encyclo/releases/latest/download/ModernEncarta-windows.exe) |
 | **macOS** | [ModernEncarta-macos](https://github.com/mqfarooqi1/encyclo/releases/latest/download/ModernEncarta-macos) |
 | **Linux** | [ModernEncarta-linux](https://github.com/mqfarooqi1/encyclo/releases/latest/download/ModernEncarta-linux) |
 
@@ -37,6 +39,16 @@ unknown — choose **More info → Run anyway**. On macOS, right-click and choos
 **Open**. On macOS and Linux, `chmod +x` the file first.
 
 Landing page: **<https://mqfarooqi1.github.io/encyclo/>**.
+
+## Australian Curriculum · Years 3 & 5
+
+Open **Years 3 & 5** from the main navigation or Kids Mode. Each year has short
+lessons in maths, science, English, humanities and thinking skills. Lessons pair
+a worked example or explanation with one quick check and a hands-on or discussion
+challenge. Progress is saved separately by year in the browser used to open the
+app. **For grown-ups** links to ACARA and shows Version 9.0 content codes where a
+lesson is mapped to a specific description. The collection supports selected
+curriculum topics and includes enrichment activities.
 
 ---
 
@@ -229,7 +241,6 @@ behaviour the product wants.
 | Source links show "unverified" | Correct and intentional. A URL is only promoted to `verified` by the link checker, which needs network access (`ENCARTA_ALLOW_NETWORK=1`). |
 | Maps show places, not vector basemaps | Place data and R-Tree spatial indexing are in place; an offline basemap needs a licensed tile set. |
 | Update pipeline is schema + review queue | Proposal, diff, audit and approval tables exist and are enforced; the retrieval agent that generates proposals is not written. |
-| No desktop packaging | The app is a local web app. Node/Tauri were unavailable in this environment; the JSON API boundary means a shell can be added without touching the engine. |
 
 ---
 
@@ -239,16 +250,17 @@ behaviour the product wants.
 GitHub Pages by the `Publish site` workflow — enable it once under
 **Settings → Pages → Source: GitHub Actions**.
 
-`scripts/build_release.py` produces a versioned archive under `dist/`,
-containing the source, content and documentation, and excluding the database,
-personal data and caches:
+The desktop release workflow builds and smoke-tests the portable app for each
+platform and builds, installs and tests the Windows installer before publishing
+the assets for a version tag. To build the Windows packages locally with
+[PyInstaller](https://pyinstaller.org/) and [Inno Setup 6](https://jrsoftware.org/inno-setup):
 
-```bash
-python scripts/build_release.py
+```powershell
+python scripts/build_app.py
+& "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" scripts/windows-installer.iss
 ```
 
-Attach the result to a GitHub release. The site's download link points at the
-repository zipball, so it works whether or not a release exists.
+The installer is written to `dist/ModernEncarta-windows-setup.exe`.
 
 ## Commands
 

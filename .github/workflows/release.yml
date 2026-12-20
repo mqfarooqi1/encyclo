@@ -4,7 +4,7 @@ name: Build the desktop app
 # GitHub Release, so the download link is a real application rather than a zip
 # of source that expects Python and two terminal commands.
 #
-# Triggered by pushing a tag:  git tag v0.2.0 && git push origin v0.2.0
+# Triggered by pushing a version tag such as v0.3.0.
 # Or manually from the Actions tab.
 
 on:
@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: windows-latest
+          - os: windows-2025
             asset: ModernEncarta-windows.exe
             built: dist/ModernEncarta.exe
           - os: macos-latest
@@ -52,6 +52,27 @@ jobs:
         shell: bash
         run: python scripts/smoke_test_app.py "${{ matrix.built }}"
 
+      - name: Build the Windows installer
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $compiler = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'
+          $version = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { '0.3.0' }
+          & $compiler "/DAppVersion=$version" scripts/windows-installer.iss
+          exit $LASTEXITCODE
+
+      - name: Install and smoke test on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $installDir = Join-Path $env:RUNNER_TEMP 'Modern Encarta Test'
+          $setup = Start-Process -FilePath dist/ModernEncarta-windows-setup.exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART',("/DIR=`"$installDir`"") -Wait -PassThru -WindowStyle Hidden
+          if ($setup.ExitCode -ne 0) { throw "Setup failed with exit code $($setup.ExitCode)" }
+          python scripts/smoke_test_app.py (Join-Path $installDir 'ModernEncarta.exe')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $uninstall = Start-Process -FilePath (Join-Path $installDir 'unins000.exe') -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait -PassThru -WindowStyle Hidden
+          if ($uninstall.ExitCode -ne 0 -or (Test-Path (Join-Path $installDir 'ModernEncarta.exe'))) { throw 'Uninstall did not remove the application' }
+
       - name: Name the asset
         shell: bash
         run: |
@@ -62,6 +83,13 @@ jobs:
         with:
           name: ${{ matrix.asset }}
           path: out/${{ matrix.asset }}
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        if: runner.os == 'Windows'
+        with:
+          name: ModernEncarta-windows-setup.exe
+          path: dist/ModernEncarta-windows-setup.exe
           if-no-files-found: error
 
   release:
@@ -79,16 +107,19 @@ jobs:
           files: assets/*
           generate_release_notes: true
           body: |
-            **Download the one for your machine, then open it.** No installer, no
-            Python, no internet connection, nothing to configure.
+            Open **Years 3 & 5** for Australian Curriculum v9.0 lessons in
+            maths, science, English and humanities, plus thinking challenges.
+            Lessons and the encyclopaedia work offline after download.
 
             | Machine | File |
             |---|---|
-            | Windows | `ModernEncarta-windows.exe` |
+            | Windows installer | `ModernEncarta-windows-setup.exe` |
+            | Windows portable | `ModernEncarta-windows.exe` |
             | macOS | `ModernEncarta-macos` |
             | Linux | `ModernEncarta-linux` |
 
-            The first launch takes about twenty seconds: it builds a
+            The installer adds optional Start menu and desktop shortcuts for
+            your Windows account. The first launch builds a
             13,703-article database and a full-text search index on your machine.
             Every launch after that is immediate. Your browser opens
             automatically at `http://127.0.0.1:8000`.
