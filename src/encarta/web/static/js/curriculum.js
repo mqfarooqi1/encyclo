@@ -126,8 +126,8 @@ function lessonCatalogue(year, lessons, completed) {
   update();
   return el('section', { class: 'curriculum-catalogue', 'aria-label': 'Lesson catalogue' },
     el('div', { class: 'curriculum-filters' },
-      el('label', { for: 'lesson-search' }, 'Find a lesson', search),
-      el('label', { for: 'lesson-subject' }, 'Show', subject)), count, results);
+      el('div', { class: 'curriculum-field' }, el('label', { for: 'lesson-search' }, 'Find a lesson'), search),
+      el('div', { class: 'curriculum-field' }, el('label', { for: 'lesson-subject' }, 'Show'), subject)), count, results);
 }
 
 function overview(year, lessons) {

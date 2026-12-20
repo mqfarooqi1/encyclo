@@ -143,6 +143,7 @@ export function mathsPractice(year, back) {
       el('p', { class: 'eyebrow' }, `Year ${year} · Maths`),
       el('h1', {}, 'Practise maths'),
       el('p', {}, 'Choose a skill and work at your own pace. Ask for a hint whenever you need one.')),
-    el('div', { class: 'curriculum-filters' }, el('label', { for: 'practice-skill' }, 'Choose a skill', select)),
+    el('div', { class: 'curriculum-filters' },
+      el('div', { class: 'curriculum-field' }, el('label', { for: 'practice-skill' }, 'Choose a skill'), select)),
     total, panel);
 }

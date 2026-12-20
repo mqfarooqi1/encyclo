@@ -52,8 +52,9 @@
 .curriculum .btn.primary:disabled { opacity: .65; cursor: default; }
 .curriculum-catalogue { margin-top: 1.5rem; }
 .curriculum-filters { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
-.curriculum-filters label { display: grid; gap: .35rem; min-width: min(100%, 13rem); font-weight: 700; }
-.curriculum-filters label:has(input) { flex: 1; }
+.curriculum-field { display: grid; gap: .35rem; min-width: min(100%, 13rem); }
+.curriculum-field label { font-weight: 700; }
+.curriculum-field:has(input) { flex: 1; }
 .curriculum-filters input, .curriculum-filters select, .practice-panel input {
   min-height: 2.75rem;
   padding: .55rem .75rem;
