@@ -1,6 +1,7 @@
 import { el, hashString } from './dom.js';
 import { mathsPractice } from './maths-practice.js';
 import { lessonModels } from './lesson-models.js';
+import { activityCheckbox, loadStudyWeeks, planUrl, studyPlanView } from './study-plan.js';
 
 const SUBJECTS = {
   science: { name: 'Science', icon: '🔍', description: 'Observe, predict and test your ideas.' },
@@ -25,6 +26,7 @@ const SOURCES = {
   arts: `${SOURCE_BASE}the-arts/`,
   health: `${SOURCE_BASE}health-and-physical-education/`,
   languages: `${SOURCE_BASE}languages/`,
+  thinking: `${CURRICULUM}curriculum-information/understand-this-general-capability/critical-and-creative-thinking/`,
 };
 const url = (year, slug) => `#/curriculum/${year}${slug ? `/${slug}` : ''}`;
 const cache = new Map();
@@ -91,6 +93,7 @@ function lessonCatalogue(year, lessons, completed) {
   const subject = el('select', { id: 'lesson-subject' }, el('option', { value: '' }, 'All lessons'),
     el('option', { value: 'projects' }, 'Hands-on projects'),
     el('option', { value: 'models' }, 'Interactive models'),
+    el('option', { value: 'reasoning' }, 'Explain your reasoning'),
     Object.entries(SUBJECTS).map(([key, value]) => el('option', { value: key }, value.name)));
   search.value = saved?.query ?? '';
   subject.value = saved?.subject ?? '';
@@ -103,6 +106,7 @@ function lessonCatalogue(year, lessons, completed) {
     const matched = lessons.filter((lesson) => {
       if (subject.value && ![
         lesson.subject, lesson.steps ? 'projects' : null, lesson.model ? 'models' : null,
+        lesson.reasoning ? 'reasoning' : null,
       ].includes(subject.value)) return false;
       const text = [lesson.title, lesson.learn, lesson.question, lesson.activity, lesson.code, SUBJECTS[lesson.subject].name]
         .join(' ').toLocaleLowerCase('en-AU');
@@ -120,7 +124,8 @@ function lessonCatalogue(year, lessons, completed) {
             el('strong', {}, lesson.title),
             completed.has(lesson.id) ? el('span', {}, '✓ Check completed')
               : lesson.steps ? el('span', {}, 'Hands-on project')
-                : lesson.model && el('span', {}, 'Interactive model'))))));
+                : lesson.model ? el('span', {}, 'Interactive model')
+                  : lesson.reasoning && el('span', {}, 'Explain your reasoning'))))));
     }).filter(Boolean);
     results.replaceChildren(...sections);
     if (!sections.length) results.append(el('p', {}, 'No lessons match. Try a different word or subject.'));
@@ -152,7 +157,8 @@ function overview(year, lessons) {
         el('progress', { value: count, max: lessons.length, 'aria-label': `Year ${year} quick checks completed` }),
         el('p', {}, `${count} of ${lessons.length} quick checks completed`),
         el('div', { class: 'curriculum-actions' },
-          el('button', { class: 'btn primary', type: 'button', onclick: () => {
+          el('a', { class: 'btn primary', href: planUrl(year) }, 'Weekly study plan'),
+          el('button', { class: 'btn ghost', type: 'button', onclick: () => {
             const lesson = draw[Math.floor(Math.random() * draw.length)];
             window.location.hash = url(year, lesson.id);
           } }, 'Surprise me'),
@@ -194,12 +200,14 @@ function quickCheck(year, lesson) {
     check, feedback);
 }
 
-function lessonView(year, lesson, lessons) {
+function lessonView(year, lesson, lessons, plan) {
   const subject = SUBJECTS[lesson.subject];
-  const group = lessons.filter((item) => item.subject === lesson.subject);
+  const group = plan ? plan.lessons.map((id) => lessons.find((item) => item.id === id))
+    : lessons.filter((item) => item.subject === lesson.subject);
   const next = group[group.indexOf(lesson) + 1];
   return el('div', { class: 'wrap curriculum curriculum-lesson' },
-    el('a', { class: 'curriculum-back', href: url(year) }, `← All Year ${year} lessons`),
+    el('a', { class: 'curriculum-back', href: plan ? planUrl(year, plan.week) : url(year) },
+      plan ? `← Back to Week ${plan.week}` : `← All Year ${year} lessons`),
     el('header', { class: 'curriculum-lesson-title' },
       el('p', { class: 'eyebrow' }, `Year ${year} · ${subject.name}`),
       el('h1', {}, lesson.title), el('p', {}, lesson.learn)),
@@ -208,9 +216,24 @@ function lessonView(year, lesson, lessons) {
       el('section', { class: 'curriculum-panel curriculum-activity' },
         el('h2', {}, lesson.steps ? 'Project' : 'Try it yourself'), el('p', {}, lesson.activity),
         lesson.steps && el('ol', {}, lesson.steps.map((step) => el('li', {}, step))),
-        lesson.stretch && el('p', {}, el('strong', {}, 'Go further. '), lesson.stretch))),
+        lesson.stretch && el('p', {}, el('strong', {}, 'Go further. '), lesson.stretch),
+        plan && activityCheckbox(year, lesson.id, 'Mark this study activity done'))),
+    lesson.reasoning && el('section', { class: 'curriculum-panel curriculum-reasoning' },
+      el('h2', {}, 'Think it through'), el('p', {}, lesson.reasoning.prompt),
+      el('details', {}, el('summary', {}, 'Compare with an example response'), el('p', {}, lesson.reasoning.example))),
     parentNotes(year, lesson),
-    next && el('a', { class: 'btn ghost curriculum-next', href: url(year, next.id) }, `Next lesson · ${next.title} →`));
+    next && el('a', { class: 'btn ghost curriculum-next', href: plan ? planUrl(year, plan.week, next.id) : url(year, next.id) },
+      `Next ${plan ? 'activity' : 'lesson'} · ${next.title} →`));
+}
+
+export async function curriculumPlanView(year, week, slug) {
+  const [weeks, lessons] = await Promise.all([loadStudyWeeks(year), loadLessons(year)]);
+  if (!slug) return studyPlanView(year, week, weeks, lessons, completedLessons(year));
+  const planned = weeks[Number(week) - 1];
+  const lesson = planned?.lessons.includes(slug) && lessons.find((item) => item.id === slug);
+  if (lesson) return lessonView(year, lesson, lessons, { week, lessons: planned.lessons });
+  return el('div', { class: 'wrap curriculum' }, el('h1', {}, 'Study activity unavailable'),
+    el('a', { href: planUrl(year, planned ? week : null) }, `Back to the Year ${year} study plan`));
 }
 
 export async function curriculumView(year = '3', slug) {

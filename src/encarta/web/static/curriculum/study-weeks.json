@@ -1,0 +1,294 @@
+{
+  "3": [
+    {
+      "title": "Numbers and good clues",
+      "goal": "Read big numbers and tell an observation from a guess.",
+      "reflection": "What clue helped you tell two similar numbers or ideas apart?",
+      "lessons": [
+        "place-value",
+        "living-things",
+        "big-place-value",
+        "observe-or-guess",
+        "mystery-number"
+      ]
+    },
+    {
+      "title": "Rows and growing things",
+      "goal": "Build arrays and compare how plants and animals grow.",
+      "reflection": "Show what an array and a life cycle each help you notice.",
+      "lessons": [
+        "arrays",
+        "life-cycles",
+        "facts-bridge",
+        "label-life-cycle",
+        "mini-field-guide"
+      ]
+    },
+    {
+      "title": "Parts of a whole",
+      "goal": "Make equal parts and test how materials behave.",
+      "reflection": "When can two things look alike but belong in different groups?",
+      "lessons": [
+        "fractions",
+        "solid-liquid",
+        "fraction-complete",
+        "solid-properties",
+        "same-category"
+      ]
+    },
+    {
+      "title": "Measure and test",
+      "goal": "Choose a unit, predict where heat moves and test a design.",
+      "reflection": "Which measurement would help you decide if your tower was better?",
+      "lessons": [
+        "measurement",
+        "heat-sources",
+        "weigh-ingredients",
+        "warm-to-cool",
+        "paper-tower"
+      ]
+    },
+    {
+      "title": "Time and change",
+      "goal": "Read the clock and track how water changes over time.",
+      "reflection": "How would you show a change to someone who missed the start?",
+      "lessons": [
+        "time",
+        "changing-water",
+        "read-the-clock",
+        "timeline-observe",
+        "rhythm-pattern"
+      ]
+    },
+    {
+      "title": "Maps and materials",
+      "goal": "Use landmarks to give directions and write down what makes rocks different.",
+      "reflection": "What makes a clue useful to someone who has never seen the place or object?",
+      "lessons": [
+        "map",
+        "rock-lab",
+        "which-landmark",
+        "what-maps-show",
+        "picture-instructions"
+      ]
+    },
+    {
+      "title": "Fair tests and estimates",
+      "goal": "Make a sensible estimate and find out what a fair test changes.",
+      "reflection": "What did you keep the same so you could trust your comparison?",
+      "lessons": [
+        "estimate-count",
+        "soil-drainage",
+        "compare-collections",
+        "question-make-testable",
+        "bridge-sketch"
+      ]
+    },
+    {
+      "title": "Collect and share data",
+      "goal": "Tally information, pick a graph and find out who is included.",
+      "reflection": "What can your data answer? What other information would you need?",
+      "lessons": [
+        "tally-survey",
+        "measure-and-record",
+        "graph-compare",
+        "community-groups",
+        "inclusive-games"
+      ]
+    },
+    {
+      "title": "A market of ideas",
+      "goal": "Count cents, work out change and explain a choice.",
+      "reflection": "Can you show the same total in two ways that a shopper can check?",
+      "lessons": [
+        "coins",
+        "science-tools",
+        "shopping-change",
+        "persuade-kindly",
+        "market-stall"
+      ]
+    },
+    {
+      "title": "Shapes and patterns",
+      "goal": "Compare turns and shapes, then find more than one way to sort a collection.",
+      "reflection": "Which new rule groups the same shapes or objects differently?",
+      "lessons": [
+        "solid-shapes",
+        "mineral-or-rock",
+        "angles",
+        "shape-stamp-print",
+        "classify-again"
+      ]
+    },
+    {
+      "title": "What could happen?",
+      "goal": "Use chance words, repeat a trial and explain why results can vary.",
+      "reflection": "What surprised you when you tried the same thing more than once?",
+      "lessons": [
+        "chance",
+        "sharing-observations",
+        "fair-draws",
+        "fix-a-bug",
+        "two-ways-out"
+      ]
+    },
+    {
+      "title": "Show your working",
+      "goal": "Explain a maths method and use observation to tell a story about a place.",
+      "reflection": "What evidence would persuade someone else that your idea makes sense?",
+      "lessons": [
+        "split-addends",
+        "choose-safe-measure",
+        "inverse",
+        "science-in-pictures",
+        "family-exhibition"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "title": "Reliable measurements",
+      "goal": "Compare decimals and design investigations people can repeat.",
+      "reflection": "What would make you trust a measurement enough to use it?",
+      "lessons": [
+        "decimal-place",
+        "science-results",
+        "decimal-rounding",
+        "plan-a-variable",
+        "design-a-trial"
+      ]
+    },
+    {
+      "title": "Conditions and patterns",
+      "goal": "Find shared multiples and explain how features suit a habitat.",
+      "reflection": "How would you test a rule that seems to work in only one situation?",
+      "lessons": [
+        "factors",
+        "adaptations",
+        "common-multiples",
+        "adaptation-tradeoffs",
+        "logic-grid"
+      ]
+    },
+    {
+      "title": "Light, shadows and angles",
+      "goal": "Measure lengths and angles, then explain what changes when light hits an object.",
+      "reflection": "If the result surprised you, what could you move or measure to check it?",
+      "lessons": [
+        "metric-conversions",
+        "light-shadows",
+        "compare-angles",
+        "reflection-mirror",
+        "storyboard"
+      ]
+    },
+    {
+      "title": "Models and equal parts",
+      "goal": "Use fraction bars and particle pictures to show things that take explanation.",
+      "reflection": "What does one of your models make clear? What does it leave out?",
+      "lessons": [
+        "fraction-compare",
+        "particles",
+        "related-fraction-sums",
+        "particle-model-limits",
+        "loop-pattern"
+      ]
+    },
+    {
+      "title": "Read a changing landscape",
+      "goal": "Read graphs of change and model how water moves sediment.",
+      "reflection": "Describe one conclusion your model supports and one it leaves open.",
+      "lessons": [
+        "line-graphs",
+        "erosion",
+        "graph-scale",
+        "sediment-sorting",
+        "creek-model"
+      ]
+    },
+    {
+      "title": "Make a case within a budget",
+      "goal": "Compare percentages, buy enough materials and use evidence to choose.",
+      "reflection": "What did you give up when you chose your favourite plan?",
+      "lessons": [
+        "percent",
+        "science-in-community",
+        "priced-packs",
+        "needs-wants",
+        "budget-tradeoff"
+      ]
+    },
+    {
+      "title": "Create and test a design",
+      "goal": "Build shapes from nets, use symmetry and refine a design after feedback.",
+      "reflection": "What changed in your plan after you watched another person try it?",
+      "lessons": [
+        "nets",
+        "trap-air",
+        "symmetry",
+        "composition-focus",
+        "invent-a-reading-timer"
+      ]
+    },
+    {
+      "title": "Map a safer route",
+      "goal": "Give grid directions and consider how weather affects where people build.",
+      "reflection": "Which two pieces of information would you check before choosing a site or route?",
+      "lessons": [
+        "coordinates",
+        "weathering-cracks",
+        "map-cipher",
+        "prepare-for-flood",
+        "environment-decisions"
+      ]
+    },
+    {
+      "title": "Chance, claims and counterexamples",
+      "goal": "Record trial results and question a claim that goes beyond the evidence.",
+      "reflection": "Find a possible result that would make you change your mind.",
+      "lessons": [
+        "chance-compare",
+        "science-collaboration",
+        "experimental-chance",
+        "compare-bias",
+        "counterexample"
+      ]
+    },
+    {
+      "title": "Resources and trade-offs",
+      "goal": "Use multiplication and division to compare options with limits.",
+      "reflection": "Would a different goal change your choice? Explain which evidence still matters.",
+      "lessons": [
+        "multi-digit",
+        "behaviour-season",
+        "division-remainders",
+        "resources",
+        "decision-matrix"
+      ]
+    },
+    {
+      "title": "A day from different viewpoints",
+      "goal": "Read time in two formats and explain how light and patterns help us describe change.",
+      "reflection": "Draw or describe the same event in two ways. Which information does each show best?",
+      "lessons": [
+        "time-formats",
+        "earth-sun",
+        "midnight-clock",
+        "sources-of-light",
+        "sound-layer"
+      ]
+    },
+    {
+      "title": "Design a garden and defend it",
+      "goal": "Compare areas and costs, then present a design supported by evidence.",
+      "reflection": "What claim can you make with confidence? Name one measurement or opinion that could change it.",
+      "lessons": [
+        "area-perimeter",
+        "evidence-conclusion",
+        "odd-shaped-floor",
+        "science-communication",
+        "garden-budget"
+      ]
+    }
+  ]
+}

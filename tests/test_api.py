@@ -47,6 +47,49 @@ def test_health(app):
     assert data["offline_capable"] is True
 
 
+@pytest.mark.parametrize("year", [3, 5])
+def test_weekly_study_plan_uses_local_lessons(app, year):
+    status, plans, headers = call(app, "/curriculum/study-weeks.json")
+    assert status == 200
+    assert headers["Content-Type"].startswith("application/json")
+    status, lessons, _ = call(app, f"/curriculum/year-{year}.json")
+    assert status == 200
+    by_id = {lesson["id"]: lesson for lesson in lessons}
+    assert len(by_id) == len(lessons)
+
+    weeks = plans[str(year)]
+    assert len(weeks) == 12
+    all_activities = []
+    for week in weeks:
+        assert all(week[key].strip() for key in ("title", "goal", "reflection"))
+        assert len(week["lessons"]) == 5
+        scheduled = [by_id[slug] for slug in week["lessons"]]
+        assert [lesson["subject"] for lesson in scheduled[:3]] == ["maths", "science", "maths"]
+        all_activities.extend(week["lessons"])
+    assert len(set(all_activities)) == 60
+
+
+@pytest.mark.parametrize(("year", "maths_counts"), [
+    (3, {"A": 3, "M": 6, "N": 7, "P": 2, "SP": 2, "ST": 3}),
+    (5, {"A": 2, "M": 4, "N": 10, "P": 2, "SP": 3, "ST": 3}),
+])
+def test_curriculum_covers_maths_and_science_content_codes(app, year, maths_counts):
+    status, lessons, _ = call(app, f"/curriculum/year-{year}.json")
+    assert status == 200
+
+    for subject, prefix, counts in (
+        ("maths", f"AC9M{year}", maths_counts),
+        ("science", f"AC9S{year}", {"H": 2, "I": 6, "U": 4}),
+    ):
+        expected = {f"{prefix}{strand}{i:02}" for strand, count in counts.items() for i in range(1, count + 1)}
+        codes = {lesson["code"] for lesson in lessons if lesson["subject"] == subject and lesson["code"]}
+        assert codes == expected
+
+    reasoning = [lesson["reasoning"] for lesson in lessons if "reasoning" in lesson]
+    assert len(reasoning) >= 10
+    assert all(task["prompt"].strip() and task["example"].strip() for task in reasoning)
+
+
 def test_security_headers_are_present(app):
     _, _, headers = call(app, "/api/health")
     assert "Content-Security-Policy" in headers
