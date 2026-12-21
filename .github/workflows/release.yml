@@ -4,7 +4,7 @@ name: Build the desktop app
 # GitHub Release, so the download link is a real application rather than a zip
 # of source that expects Python and two terminal commands.
 #
-# Triggered by pushing a version tag such as v0.3.0.
+# Triggered by pushing a version tag such as v0.4.0.
 # Or manually from the Actions tab.
 
 on:
@@ -57,7 +57,7 @@ jobs:
         shell: pwsh
         run: |
           $compiler = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'
-          $version = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { '0.3.0' }
+          $version = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { '0.4.0' }
           & $compiler "/DAppVersion=$version" scripts/windows-installer.iss
           exit $LASTEXITCODE
 
@@ -107,9 +107,10 @@ jobs:
           files: assets/*
           generate_release_notes: true
           body: |
-            Open **Years 3 & 5** for 220 lessons covering Australian Curriculum
-            v9.0 topics and enrichment. Search by topic, try an interactive
-            model or a longer hands-on project, and generate fresh maths practice.
+            Open **Years 3 & 5** for 308 lessons covering Australian Curriculum
+            v9.0 topics and enrichment. Each year has a 12-week study plan with
+            maths, science, fun challenges and discussion prompts. Search by
+            topic, try reasoning activities, and generate fresh maths practice.
             The lessons and encyclopaedia work offline after download.
 
             | Machine | File |

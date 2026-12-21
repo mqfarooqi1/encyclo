@@ -42,9 +42,9 @@ Landing page: **<https://mqfarooqi1.github.io/encyclo/>**.
 
 ## Australian Curriculum · Years 3 & 5
 
-Open **Years 3 & 5** from the main navigation or Kids Mode. There are **220
-lessons**, with 106 for Year 3 and 114 for Year 5. Search for a topic or filter
-by subject, hands-on project or interactive model. The lessons cover maths, science, English,
+Open **Years 3 & 5** from the main navigation or Kids Mode. There are **308
+lessons**, with 150 for Year 3 and 158 for Year 5. Search for a topic or filter
+by subject, hands-on project, interactive model or reasoning activity. The lessons cover maths, science, English,
 humanities, technologies, the arts, health and physical education, languages and
 thinking skills. Each pairs a worked example or explanation with a quick check
 and a practical or discussion challenge. Longer projects include step-by-step
@@ -52,10 +52,17 @@ instructions and an extension. Interactive models let children change the size
 of an array, compare fraction bars and explore shadows. **Practise maths**
 generates fresh problems with hints for 16 skills across the two years.
 
-Progress is saved separately by year in the browser used to open the app.
-**For grown-ups** shows Version 9.0 content codes where a lesson is mapped to a
-specific description and links to ACARA. The collection supports selected
-curriculum topics and includes enrichment and language-learning activities.
+Choose **Weekly study plan** for 12 flexible weeks per year. Each week links to
+five offline activities with maths, science, a fun challenge and a discussion
+prompt. Choose any week and tick an activity once you finish it. Completed
+activities and quick checks are saved separately by year in the browser used to
+open the app.
+
+Both years have at least one mapped lesson for every Mathematics and Science
+content description in Australian Curriculum v9.0. The other learning areas
+include selected topics and enrichment. **For grown-ups** shows the content
+code where a lesson is mapped and links to ACARA. Reasoning activities include
+example responses to compare with a learner's own ideas.
 
 ---
 
