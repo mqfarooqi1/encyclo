@@ -215,6 +215,78 @@
         "playground-rule-trial",
         "playground-clue-chain"
       ]
+    },
+    {
+      "title": "Wildlife detectives",
+      "goal": "Read big counts, tally field clues and build an evidence board.",
+      "reflection": "What can a mark on the ground tell you, and what would you still need to check?",
+      "lessons": [
+        "rescue-visitor-counter",
+        "tracks-tell-a-little",
+        "wildlife-clue-tally",
+        "field-guide-choice-key",
+        "track-evidence-board"
+      ]
+    },
+    {
+      "title": "Keep a cup warm",
+      "goal": "Read a scale, measure time and compare a paper cup sleeve with a plain cup.",
+      "reflection": "Which parts of your test should match so you can compare the cups?",
+      "lessons": [
+        "cup-water-level",
+        "warm-spoon-handles",
+        "cup-timer-minutes",
+        "write-the-test-order",
+        "cup-sleeve-design"
+      ]
+    },
+    {
+      "title": "The pattern parade",
+      "goal": "Use fractions and repeating patterns to design decorations for a class parade.",
+      "reflection": "How can you explain a pattern so someone else can finish it?",
+      "lessons": [
+        "parade-flag-fifths",
+        "rock-pattern-specks",
+        "parade-pattern-rule",
+        "parade-listen-to-views",
+        "fold-pattern-banner"
+      ]
+    },
+    {
+      "title": "Mini makers’ market",
+      "goal": "Estimate a bill, compare coin payments and set up a stall within a budget.",
+      "reflection": "How can estimating and checking exactly work together?",
+      "lessons": [
+        "market-budget-near-ten",
+        "frozen-juice-shapes",
+        "market-coin-change",
+        "market-sign-purpose",
+        "tokens-for-a-market-stall"
+      ]
+    },
+    {
+      "title": "A town walk for everyone",
+      "goal": "Compare turns and travel times, then map a route people can use.",
+      "reflection": "Who might need different directions or a different route?",
+      "lessons": [
+        "town-path-corners",
+        "soil-specks-on-paper",
+        "town-route-remaining-time",
+        "town-map-two-languages",
+        "town-walk-wheel-map"
+      ]
+    },
+    {
+      "title": "The tabletop carnival",
+      "goal": "Run a chance game, measure a spinner test and explain what makes rules fair.",
+      "reflection": "What would you change if a game gives players unequal chances?",
+      "lessons": [
+        "carnival-spinner-repeats",
+        "spinner-try-one-change",
+        "carnival-ticket-unknown",
+        "carnival-coach-kindly",
+        "paper-spinner-fair-game"
+      ]
     }
   ],
   "5": [
@@ -432,6 +504,78 @@
         "space-demo-repeat-times",
         "space-word-in-context",
         "space-model-check"
+      ]
+    },
+    {
+      "title": "Follow a creek after rain",
+      "goal": "Compare decimal measurements, read changing water levels and test a model slope.",
+      "reflection": "Which clue shows material moving, and which clue shows where it ended up?",
+      "lessons": [
+        "creek-silt-decimals",
+        "creek-move-drop-sediment",
+        "two-creek-water-lines",
+        "creek-panel-two-claims",
+        "creek-slope-model"
+      ]
+    },
+    {
+      "title": "Pack a parcel",
+      "goal": "Measure the inside of a parcel, compare nets and design a reusable box.",
+      "reflection": "What could make a parcel that works on paper fail when made?",
+      "lessons": [
+        "parcel-length-decimals",
+        "parcel-cold-packet-drops",
+        "parcel-box-net-tabs",
+        "parcel-compare-designs",
+        "reusable-parcel-prototype"
+      ]
+    },
+    {
+      "title": "A museum of light",
+      "goal": "Move shapes on a grid, compare angles and plan a route for reflected light.",
+      "reflection": "What is a model useful for when you cannot see a beam from the side?",
+      "lessons": [
+        "gallery-translate-coordinates",
+        "two-reflections-light-path",
+        "angle-before-protractor",
+        "gallery-label-audience",
+        "paper-mirror-maze"
+      ]
+    },
+    {
+      "title": "The community story festival",
+      "goal": "Estimate costs, plan seating and test how well a programme works for visitors.",
+      "reflection": "What changes when you consider who might be left out?",
+      "lessons": [
+        "story-hall-seat-groups",
+        "possum-night-activity",
+        "festival-total-sanity-check",
+        "festival-announcement-tone",
+        "programme-for-all"
+      ]
+    },
+    {
+      "title": "Invent and test a fair game",
+      "goal": "Count possible outcomes, test one change and explain how data guide your redesign.",
+      "reflection": "How much evidence would you need before changing a game rule?",
+      "lessons": [
+        "two-dice-total-four",
+        "spinner-measure-change",
+        "carnival-score-mode",
+        "game-rules-precision",
+        "rerule-the-carnival"
+      ]
+    },
+    {
+      "title": "Plan a community garden",
+      "goal": "Use percentages, check a budget and explain how the garden could cope with a change.",
+      "reflection": "Which decision can you support with numbers, and which needs more local information?",
+      "lessons": [
+        "garden-layout-percent",
+        "leaf-surfaces-dry-weather",
+        "planter-unknown-count",
+        "garden-shared-water-choice",
+        "garden-budget-change-one"
       ]
     }
   ]

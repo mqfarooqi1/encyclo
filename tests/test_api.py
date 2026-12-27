@@ -55,7 +55,7 @@ def test_weekly_study_plan_uses_local_lessons(app, year):
     assert len(by_id) == len(lessons)
 
     weeks = plans[str(year)]
-    assert len(weeks) == 18
+    assert len(weeks) == 24
     all_activities = []
     for week in weeks:
         assert all(week[key].strip() for key in ("title", "goal", "reflection"))
@@ -63,7 +63,14 @@ def test_weekly_study_plan_uses_local_lessons(app, year):
         scheduled = [by_id[slug] for slug in week["lessons"]]
         assert [lesson["subject"] for lesson in scheduled[:3]] == ["maths", "science", "maths"]
         all_activities.extend(week["lessons"])
-    assert len(set(all_activities)) == 90
+    assert len(set(all_activities)) == 120
+
+    for week in weeks[18:]:
+        project = by_id[week["lessons"][-1]]
+        assert project["materials"] and all(item.strip() for item in project["materials"])
+        assert len(project["steps"]) >= 3 and all(step.strip() for step in project["steps"])
+        assert project["reasoning"]["prompt"].strip() and project["reasoning"]["example"].strip()
+        assert project["stretch"].strip()
 
 
 @pytest.mark.parametrize(("year", "maths_counts"), [
@@ -95,7 +102,7 @@ def test_investigation_lab_evidence_checks_and_lesson_links(app, year):
     assert status == 200
     lesson_ids = {lesson["id"] for lesson in lessons}
     investigations = bank[str(year)]
-    assert len({item["id"] for item in investigations}) == len(investigations) == 12
+    assert len({item["id"] for item in investigations}) == len(investigations) == 16
 
     for item in investigations:
         assert all(item[field].strip() for field in ("title", "scenario", "prompt", "example", "extension"))

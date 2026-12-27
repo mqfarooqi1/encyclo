@@ -915,6 +915,321 @@
         "gardener-broken-ruler",
         "museum-box-faces"
       ]
+    },
+    {
+      "id": "three-muddy-prints",
+      "topic": "Observation and reasoning",
+      "title": "Which track fits both clues?",
+      "summary": "Use two clues and decide what a match can tell you.",
+      "scenario": "The wildlife club drew a mystery print near a gate. It had four clear toe marks and measured 5 cm wide. These picture cards show pretend examples. More than one card might match just one clue.",
+      "evidence": {
+        "caption": "Track cards",
+        "note": "Use the toe count and the width together.",
+        "columns": [
+          "Card",
+          "Toe marks",
+          "Width (cm)"
+        ],
+        "rows": [
+          [
+            "A",
+            4,
+            7
+          ],
+          [
+            "B",
+            4,
+            5
+          ],
+          [
+            "C",
+            3,
+            5
+          ]
+        ],
+        "chart": 2
+      },
+      "checks": [
+        {
+          "question": "Which card matches both clues?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Card B.",
+              "feedback": "It shows four marks and a width of 5 cm."
+            },
+            {
+              "text": "Card A.",
+              "feedback": "It shows four marks but is 7 cm wide."
+            },
+            {
+              "text": "Card C.",
+              "feedback": "It is 5 cm wide but has just three toe marks."
+            }
+          ]
+        },
+        {
+          "question": "What can you say from this match?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "B is the best match among these three cards.",
+              "feedback": "Another animal or a different print might still match the same clues."
+            },
+            {
+              "text": "A real animal definitely made the print.",
+              "feedback": "These cards show possible matches, but cannot prove the cause."
+            },
+            {
+              "text": "Any print 5 cm wide must be B.",
+              "feedback": "Card C has the same width and a different toe count."
+            }
+          ]
+        }
+      ],
+      "prompt": "Tell someone why you crossed out two cards. Name one clue you could check next.",
+      "example": "I crossed out A because its width was different and C because it had three marks. I could also look for claw marks or check the shape of the toes.",
+      "extension": "Erase one clue from the mystery. See which cards become possible again.",
+      "lessons": [
+        "tracks-tell-a-little",
+        "track-evidence-board"
+      ]
+    },
+    {
+      "id": "cup-sleeve-fair-check",
+      "topic": "Heat and fair testing",
+      "title": "Which cup comparison is fair?",
+      "summary": "Check the starting temperatures before comparing the results.",
+      "scenario": "Three matching cups had the same amount of warm water and stood on the same table for five minutes. Two started at the same temperature. Look at the pretend measurements before choosing which cups to compare.",
+      "evidence": {
+        "caption": "Temperatures at the start and after five minutes",
+        "note": "The readings are in degrees Celsius, shown as °C.",
+        "columns": [
+          "Cup",
+          "Start (°C)",
+          "After five minutes (°C)"
+        ],
+        "rows": [
+          [
+            "Plain",
+            35,
+            30
+          ],
+          [
+            "Paper",
+            35,
+            33
+          ],
+          [
+            "Cloth",
+            40,
+            36
+          ]
+        ],
+        "chart": 2
+      },
+      "checks": [
+        {
+          "question": "Which two cups started at the same temperature?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Plain and Paper.",
+              "feedback": "They both started at 35°C."
+            },
+            {
+              "text": "Paper and Cloth.",
+              "feedback": "One began at 35°C and the other at 40°C."
+            },
+            {
+              "text": "Plain and Cloth.",
+              "feedback": "These cups started five degrees apart."
+            }
+          ]
+        },
+        {
+          "question": "Which is a careful conclusion from the matched comparison?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The Paper cup stayed warmer than the Plain cup in this test.",
+              "feedback": "It ended three degrees warmer even though the two started at the same temperature."
+            },
+            {
+              "text": "Cloth always works best.",
+              "feedback": "The Cloth cup started warmer and this was only one test."
+            },
+            {
+              "text": "All cups cooled by the same amount.",
+              "feedback": "The Plain cup cooled by five degrees and the Paper cup by two."
+            }
+          ]
+        }
+      ],
+      "prompt": "How would you test cloth and paper fairly next time?",
+      "example": "I would fill matching cups with equal amounts of the same warm water and check them at the same time. I would wrap one in cloth and one in paper.",
+      "extension": "Draw your own results table with a space to record the starting temperature.",
+      "lessons": [
+        "cup-sleeve-design",
+        "cup-timer-minutes"
+      ]
+    },
+    {
+      "id": "carnival-supply-tokens",
+      "topic": "Budget and estimating",
+      "title": "Build the carnival prize table",
+      "summary": "Pick a set of supplies and explain why it fits the rules.",
+      "scenario": "The class has 26 pretend tokens. It needs a prize tray, at least two sticker packs and one sign. All supplies can be bought one at a time.",
+      "evidence": {
+        "caption": "Supply prices",
+        "note": "Count every item needed before spending any tokens.",
+        "columns": [
+          "Item",
+          "Tokens each"
+        ],
+        "rows": [
+          [
+            "Tray",
+            7
+          ],
+          [
+            "Sticker pack",
+            6
+          ],
+          [
+            "Sign",
+            4
+          ],
+          [
+            "Ribbon",
+            5
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "What is the smallest total for a tray, two sticker packs and one sign?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "23 tokens.",
+              "feedback": "Add 7 + 6 + 6 + 4."
+            },
+            {
+              "text": "17 tokens.",
+              "feedback": "This counts just one sticker pack."
+            },
+            {
+              "text": "22 tokens.",
+              "feedback": "The four required prices add to 23."
+            }
+          ]
+        },
+        {
+          "question": "Can the class add ribbon to those supplies?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "No, five tokens would take the total past 26.",
+              "feedback": "The supplies leave three tokens, and ribbon costs five."
+            },
+            {
+              "text": "Yes, because the starting budget is more than the ribbon price.",
+              "feedback": "The class needs to buy the other supplies first."
+            },
+            {
+              "text": "Yes, because two sticker packs together cost six tokens.",
+              "feedback": "Six is the price of one pack. Two packs cost 12 tokens."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write a shopping list that fits the rules. What would let you add the ribbon?",
+      "example": "One tray, two sticker packs and one sign cost 23 tokens. We could add ribbon if we had two more tokens or found ribbon for three.",
+      "extension": "Pretend each sticker pack costs five. Check whether ribbon fits the original budget.",
+      "lessons": [
+        "market-budget-near-ten",
+        "tokens-for-a-market-stall"
+      ]
+    },
+    {
+      "id": "two-routes-one-clock",
+      "topic": "Maps and time",
+      "title": "Get to the library before story time",
+      "summary": "Compare route times and look for a step-free choice.",
+      "scenario": "Story time begins in 16 minutes. A group needs a step-free route so they can stay together. Each time already includes the full walk to the library.",
+      "evidence": {
+        "caption": "Routes to the library",
+        "note": "A time smaller than 16 minutes arrives before the start.",
+        "columns": [
+          "Route",
+          "Walk (minutes)",
+          "Steps on route?"
+        ],
+        "rows": [
+          [
+            "Garden Walk",
+            12,
+            "Yes"
+          ],
+          [
+            "Library Lane",
+            14,
+            "No"
+          ],
+          [
+            "Playground Loop",
+            18,
+            "No"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which route gets the whole group there before story time?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Library Lane.",
+              "feedback": "It takes 14 minutes and has no stairs."
+            },
+            {
+              "text": "Garden Walk.",
+              "feedback": "It is quicker, but it has stairs."
+            },
+            {
+              "text": "Playground Loop.",
+              "feedback": "It is step-free but takes longer than 16 minutes."
+            }
+          ]
+        },
+        {
+          "question": "How much time will the group have to wait on the route that fits both rules?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "2 minutes.",
+              "feedback": "The walk takes 14 out of the 16 minutes."
+            },
+            {
+              "text": "4 minutes.",
+              "feedback": "That is the spare time on Garden Walk, which has steps."
+            },
+            {
+              "text": "0 minutes.",
+              "feedback": "The group will arrive before the story begins."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain why the shortest route is not the best fit here.",
+      "example": "Garden Walk is fastest, but it has steps. Library Lane lets the group stay together with two minutes spare.",
+      "extension": "Add a one-minute stop to each route. See whether the best route changes.",
+      "lessons": [
+        "town-route-remaining-time",
+        "town-walk-wheel-map"
+      ]
     }
   ],
   "5": [
@@ -1847,6 +2162,323 @@
       "lessons": [
         "shadow-puppet-distance",
         "library-graph-gaps"
+      ]
+    },
+    {
+      "id": "creek-grains-after-pour",
+      "topic": "Earth science and data",
+      "title": "Where did the creek leave its sand?",
+      "summary": "Compare catches and use evidence to explain deposition.",
+      "scenario": "A group uses the same amount of water and the same starting amount of damp sand in two small model creeks. One tray is propped up higher. The table shows how much sand reaches the catch tray in three runs for each slope.",
+      "evidence": {
+        "caption": "Collected sand in grams",
+        "note": "Each trial starts with the sand spread evenly again.",
+        "columns": [
+          "Slope",
+          "Trial 1 (g)",
+          "Trial 2 (g)",
+          "Trial 3 (g)"
+        ],
+        "rows": [
+          [
+            "Gentler",
+            3,
+            4,
+            3
+          ],
+          [
+            "Steeper",
+            8,
+            6,
+            7
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "What pattern appears across the trials?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The steeper slope sent more sand to the catch tray in every trial.",
+              "feedback": "Each number in its row is greater than every number in the gentler row."
+            },
+            {
+              "text": "The gentler slope always sent more sand.",
+              "feedback": "Its three results are lower."
+            },
+            {
+              "text": "The slopes sent the same amount overall.",
+              "feedback": "Their results differ in every trial."
+            }
+          ]
+        },
+        {
+          "question": "Which finding shows deposition?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "A pile of sand was left in the catch tray.",
+              "feedback": "Sand that settles and collects in a new place is deposited."
+            },
+            {
+              "text": "Water began to flow down the slope.",
+              "feedback": "Moving water by itself does not show that grains settled."
+            },
+            {
+              "text": "A scoop of sand was placed in the tray to set up.",
+              "feedback": "The setup happened before any sand was carried."
+            }
+          ]
+        }
+      ],
+      "prompt": "Use the results to make a claim about this model. What would you avoid claiming about a real creek?",
+      "example": "The steeper tray moved more sand in all three runs. A real creek has deeper water, different materials and other things that could affect how much moves.",
+      "extension": "Plan a new set of trials with two different amounts of water while keeping slope fixed.",
+      "lessons": [
+        "creek-move-drop-sediment",
+        "creek-slope-model"
+      ]
+    },
+    {
+      "id": "parcel-fit-two-measures",
+      "topic": "Measurement and design",
+      "title": "Find the smallest suitable parcel",
+      "summary": "Use two measurements and explain what ‘inside’ changes.",
+      "scenario": "A model has a length of 17.6 cm and a width of 8.4 cm. It needs an extra 4 mm at each end and 4 mm at each side. Keep its long edge lined up with the box length. All boxes are tall enough.",
+      "evidence": {
+        "caption": "Measurements inside each parcel",
+        "note": "Four millimetres is 0.4 cm. Allow for both sides of each dimension.",
+        "columns": [
+          "Box",
+          "Length (cm)",
+          "Width (cm)"
+        ],
+        "rows": [
+          [
+            "Banksia",
+            18.4,
+            9.1
+          ],
+          [
+            "Wattle",
+            18.5,
+            9.2
+          ],
+          [
+            "Gum",
+            18.1,
+            9.7
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "What inside size does the class need at minimum?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "18.4 cm long and 9.2 cm wide.",
+              "feedback": "Add 0.8 cm to each original measurement."
+            },
+            {
+              "text": "18.0 cm long and 8.8 cm wide.",
+              "feedback": "That allows a gap at just one end and side."
+            },
+            {
+              "text": "17.6 cm long and 8.4 cm wide.",
+              "feedback": "That is just the size of the model."
+            }
+          ]
+        },
+        {
+          "question": "Which box gives enough room both ways?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Wattle.",
+              "feedback": "Its 18.5 cm length and 9.2 cm width both meet the minimum."
+            },
+            {
+              "text": "Banksia.",
+              "feedback": "It is long enough but 0.1 cm too narrow."
+            },
+            {
+              "text": "Gum.",
+              "feedback": "It is wide enough but the length is 0.3 cm short."
+            }
+          ]
+        }
+      ],
+      "prompt": "Why is checking both inside dimensions more useful than choosing the biggest-looking box?",
+      "example": "Gum looks wide, but the model cannot fit lengthwise with its padding. The inside measurements tell me about the available space.",
+      "extension": "Try padding of 2 mm at each end and side. Recheck all three boxes.",
+      "lessons": [
+        "parcel-length-decimals",
+        "reusable-parcel-prototype"
+      ]
+    },
+    {
+      "id": "festival-clashing-headliners",
+      "topic": "Time and reasoning",
+      "title": "Fit three festival events into one visit",
+      "summary": "Check end times, travel and a fixed deadline.",
+      "scenario": "A visitor wants to see two performances and then listen to a story. They need at least four minutes to get from any room to another. Every event must be attended from start to finish, and the visit ends by 2:00 pm.",
+      "evidence": {
+        "caption": "Afternoon programme",
+        "note": "All events are in different rooms.",
+        "columns": [
+          "Event",
+          "Starts",
+          "Duration (minutes)"
+        ],
+        "rows": [
+          [
+            "Puppet show",
+            "13:12",
+            14
+          ],
+          [
+            "Short play",
+            "13:30",
+            10
+          ],
+          [
+            "River story",
+            "13:43",
+            12
+          ],
+          [
+            "Bush story",
+            "13:47",
+            12
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Can the visitor see the puppet show and then the short play?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Yes. They can arrive at 13:30.",
+              "feedback": "The puppet show ends at 13:26 and the four-minute walk ends at 13:30."
+            },
+            {
+              "text": "No. The puppet show is still running at 13:30.",
+              "feedback": "The puppet show ends four minutes earlier, at 13:26."
+            },
+            {
+              "text": "No. They would reach the short play at 13:34.",
+              "feedback": "The four-minute walk starts at 13:26 and ends at 13:30."
+            }
+          ]
+        },
+        {
+          "question": "After the short play, which story can they see before leaving?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Bush story only.",
+              "feedback": "It starts after the walk ends at 13:44 and finishes at 13:59."
+            },
+            {
+              "text": "River story only.",
+              "feedback": "It begins a minute before the visitor can reach its room."
+            },
+            {
+              "text": "Either story.",
+              "feedback": "The walk makes the visitor miss the start of River story."
+            }
+          ]
+        }
+      ],
+      "prompt": "Show the itinerary and explain which time would cause the first problem if the puppet show ran two minutes late.",
+      "example": "The puppet show would end at 13:28 and the walk would finish at 13:32. That misses the 13:30 start of the short play.",
+      "extension": "Change the walking time to three minutes and see which choices open up.",
+      "lessons": [
+        "programme-for-all",
+        "city-station-transfer"
+      ]
+    },
+    {
+      "id": "dice-results-rethink",
+      "topic": "Probability and evidence",
+      "title": "Is the dice game unfair, or was it one trial?",
+      "summary": "Compare game rules with the results of three short trials.",
+      "scenario": "Player A wins on 1 or 2. Player B wins on 3, 4, 5 or 6. A team rolls one fair six-sided die 12 times in each trial. They track how many rolls each person wins.",
+      "evidence": {
+        "caption": "Practice results",
+        "note": "Each row has 12 rolls. The faces on the die do not change between trials.",
+        "columns": [
+          "Trial",
+          "A wins",
+          "B wins"
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            3,
+            9
+          ],
+          [
+            3,
+            5,
+            7
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Does the tied first trial show the rules give both players the same chance?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "No. The rules still give Player B more winning faces.",
+              "feedback": "A still has two winning faces and B has four, even though one trial tied."
+            },
+            {
+              "text": "Yes. Any tie proves the game is fair.",
+              "feedback": "A tie can happen by chance when the rules are uneven."
+            },
+            {
+              "text": "Yes. Both players always win six times.",
+              "feedback": "The second and third trials did not tie."
+            }
+          ]
+        },
+        {
+          "question": "Which new rule gives equal winning chances?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "A wins on 1, 2 or 3. B wins on 4, 5 or 6.",
+              "feedback": "Both have three possible faces."
+            },
+            {
+              "text": "A wins on 1. B wins on 2 through 6.",
+              "feedback": "That gives A one face and B five."
+            },
+            {
+              "text": "A wins on 1 through 4. B wins on 5 and 6.",
+              "feedback": "That reverses the advantage instead of making equal chances."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain what the table tells you and what you learn from counting the faces.",
+      "example": "The results vary from trial to trial. The rule still gives B twice as many winning faces as A, so B has a better chance on each roll.",
+      "extension": "Change to the equal rule and predict what might happen over 12 rolls and over 120 rolls.",
+      "lessons": [
+        "two-dice-total-four",
+        "rerule-the-carnival"
       ]
     }
   ]

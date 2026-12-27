@@ -107,10 +107,10 @@ jobs:
           files: assets/*
           generate_release_notes: true
           body: |
-            Open **Years 3 & 5** for 404 lessons covering Australian Curriculum
-            v9.0 topics and enrichment. Each year has an 18-week study plan and
-            12 investigations with clues, one question at a time and room to
-            explain an answer. Lessons, plans and investigations work offline.
+            Open **Years 3 & 5** for 464 lessons covering Australian Curriculum
+            v9.0 topics and enrichment. Each year has a 24-week study plan, new
+            hands-on projects with materials and steps, and 16 investigations.
+            Lessons, plans, projects and investigations work offline.
 
             | Machine | File |
             |---|---|
