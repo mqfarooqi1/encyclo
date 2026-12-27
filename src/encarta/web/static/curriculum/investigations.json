@@ -1,0 +1,1217 @@
+{
+  "3": [
+    {
+      "id": "icy-investigation",
+      "topic": "Fair testing",
+      "title": "The melting mystery",
+      "summary": "Work out what a fair ice-cube comparison can tell you.",
+      "scenario": "At a pretend school picnic, your group wonders whether a bowl in the shade keeps ice frozen longer. You used ice cubes of the same size and matching bowls. An adult helped set them out at the same time.",
+      "evidence": {
+        "caption": "Practice results after five minutes",
+        "note": "The groups counted how many of the original ten equal ice pieces were still solid enough to pick up.",
+        "columns": [
+          "Bowl location",
+          "Pieces still solid"
+        ],
+        "rows": [
+          [
+            "Shade",
+            7
+          ],
+          [
+            "Sun",
+            3
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "Which claim fits your results?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "In this test, more ice was still solid in the shade.",
+              "feedback": "Seven pieces remained in the shade compared with three in the sun."
+            },
+            {
+              "text": "Ice never melts in the shade.",
+              "feedback": "Some of the original ten pieces had already melted in the shade."
+            },
+            {
+              "text": "Sunlight made every ice piece vanish.",
+              "feedback": "Three pieces were still solid in the sun."
+            }
+          ]
+        },
+        {
+          "question": "What most helps make the comparison fair?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Begin with equal pieces in matching bowls and check at the same time.",
+              "feedback": "Location is the main thing you changed."
+            },
+            {
+              "text": "Put bigger pieces in the shady bowl.",
+              "feedback": "You would be comparing piece size as well as location."
+            },
+            {
+              "text": "Look at the sunny bowl several minutes later.",
+              "feedback": "Timing would also differ and could affect the result."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain what your evidence shows. What would you do to feel more confident?",
+      "example": "Seven pieces stayed solid in the shade and three in the sun. I would repeat with matching bowls on another day to see whether the same pattern happens.",
+      "extension": "Design a results table for two more trials. Agree on what counts as a piece that is still solid.",
+      "lessons": [
+        "keep-an-ice-cube",
+        "plan-a-safe-ice-test"
+      ]
+    },
+    {
+      "id": "paper-span",
+      "topic": "Design and testing",
+      "title": "The paper bridge trial",
+      "summary": "Compare bridge designs under the same conditions.",
+      "scenario": "A class wants a paper bridge across a 15 cm gap that will hold 12 counters. For each trial the children use the same size and type of paper. They change the shape and load counters in the same place.",
+      "evidence": {
+        "caption": "Practice test results",
+        "note": "Each number shows how many counters a bridge held before bending too far.",
+        "columns": [
+          "Bridge shape",
+          "Trial 1",
+          "Trial 2"
+        ],
+        "rows": [
+          [
+            "Flat sheet",
+            5,
+            4
+          ],
+          [
+            "Folded sides",
+            13,
+            14
+          ],
+          [
+            "Rolled centre",
+            12,
+            8
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which bridge met the goal in both trials?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The bridge with folded sides.",
+              "feedback": "Both 13 and 14 are at least 12."
+            },
+            {
+              "text": "The rolled-centre bridge.",
+              "feedback": "It held 12 once, but only 8 in the other trial."
+            },
+            {
+              "text": "The flat bridge.",
+              "feedback": "Neither of its results reached 12."
+            }
+          ]
+        },
+        {
+          "question": "What could you change next while keeping the gap and paper type the same?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Try a different height for the folded sides.",
+              "feedback": "It changes one design feature so you can compare its effect."
+            },
+            {
+              "text": "Change the gap, paper and fold together.",
+              "feedback": "You would have trouble telling which change made the difference."
+            },
+            {
+              "text": "Stop counting once you place one counter.",
+              "feedback": "That would not tell you whether the bridge reaches the goal."
+            }
+          ]
+        }
+      ],
+      "prompt": "Choose a design and explain which two results support your choice.",
+      "example": "I would choose folded sides. They held 13 and 14 counters, both above our target of 12. I would test another height to see whether the design improves.",
+      "extension": "Build two paper bridges over a short gap with a soft landing. Compare one change at a time.",
+      "lessons": [
+        "bridge-sketch",
+        "paper-tower"
+      ]
+    },
+    {
+      "id": "rec-room-choices",
+      "topic": "Data and decisions",
+      "title": "Reading corner votes",
+      "summary": "Use a tally to make a choice and describe its limits.",
+      "scenario": "A school can try one new lunchtime reading space. Eight children were asked to choose a spot. The class can only make a temporary plan until more people have had a turn to give their views.",
+      "evidence": {
+        "caption": "Practice tally",
+        "note": "Each child chose exactly one place.",
+        "columns": [
+          "Place",
+          "Votes"
+        ],
+        "rows": [
+          [
+            "Under the verandah",
+            4
+          ],
+          [
+            "Quiet corner inside",
+            3
+          ],
+          [
+            "Near the oval",
+            1
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "Which place was chosen most often in this group?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Under the verandah.",
+              "feedback": "Four is more than three or one."
+            },
+            {
+              "text": "Quiet corner inside.",
+              "feedback": "It received three votes, one fewer than the verandah."
+            },
+            {
+              "text": "Near the oval.",
+              "feedback": "It received one vote."
+            }
+          ]
+        },
+        {
+          "question": "What is a sensible claim to tell another class?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The verandah was the most popular of these three choices among the eight children asked.",
+              "feedback": "It names the choices and the group, which is what the tally records."
+            },
+            {
+              "text": "Every child in the school wants the verandah.",
+              "feedback": "The tally comes from a small group, not the whole school."
+            },
+            {
+              "text": "Exactly four people in the whole school like reading outside.",
+              "feedback": "The tally does not count people outside the group."
+            }
+          ]
+        }
+      ],
+      "prompt": "Suggest a place to try and name one person or group you would ask before making it permanent.",
+      "example": "I would try the verandah because four children chose it. I would ask students who use wheelchairs or need a quiet space whether they could use that spot easily.",
+      "extension": "Make your own three-option survey. Say who answered and who is missing when you report it.",
+      "lessons": [
+        "tally-survey",
+        "question-to-graph"
+      ]
+    },
+    {
+      "id": "market-limit",
+      "topic": "Money and modelling",
+      "title": "Make a market-stall plan",
+      "summary": "Combine prices and check whether all the requirements are met.",
+      "scenario": "You have $10 for a pretend market stall. You need three apples, two water bottles and one paper sign. You can pay for a bundle or buy individual items. You need every item, even if a price looks good.",
+      "evidence": {
+        "caption": "Pretend prices",
+        "note": "The bundle contains exactly three apples and two water bottles. You would still buy the sign separately.",
+        "columns": [
+          "Item",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "One apple",
+            "$1.20"
+          ],
+          [
+            "One water bottle",
+            "$2.10"
+          ],
+          [
+            "Paper sign",
+            "$2.50"
+          ],
+          [
+            "Apple and water bundle",
+            "$7.00"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "What is the cost of the bundle and the sign together?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "$9.50.",
+              "feedback": "The $7 bundle plus the $2.50 sign costs $9.50."
+            },
+            {
+              "text": "$7.00.",
+              "feedback": "That is the bundle on its own, with no sign."
+            },
+            {
+              "text": "$10.30.",
+              "feedback": "That is the cost of apples, water and sign if bought separately."
+            }
+          ]
+        },
+        {
+          "question": "How much is left from $10 when you choose the bundle and sign?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "50 cents.",
+              "feedback": "$10.00 minus $9.50 leaves $0.50."
+            },
+            {
+              "text": "30 cents.",
+              "feedback": "The shop total needs to be compared with $10.00, not the price of buying separately."
+            },
+            {
+              "text": "$2.50.",
+              "feedback": "That is the sign’s cost rather than the money left."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain why the bundle is a better choice for this job. Could that change if you only needed one apple?",
+      "example": "The bundle and sign meet the whole list for $9.50. The items cost $10.30 separately. If I needed just one apple, I would compare individual prices again.",
+      "extension": "Set a new budget and change one price. Make a second plan that still meets every requirement.",
+      "lessons": [
+        "shopping-change",
+        "dollars-cents-compare"
+      ]
+    },
+    {
+      "id": "school-timetable",
+      "topic": "Time and planning",
+      "title": "Can everyone catch the bus?",
+      "summary": "Choose a schedule by checking time and a backup plan.",
+      "scenario": "A pretend excursion group must reach its meeting point by 10:00. It takes 10 minutes to walk from any bus stop to the meeting point. An earlier arrival gives extra time if a bus is late.",
+      "evidence": {
+        "caption": "Fictional weekday timetable",
+        "note": "The listed arrival times are for the bus stop, before the walk.",
+        "columns": [
+          "Bus",
+          "Arrives at the stop"
+        ],
+        "rows": [
+          [
+            "Route A",
+            "9:40"
+          ],
+          [
+            "Route B",
+            "9:50"
+          ],
+          [
+            "Route C",
+            "9:55"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which route reaches the meeting point on time with at least ten minutes to spare?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Route A.",
+              "feedback": "9:40 plus 10 minutes is 9:50, ten minutes before 10:00."
+            },
+            {
+              "text": "Route B.",
+              "feedback": "9:50 plus 10 minutes is exactly 10:00, with no spare time."
+            },
+            {
+              "text": "Route C.",
+              "feedback": "9:55 plus 10 minutes is 10:05."
+            }
+          ]
+        },
+        {
+          "question": "What happens if Route B is five minutes late?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The group would reach the meeting point at 10:05.",
+              "feedback": "A five-minute delay moves 10:00 to 10:05."
+            },
+            {
+              "text": "The group would get there at 9:55.",
+              "feedback": "9:55 would be the time the late bus reaches the stop; the walk still takes ten minutes."
+            },
+            {
+              "text": "The arrival time remains 10:00.",
+              "feedback": "The bus delay also delays the start of the walk."
+            }
+          ]
+        }
+      ],
+      "prompt": "Recommend a route using both its arrival time and spare time.",
+      "example": "I would take Route A. The group reaches the meeting point at 9:50, so a delay of five minutes still leaves five minutes before 10:00.",
+      "extension": "Draw a time line for all three routes. Include the walk as a separate part of the journey.",
+      "lessons": [
+        "duration-units",
+        "read-the-clock"
+      ]
+    },
+    {
+      "id": "seedling-clues",
+      "topic": "Science and evidence",
+      "title": "Which changes are signs of life?",
+      "summary": "Compare observations of a seed, a pebble and a toy.",
+      "scenario": "Three labelled trays were watched for a week. The people recording the observations used several clues instead of judging only by size or movement.",
+      "evidence": {
+        "caption": "Fictional observation notes",
+        "note": "All three objects could change in some way. Ask whether each change shows growth.",
+        "columns": [
+          "Object",
+          "Start of week",
+          "End of week"
+        ],
+        "rows": [
+          [
+            "Bean seed",
+            "Dry bean in damp cotton",
+            "Root and shoot visible"
+          ],
+          [
+            "Pebble",
+            "Round and dry",
+            "Still round, now wet"
+          ],
+          [
+            "Toy car",
+            "At the top of a ramp",
+            "At the bottom after being released"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which observation best shows growth?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "A root and shoot appeared from the bean seed.",
+              "feedback": "Growing a root and shoot is evidence of a living plant developing."
+            },
+            {
+              "text": "The pebble became wet.",
+              "feedback": "Water on a surface does not show that something grew."
+            },
+            {
+              "text": "The toy moved down a ramp.",
+              "feedback": "Movement can happen when an object is released, even if it is non-living."
+            }
+          ]
+        },
+        {
+          "question": "What would you do next to check that the shoot keeps growing?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Measure or draw the same shoot on several days.",
+              "feedback": "Repeated observations show whether size or shape changes over time."
+            },
+            {
+              "text": "Look once at a completely different seed.",
+              "feedback": "That would not track the growth of this shoot."
+            },
+            {
+              "text": "Count how far the toy moved.",
+              "feedback": "That measurement does not answer the question about the seed."
+            }
+          ]
+        }
+      ],
+      "prompt": "Pick one clue that supports life and one clue that could also happen to a non-living object.",
+      "example": "A new root and shoot show the seed grew. The toy moved, but rolling down a ramp can happen to non-living things too.",
+      "extension": "Draw a table with a column for changes you can see and a column for what you think caused them.",
+      "lessons": [
+        "seeds-and-observations",
+        "label-life-cycle"
+      ]
+    },
+    {
+      "id": "park-access",
+      "topic": "Community decisions",
+      "title": "A park bench people can reach",
+      "summary": "Check two needs before recommending a place.",
+      "scenario": "A pretend council is choosing a place for a bench. It must be shady in the afternoon and beside the smooth path so people using a pram or wheelchair can reach it. The council can check the site again before work begins.",
+      "evidence": {
+        "caption": "Fictional site observations",
+        "note": "Each entry is based on a visit at 3 pm.",
+        "columns": [
+          "Place",
+          "Afternoon shade",
+          "Beside smooth path"
+        ],
+        "rows": [
+          [
+            "Near the gum tree",
+            "Yes",
+            "No"
+          ],
+          [
+            "Along the oval fence",
+            "No",
+            "Yes"
+          ],
+          [
+            "Next to the shelter",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which site meets both needs from the observations?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Next to the shelter.",
+              "feedback": "It has both shade and a smooth path."
+            },
+            {
+              "text": "Near the gum tree.",
+              "feedback": "It has shade, but is not beside the smooth path."
+            },
+            {
+              "text": "Along the oval fence.",
+              "feedback": "It is beside the path, but lacks shade in the record."
+            }
+          ]
+        },
+        {
+          "question": "Which question would help before the council makes the final choice?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Does the bench position leave room for people to pass along the path?",
+              "feedback": "A position can be reachable and still make the path harder to pass through."
+            },
+            {
+              "text": "Which site has the longest name?",
+              "feedback": "The length of its name does not tell you whether people can use the bench."
+            },
+            {
+              "text": "How much did a different park cost ten years ago?",
+              "feedback": "That does not show how this bench would fit this path."
+            }
+          ]
+        }
+      ],
+      "prompt": "Give the best current choice. Name a person you would ask and one thing you would ask them.",
+      "example": "I would suggest next to the shelter because it has both clues. I would ask someone who uses a wheelchair whether there would be enough space to reach the bench and turn around.",
+      "extension": "Sketch a pretend park. Add a third requirement, such as room for a companion, and see whether your choice changes.",
+      "lessons": [
+        "meet-community-needs",
+        "community-choices"
+      ]
+    },
+    {
+      "id": "historic-photo",
+      "topic": "History and sources",
+      "title": "When did the playground change?",
+      "summary": "Use dated clues and say what is still uncertain.",
+      "scenario": "Three made-up records describe the same school yard. You want to know when a new slide first appeared. A record can be useful even if it does not give the exact day.",
+      "evidence": {
+        "caption": "Fictional school archive",
+        "note": "All three records use the same view or address.",
+        "columns": [
+          "Date",
+          "Clue in the record"
+        ],
+        "rows": [
+          [
+            "2 May",
+            "A photo shows the yard with no slide."
+          ],
+          [
+            "19 May",
+            "A newsletter says building the slide will start next week."
+          ],
+          [
+            "3 June",
+            "A photo shows the new slide in place."
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which conclusion fits the photos?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The slide was added after 2 May and was in place by 3 June.",
+              "feedback": "The two photos bracket the change between their dates."
+            },
+            {
+              "text": "We know the slide opened at noon on 19 May.",
+              "feedback": "A plan in a newsletter does not give an exact opening time."
+            },
+            {
+              "text": "The slide must have been there on 2 May.",
+              "feedback": "The 2 May picture shows the same yard without a slide."
+            }
+          ]
+        },
+        {
+          "question": "Which new clue would best check the opening day?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "A dated record of the first day children were allowed to use it.",
+              "feedback": "That record is about the exact event you are trying to date."
+            },
+            {
+              "text": "A photo of an unrelated park taken in June.",
+              "feedback": "It records a different place."
+            },
+            {
+              "text": "The colour of the slide.",
+              "feedback": "Colour does not record when the slide opened."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain why planning a change and showing the finished work are different kinds of evidence.",
+      "example": "The newsletter reports what people planned. The later photo shows that a slide actually stood there by 3 June. I would look for an opening record to find the exact day.",
+      "extension": "Invent a timeline for a change to a room or park and leave one question open for a partner to investigate.",
+      "lessons": [
+        "compare-an-old-photo",
+        "ask-local-history"
+      ]
+    }
+  ],
+  "5": [
+    {
+      "id": "garden-bounds",
+      "topic": "Maths and design",
+      "title": "The garden boundary problem",
+      "summary": "Check a budget and an area target before choosing a design.",
+      "scenario": "A school can spend at most $48. Its rectangular garden needs at least 20 square metres of planting space. Border costs $2 per metre and tools cost $10 for any design.",
+      "evidence": {
+        "caption": "Fictional garden designs",
+        "note": "Treat the edge as a line for this model.",
+        "columns": [
+          "Design",
+          "Length (m)",
+          "Width (m)"
+        ],
+        "rows": [
+          [
+            "A",
+            5,
+            4
+          ],
+          [
+            "B",
+            6,
+            4
+          ],
+          [
+            "C",
+            8,
+            2
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which design meets both requirements?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Design A.",
+              "feedback": "It has 20 m² of space and an 18 m boundary. Its total is $36 plus $10, or $46."
+            },
+            {
+              "text": "Design B.",
+              "feedback": "Its area is large enough, but a 20 m boundary makes the total $50."
+            },
+            {
+              "text": "Design C.",
+              "feedback": "Its area is 16 m² and its total cost is $50."
+            }
+          ]
+        },
+        {
+          "question": "Which new fact would make Design B fit the budget?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The school has the tools and waives the $10 cost.",
+              "feedback": "Design B would cost $40 and become feasible."
+            },
+            {
+              "text": "The rectangle is drawn in a new colour.",
+              "feedback": "The colour of the drawing changes neither cost nor area."
+            },
+            {
+              "text": "The school renames Design A.",
+              "feedback": "A different name changes neither requirement."
+            }
+          ]
+        }
+      ],
+      "prompt": "Recommend one design for the current budget. Show the order you checked the requirements.",
+      "example": "I checked area and ruled out C. A costs $46, while B costs $50. If tools were free, I would compare A and B again for planting space and access.",
+      "extension": "Subtract a one-metre entrance gap from each border. Recalculate the costs and see whether the choice changes.",
+      "lessons": [
+        "garden-budget",
+        "perimeter-notches"
+      ]
+    },
+    {
+      "id": "shadow-range",
+      "topic": "Science and modelling",
+      "title": "Tune a shadow display",
+      "summary": "Use a model to choose a position, then decide how to check it.",
+      "scenario": "A small light and a 10 cm card make a shadow. The wall stays 100 cm from the light. A paper theatre needs a shadow about 20 cm tall.",
+      "evidence": {
+        "caption": "Model shadow measurements",
+        "note": "Heights are rounded to the nearest centimetre. Real lights can produce blurry edges.",
+        "columns": [
+          "Card distance from light (cm)",
+          "Wall shadow (cm)"
+        ],
+        "rows": [
+          [
+            25,
+            40
+          ],
+          [
+            50,
+            20
+          ],
+          [
+            75,
+            13
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "Which position best fits the height target?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "50 cm from the light.",
+              "feedback": "The table shows a 20 cm shadow at that distance."
+            },
+            {
+              "text": "25 cm from the light.",
+              "feedback": "The shadow is about twice the target height."
+            },
+            {
+              "text": "75 cm from the light.",
+              "feedback": "The shadow is 7 cm shorter than the target."
+            }
+          ]
+        },
+        {
+          "question": "How would you check the actual setup?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Measure the shadow with the real light and agree where its edge is.",
+              "feedback": "A broad light can produce softer edges than the light in the model."
+            },
+            {
+              "text": "Assume all lights give exactly the same result.",
+              "feedback": "The size and placement of a light can affect a shadow."
+            },
+            {
+              "text": "Move the light and the wall each time.",
+              "feedback": "Changing both makes the results harder to interpret."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain what the model helped you choose and where you need a real measurement.",
+      "example": "The model suggests 50 cm. I would check the real torch and record a range if the shadow’s edge is blurry.",
+      "extension": "Use the linked model to compare shadows at 40 cm, 50 cm and 65 cm.",
+      "lessons": [
+        "light-shadows",
+        "observation-vs-model"
+      ]
+    },
+    {
+      "id": "creek-tray",
+      "topic": "Earth science",
+      "title": "Which tray moved more sediment?",
+      "summary": "Separate competing causes when two variables change.",
+      "scenario": "A class pours the same amount of water down two sand slopes. They think steepness will affect how much soil moves. A photograph shows that the steeper slope also had less cover.",
+      "evidence": {
+        "caption": "Fictional sediment trial",
+        "note": "Each group began with the same amount of soil and water.",
+        "columns": [
+          "Surface",
+          "Slope",
+          "Sediment (g)"
+        ],
+        "rows": [
+          [
+            "A · High cover",
+            "Gentle",
+            10
+          ],
+          [
+            "B · Low cover",
+            "Steep",
+            24
+          ]
+        ],
+        "chart": 2
+      },
+      "checks": [
+        {
+          "question": "What conclusion fits these data?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The steep, low-cover tray lost more soil; either change could have contributed.",
+              "feedback": "Both slope and cover changed together."
+            },
+            {
+              "text": "Steepness caused the entire difference.",
+              "feedback": "Cover changed too, so this test cannot isolate steepness."
+            },
+            {
+              "text": "Cover caused the entire difference.",
+              "feedback": "The slopes differ, so this test cannot isolate cover."
+            }
+          ]
+        },
+        {
+          "question": "Which follow-up tests cover more directly?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Compare high and low cover on two matching slopes.",
+              "feedback": "This keeps slope constant while cover changes."
+            },
+            {
+              "text": "Vary slope and cover even more at the same time.",
+              "feedback": "That still combines two possible causes."
+            },
+            {
+              "text": "Switch to a different soil for each slope.",
+              "feedback": "Soil type would add another variable."
+            }
+          ]
+        }
+      ],
+      "prompt": "Name two possible explanations and design a comparison to distinguish them.",
+      "example": "A steep slope could move more soil, or less cover could expose it. Test two equal slopes with different cover, then try a pair with matching cover but different slopes.",
+      "extension": "Draw a two-by-two table with high/low cover and steep/gentle slopes. Identify which pair isolates each variable.",
+      "lessons": [
+        "erosion",
+        "same-result-different-way"
+      ]
+    },
+    {
+      "id": "recycling-rate",
+      "topic": "Maths and data",
+      "title": "A bigger count or a bigger share?",
+      "summary": "Choose the right measure for a claim.",
+      "scenario": "Two groups sort trays of classroom scraps. Their poster should report how many items are paper and how much of each tray is paper.",
+      "evidence": {
+        "caption": "Practice sorting results",
+        "note": "Each item is counted once.",
+        "columns": [
+          "Group",
+          "Total items",
+          "Paper for recycling"
+        ],
+        "rows": [
+          [
+            "Group A",
+            28,
+            21
+          ],
+          [
+            "Group B",
+            40,
+            24
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which group has the higher share of paper?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Group A.",
+              "feedback": "21 out of 28 is 75%; 24 out of 40 is 60%."
+            },
+            {
+              "text": "Group B.",
+              "feedback": "The bigger count comes from a larger tray and has a smaller share."
+            },
+            {
+              "text": "They have the same share.",
+              "feedback": "3/4 and 3/5 differ."
+            }
+          ]
+        },
+        {
+          "question": "Which statement compares the number of paper pieces?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "B collected 24 pieces and A collected 21.",
+              "feedback": "Those are the counts the question asks you to compare."
+            },
+            {
+              "text": "A collected more because its percentage is larger.",
+              "feedback": "A larger share can mean a smaller count when the wholes differ."
+            },
+            {
+              "text": "The counts are equal.",
+              "feedback": "24 is three more than 21."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write a caption that reports both findings clearly.",
+      "example": "B collected more pieces of paper, 24 to 21, while paper made up a higher share of A’s tray, 75% versus 60%.",
+      "extension": "Invent two groups that have equal counts but different shares.",
+      "lessons": [
+        "percent-of-what",
+        "comparing-samples"
+      ]
+    },
+    {
+      "id": "three-headlines",
+      "topic": "Media literacy",
+      "title": "Three headlines, one source",
+      "summary": "Find out whether a repeated claim has independent evidence.",
+      "scenario": "Three fictional notices say 70% of pupils prefer outdoor reading. The editor checks where each figure came from before printing it.",
+      "evidence": {
+        "caption": "Fictional source trail",
+        "note": "Follow the references to see where the observations began.",
+        "columns": [
+          "Item",
+          "Where the figure came from"
+        ],
+        "rows": [
+          [
+            "Newsletter draft",
+            "A poll of ten reading-club members at lunch"
+          ],
+          [
+            "Class poster",
+            "Copied the newsletter draft"
+          ],
+          [
+            "Club notice",
+            "Copied the class poster"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "How many independent samples support the figure?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "One.",
+              "feedback": "All three notices trace back to the same poll."
+            },
+            {
+              "text": "Three.",
+              "feedback": "Three publications reused one set of responses."
+            },
+            {
+              "text": "Seventy.",
+              "feedback": "Seventy is the percentage, not the number of samples."
+            }
+          ]
+        },
+        {
+          "question": "What provides stronger evidence about the whole school?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Ask pupils from several years and times, and report who replied.",
+              "feedback": "This adds new observations from a broader group."
+            },
+            {
+              "text": "Print the same figure in another place.",
+              "feedback": "Repeating a figure does not create another measurement."
+            },
+            {
+              "text": "Round the figure to 100%.",
+              "feedback": "That changes what the poll recorded."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write an honest headline and explain what you would check next.",
+      "example": "Seven of ten reading-club members asked chose outdoor reading. I would check what pupils outside the club think before making a school-wide claim.",
+      "extension": "Draw arrows linking copied sources. Add one independent source to the diagram.",
+      "lessons": [
+        "source-chain",
+        "revise-claim-limits"
+      ]
+    },
+    {
+      "id": "cooler-cups",
+      "topic": "Science and measurement",
+      "title": "Can we explain an unusual reading?",
+      "summary": "Keep a surprising value visible and decide what to check.",
+      "scenario": "Identical cups hold equal amounts of cool water. Each has a wrap. After ten minutes the class records how many degrees the water warmed. A smaller rise suggests the wrap slowed heat transfer in this setup.",
+      "evidence": {
+        "caption": "Fictional temperature results",
+        "note": "Numbers are temperature rises. One Trial 3 cup may have been closer to a sunny window.",
+        "columns": [
+          "Wrap",
+          "Trial 1 (°C)",
+          "Trial 2 (°C)",
+          "Trial 3 (°C)"
+        ],
+        "rows": [
+          [
+            "Paper",
+            5,
+            4,
+            5
+          ],
+          [
+            "Cloth",
+            2,
+            2,
+            9
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which report fits the evidence?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Cloth warmed less in two trials; the third result differed.",
+              "feedback": "This describes all three results without hiding the unusual one."
+            },
+            {
+              "text": "Cloth always works better, so dismiss Trial 3.",
+              "feedback": "Dropping the unexpected trial would hide useful information."
+            },
+            {
+              "text": "The largest reading proves paper always works better.",
+              "feedback": "One measurement does not outweigh or explain the other readings."
+            }
+          ]
+        },
+        {
+          "question": "What is the most useful repeat?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Repeat both wraps with the cups in comparable positions, starting at the same temperature.",
+              "feedback": "Holding conditions similar helps test whether the earlier setup mattered."
+            },
+            {
+              "text": "Give the cloth cup more water and more time.",
+              "feedback": "These changes add more explanations."
+            },
+            {
+              "text": "Measure only the colours of the wraps.",
+              "feedback": "Colours do not replace the temperature readings."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write a careful conclusion and a follow-up that checks the possible problem.",
+      "example": "The cloth warmed less in two trials. I would keep Trial 3 in the results and repeat the experiment with both cups side by side to check the position.",
+      "extension": "Make a results table with a notes column for anything unusual about the method.",
+      "lessons": [
+        "interpret-anomalous-result",
+        "science-results"
+      ]
+    },
+    {
+      "id": "walkway-choices",
+      "topic": "Community evidence",
+      "title": "Two routes to the library",
+      "summary": "Compare trade-offs as people’s needs change.",
+      "scenario": "A pretend council has $12,000 for a path to a library. Both options fit. Some residents want the shortest walk and others point out the need for shade.",
+      "evidence": {
+        "caption": "Fictional planning estimates",
+        "note": "Shade was measured on one afternoon. Both paths end at the same entrance.",
+        "columns": [
+          "Route",
+          "Length (m)",
+          "Shady stretch (m)",
+          "Estimated cost"
+        ],
+        "rows": [
+          [
+            "A · Direct",
+            120,
+            20,
+            "$10,000"
+          ],
+          [
+            "B · By the trees",
+            150,
+            90,
+            "$12,000"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which comparison is supported?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "A is 30 m shorter; B has 70 m more shade.",
+              "feedback": "Subtract the route lengths and the shady distances."
+            },
+            {
+              "text": "B is closer and cheaper.",
+              "feedback": "It is 30 m longer and costs an estimated $2,000 more."
+            },
+            {
+              "text": "A has more shade because it costs less.",
+              "feedback": "A has 20 m of shade, compared with 90 m on B."
+            }
+          ]
+        },
+        {
+          "question": "What else would be useful to check?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Ask people with different access needs and measure shade at several times.",
+              "feedback": "One afternoon and one viewpoint give a limited picture."
+            },
+            {
+              "text": "Ask only the people who proposed A.",
+              "feedback": "That would leave out other views."
+            },
+            {
+              "text": "Assume the shade never changes during the day.",
+              "feedback": "Shade can move as the Sun’s apparent position changes."
+            }
+          ]
+        }
+      ],
+      "prompt": "Recommend a route for one goal. Name a trade-off and what might change your mind.",
+      "example": "I would choose B if shade matters most. It is longer and uses the full budget. If access evidence showed the distance was a barrier, I would compare A with a shaded seat option.",
+      "extension": "Weight each criterion in a decision table. Test whether changing one weight changes your choice.",
+      "lessons": [
+        "two-community-options",
+        "decision-matrix"
+      ]
+    },
+    {
+      "id": "spinner-check",
+      "topic": "Chance and reasoning",
+      "title": "Is one short run enough?",
+      "summary": "Compare variation in short trials with a combined result.",
+      "scenario": "One of four equally sized spinner sections is blue. Four groups compare sets of twenty practice spins. They expect about one quarter of many spins to be blue.",
+      "evidence": {
+        "caption": "Practice spinner trials",
+        "note": "Every group used the same spinner for twenty spins.",
+        "columns": [
+          "Trial",
+          "Blue results"
+        ],
+        "rows": [
+          [
+            "First",
+            1
+          ],
+          [
+            "Second",
+            7
+          ],
+          [
+            "Third",
+            6
+          ],
+          [
+            "Fourth",
+            6
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "What share of all eighty spins landed on blue?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "20/80, or 1/4.",
+              "feedback": "The four blue counts add to 20."
+            },
+            {
+              "text": "1/20.",
+              "feedback": "That describes the first set only."
+            },
+            {
+              "text": "19/60.",
+              "feedback": "That leaves the first set out."
+            }
+          ]
+        },
+        {
+          "question": "Which claim follows from the data?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The combined result matches a quarter, while trial counts vary.",
+              "feedback": "The grouped results fit the prediction without requiring every trial to match."
+            },
+            {
+              "text": "Every future set of twenty will give five blues.",
+              "feedback": "Chance results can vary."
+            },
+            {
+              "text": "The first trial proves blue was impossible.",
+              "feedback": "Blue occurred once, so it was possible."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain how a first result of one blue fits the whole set of results.",
+      "example": "Short runs can vary. The later groups got more blues. Together 20 of 80 were blue, which matches a quarter here without guaranteeing future results.",
+      "extension": "Compare a short and longer trial with your own paper spinner. Explain how certain you are about your estimate.",
+      "lessons": [
+        "predict-chance-counts",
+        "experimental-chance"
+      ]
+    }
+  ]
+}

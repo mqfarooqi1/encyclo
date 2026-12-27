@@ -150,15 +150,20 @@ def _run_checks() -> None:
         _check("curriculum styles are wired into the app", b"/css/curriculum.css" in response.read())
     with urllib.request.urlopen(f"{BASE}/js/curriculum.js", timeout=10) as response:
         _check("serves the curriculum module", "javascript" in response.headers["Content-Type"])
-    for module in ("maths-practice", "lesson-models", "study-plan"):
+    for module in ("maths-practice", "lesson-models", "study-plan", "investigations"):
         with urllib.request.urlopen(f"{BASE}/js/{module}.js", timeout=10) as response:
             _check(f"serves the {module} module", "javascript" in response.headers["Content-Type"])
     with urllib.request.urlopen(f"{BASE}/curriculum/study-weeks.json", timeout=10) as response:
         plans = json.load(response)
+    with urllib.request.urlopen(f"{BASE}/curriculum/investigations.json", timeout=10) as response:
+        investigations = json.load(response)
+    with urllib.request.urlopen(f"{BASE}/media/fieldwork-desk.webp", timeout=10) as response:
+        _check("bundles the fieldwork artwork", response.headers["Content-Type"] == "image/webp"
+               and response.read(12)[8:12] == b"WEBP")
     for year in (3, 5):
         with urllib.request.urlopen(f"{BASE}/curriculum/year-{year}.json", timeout=10) as response:
             lessons = json.load(response)
-        _check(f"bundles Year {year} lessons", len(lessons) >= 150, f"{len(lessons)} lessons")
+        _check(f"bundles Year {year} lessons", len(lessons) >= 168, f"{len(lessons)} lessons")
         _check(f"Year {year} includes every subject", {lesson["subject"] for lesson in lessons} == {
             "science", "maths", "english", "hass", "technology", "arts", "health", "languages", "thinking",
         })
@@ -168,6 +173,9 @@ def _run_checks() -> None:
         _check(f"Year {year} study plan links to 60 local lessons", len(scheduled) == 60 and scheduled <= {
             lesson["id"] for lesson in lessons
         })
+        linked = {slug for item in investigations[str(year)] for slug in item["lessons"]}
+        _check(f"Year {year} has eight investigations with local lesson links",
+               len(investigations[str(year)]) == 8 and linked <= {lesson["id"] for lesson in lessons})
 
 
 def main(argv: list[str]) -> int:

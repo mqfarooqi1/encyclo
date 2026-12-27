@@ -42,8 +42,8 @@ Landing page: **<https://mqfarooqi1.github.io/encyclo/>**.
 
 ## Australian Curriculum · Years 3 & 5
 
-Open **Years 3 & 5** from the main navigation or Kids Mode. There are **308
-lessons**, with 150 for Year 3 and 158 for Year 5. Search for a topic or filter
+Open **Years 3 & 5** from the main navigation or Kids Mode. There are **344
+lessons**, with 168 for Year 3 and 176 for Year 5. Search for a topic or filter
 by subject, hands-on project, interactive model or reasoning activity. The lessons cover maths, science, English,
 humanities, technologies, the arts, health and physical education, languages and
 thinking skills. Each pairs a worked example or explanation with a quick check
@@ -57,6 +57,13 @@ five offline activities with maths, science, a fun challenge and a discussion
 prompt. Choose any week and tick an activity once you finish it. Completed
 activities and quick checks are saved separately by year in the browser used to
 open the app.
+
+The **Investigation Lab** has eight cases for each year. Children read a short
+scenario and a table of clues, answer one question at a time, then explain a
+choice in their own words. An example response and an extra activity are there
+to compare with their work. The lab saves checked answers and written notes
+in the browser. All cases, charts, artwork and linked lessons are bundled for
+offline use.
 
 Both years have at least one mapped lesson for every Mathematics and Science
 content description in Australian Curriculum v9.0. The other learning areas
@@ -251,7 +258,7 @@ behaviour the product wants.
 | Gap | Why |
 |---|---|
 | Only 57 articles are authored | The other 13,646 are imported reference text, labelled as such on every page and excluded from Kids Mode. Writing an article at four levels with per-claim citations is the cost; importing under a licence is the honest way to have a library as well. |
-| No bundled imagery | The media *schema* is complete, but shipping images means verifying licences. Articles use generated covers rather than unverified third-party media. |
+| Limited article imagery | Articles use generated covers. The learning hub and Investigation Lab share an original bundled photograph-style illustration. |
 | Source links show "unverified" | Correct and intentional. A URL is only promoted to `verified` by the link checker, which needs network access (`ENCARTA_ALLOW_NETWORK=1`). |
 | Maps show places, not vector basemaps | Place data and R-Tree spatial indexing are in place; an offline basemap needs a licensed tile set. |
 | Update pipeline is schema + review queue | Proposal, diff, audit and approval tables exist and are enforced; the retrieval agent that generates proposals is not written. |
@@ -313,6 +320,12 @@ python run.py serve      # run the application
 Code: **Apache-2.0** (see `LICENSE`). Original article text: **CC BY-SA 4.0**.
 Third-party sources are credited per article and are not redistributed —
 this project stores bibliographic references, not source content.
+
+The [fieldwork desk illustration](src/encarta/web/static/media/fieldwork-desk.webp)
+was created for the learning hub with built-in ImageGen. The prompt asked for a
+sunlit Australian primary school fieldwork desk with a magnifying glass over a
+eucalyptus leaf, an unlettered notebook with a bar chart, river stones, a blue
+ruler, a pencil and a folded-paper bridge in a landscape editorial photograph.
 
 This project takes inspiration from the *idea* of a rich offline educational
 encyclopaedia. It contains no Microsoft Encarta content, code, imagery or
