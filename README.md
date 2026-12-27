@@ -42,8 +42,8 @@ Landing page: **<https://mqfarooqi1.github.io/encyclo/>**.
 
 ## Australian Curriculum · Years 3 & 5
 
-Open **Years 3 & 5** from the main navigation or Kids Mode. There are **404
-lessons**, with 198 for Year 3 and 206 for Year 5. Search for a topic or filter
+Open **Years 3 & 5** from the main navigation or Kids Mode. There are **464
+lessons**, with 228 for Year 3 and 236 for Year 5. Search for a topic or filter
 by subject, hands-on project, interactive model or reasoning activity. The lessons cover maths, science, English,
 humanities, technologies, the arts, health and physical education, languages and
 thinking skills. Each pairs a worked example or explanation with a quick check
@@ -52,13 +52,14 @@ instructions and an extension. Interactive models let children change the size
 of an array, compare fraction bars and explore shadows. **Practise maths**
 generates fresh problems with hints for 16 skills across the two years.
 
-Choose **Weekly study plan** for 18 flexible weeks per year. Each week links to
+Choose **Weekly study plan** for 24 flexible weeks per year. Each week links to
 five offline activities with maths, science, a fun challenge and a discussion
 prompt. Choose any week and tick an activity once you finish it. Completed
 activities and quick checks are saved separately by year in the browser used to
-open the app.
+open the app. In Weeks 19–24, Friday’s projects include a materials list, steps,
+an extra challenge and an example of how to explain an answer.
 
-The **Investigation Lab** has 12 cases for each year. Children read a short
+The **Investigation Lab** has 16 cases for each year. Children read a short
 scenario and a table of clues, answer one question at a time, then explain a
 choice in their own words. An example response and an extra activity are there
 to compare with their work. The lab saves checked answers and written notes
