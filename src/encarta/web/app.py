@@ -266,6 +266,9 @@ class WSGIApp:
         if not candidate.is_file():
             return None
         content_type, _ = mimetypes.guess_type(candidate.name)
+        # The Windows registry can report a different type for this bundled format.
+        if candidate.suffix.lower() == ".webp":
+            content_type = "image/webp"
         # Hashed asset names are not used yet, so keep caching conservative.
         cache = "public, max-age=3600" if candidate.suffix in {".woff2", ".png", ".svg"} else "no-cache"
         return Response(

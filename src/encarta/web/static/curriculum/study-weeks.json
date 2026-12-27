@@ -143,6 +143,78 @@
         "science-in-pictures",
         "family-exhibition"
       ]
+    },
+    {
+      "title": "The school snack stall",
+      "goal": "Make totals in two ways and test an idea for keeping a snack cool.",
+      "reflection": "What could you change at the stall without changing the total or making the cooling test unfair?",
+      "lessons": [
+        "coin-combinations",
+        "chilly-snack-wrap",
+        "count-snack-trays",
+        "stall-job-card",
+        "fair-counter-queue"
+      ]
+    },
+    {
+      "title": "Garden detectives",
+      "goal": "Use fractions and measurements to explore how plants spread.",
+      "reflection": "What would help someone follow your directions or check your measurements?",
+      "lessons": [
+        "seed-bed-thirds",
+        "seeds-on-the-move",
+        "gardener-broken-ruler",
+        "picture-garden-route",
+        "seed-shape-prints"
+      ]
+    },
+    {
+      "title": "A wet-day plan",
+      "goal": "Read a timetable, test a material and use class data to choose a game.",
+      "reflection": "When should you trust a class vote, and what would you check before making a choice?",
+      "lessons": [
+        "wet-day-library-clock",
+        "wet-bag-test",
+        "inside-game-chart",
+        "wet-day-point-of-view",
+        "quiet-paper-game"
+      ]
+    },
+    {
+      "title": "Find your way through the park",
+      "goal": "Use turns, landmarks and helpful signs to give clear directions.",
+      "reflection": "When could the same set of directions lead two people to different places?",
+      "lessons": [
+        "park-quarter-turns",
+        "stone-path-pick",
+        "park-route-landmarks",
+        "park-sign-many-readers",
+        "park-route-missing-clue"
+      ]
+    },
+    {
+      "title": "Build a pocket museum",
+      "goal": "Use totals, shapes and temperature clues to make exhibits visitors can explore.",
+      "reflection": "What can your display show clearly, and what would visitors still need to ask?",
+      "lessons": [
+        "museum-ticket-exchange",
+        "museum-ice-puddle",
+        "museum-box-faces",
+        "museum-object-label",
+        "mirror-message-print"
+      ]
+    },
+    {
+      "title": "Playground problem-solvers",
+      "goal": "Compare chance, check numbers and improve a game with reasons.",
+      "reflection": "What changed your mind during a game, and which clue helped most?",
+      "lessons": [
+        "playground-lucky-colour",
+        "two-tiny-animals",
+        "scoreboard-balance",
+        "playground-rule-trial",
+        "playground-clue-chain"
+      ]
     }
   ],
   "5": [
@@ -288,6 +360,78 @@
         "odd-shaped-floor",
         "science-communication",
         "garden-budget"
+      ]
+    },
+    {
+      "title": "Pack for a class excursion",
+      "goal": "Compare masses, read a timetable and decide which designs suit a longer trip.",
+      "reflection": "What would you check first if the trip changed at the last minute?",
+      "lessons": [
+        "excursion-pack-mass",
+        "cold-box-particles",
+        "city-station-transfer",
+        "excursion-map-for-all",
+        "choose-trip-criteria"
+      ]
+    },
+    {
+      "title": "Design for a wetland",
+      "goal": "Use coordinates, compare chances and support a recommendation with evidence.",
+      "reflection": "Which conclusion depends on your evidence, and which part is still a prediction?",
+      "lessons": [
+        "wetland-coordinate-loop",
+        "wetland-leg-clues",
+        "wetland-colour-sample",
+        "wetland-community-proposal",
+        "boardwalk-if-one-thing-changes"
+      ]
+    },
+    {
+      "title": "Solve the book-fair puzzle",
+      "goal": "Calculate sale prices, test a page light and check what a sale claim really says.",
+      "reflection": "How can a claim about a sale sound impressive and still need more information?",
+      "lessons": [
+        "book-fair-discount",
+        "page-light-through-paper",
+        "book-fair-cartons",
+        "book-sale-fine-print",
+        "book-bundle-counteroffer"
+      ]
+    },
+    {
+      "title": "Put on a shadow show",
+      "goal": "Measure stage space and angles, then use light and viewpoint to tell a story.",
+      "reflection": "What is the difference between turning a prop and moving the light?",
+      "lessons": [
+        "stage-floor-tiles",
+        "shadow-puppet-distance",
+        "prop-turn-angle",
+        "shadow-show-direction-cards",
+        "shadow-scene-shot-list"
+      ]
+    },
+    {
+      "title": "Make sense of school data",
+      "goal": "Compare graphs carefully, repeat an observation and report what the evidence really shows.",
+      "reflection": "Which missing detail would make you more confident using your school data?",
+      "lessons": [
+        "library-dot-plot-clusters",
+        "repeat-bird-lookout",
+        "library-graph-gaps",
+        "old-map-new-date",
+        "fair-feedback-data"
+      ]
+    },
+    {
+      "title": "Host a space fair",
+      "goal": "Share exhibit space, cycle through demonstrations and explain what models can show.",
+      "reflection": "What does a useful model leave out, and when would that missing detail matter?",
+      "lessons": [
+        "space-fair-fraction-wall",
+        "space-light-moon",
+        "space-demo-repeat-times",
+        "space-word-in-context",
+        "space-model-check"
       ]
     }
   ]
