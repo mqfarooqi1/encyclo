@@ -34,10 +34,7 @@ def call(app, path, method="GET", body=None):
 
     chunks = app(environ, start_response)
     raw = b"".join(chunks)
-    try:
-        data = json.loads(raw)
-    except json.JSONDecodeError:
-        data = raw
+    data = json.loads(raw) if captured["headers"].get("Content-Type", "").startswith("application/json") else raw
     return captured["status"], data, captured["headers"]
 
 
@@ -88,6 +85,42 @@ def test_curriculum_covers_maths_and_science_content_codes(app, year, maths_coun
     reasoning = [lesson["reasoning"] for lesson in lessons if "reasoning" in lesson]
     assert len(reasoning) >= 10
     assert all(task["prompt"].strip() and task["example"].strip() for task in reasoning)
+
+
+@pytest.mark.parametrize("year", [3, 5])
+def test_investigation_lab_evidence_checks_and_lesson_links(app, year):
+    status, bank, _ = call(app, "/curriculum/investigations.json")
+    assert status == 200
+    status, lessons, _ = call(app, f"/curriculum/year-{year}.json")
+    assert status == 200
+    lesson_ids = {lesson["id"] for lesson in lessons}
+    investigations = bank[str(year)]
+    assert len({item["id"] for item in investigations}) == len(investigations) == 8
+
+    for item in investigations:
+        assert all(item[field].strip() for field in ("title", "scenario", "prompt", "example", "extension"))
+        assert item["lessons"] and set(item["lessons"]) <= lesson_ids
+        evidence = item["evidence"]
+        assert len(evidence["rows"]) >= 2
+        assert all(len(row) == len(evidence["columns"]) for row in evidence["rows"])
+        if "chart" in evidence:
+            chart = evidence["chart"]
+            assert 0 < chart < len(evidence["columns"])
+            assert all(isinstance(row[chart], (int, float)) and row[chart] >= 0 for row in evidence["rows"])
+            assert any(row[chart] > 0 for row in evidence["rows"])
+        assert len(item["checks"]) == 2
+        for check in item["checks"]:
+            assert check["question"].strip()
+            assert len(check["options"]) == 3 and 0 <= check["correct"] < 3
+            assert len({choice["text"] for choice in check["options"]}) == 3
+            assert all(choice["text"].strip() and choice["feedback"].strip() for choice in check["options"])
+
+
+def test_curriculum_illustration_is_bundled(app):
+    status, data, headers = call(app, "/media/fieldwork-desk.webp")
+    assert status == 200
+    assert headers["Content-Type"] == "image/webp"
+    assert data[:4] == b"RIFF" and data[8:12] == b"WEBP"
 
 
 def test_security_headers_are_present(app):

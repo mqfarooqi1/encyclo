@@ -1,7 +1,8 @@
-import { el, hashString } from './dom.js';
+import { el, hashString, readingParagraphs } from './dom.js';
 import { mathsPractice } from './maths-practice.js';
 import { lessonModels } from './lesson-models.js';
 import { activityCheckbox, loadStudyWeeks, planUrl, studyPlanView } from './study-plan.js';
+import { FIELDWORK_IMAGE, investigationUrl, investigationView } from './investigations.js';
 
 const SUBJECTS = {
   science: { name: 'Science', icon: '🔍', description: 'Observe, predict and test your ideas.' },
@@ -149,20 +150,25 @@ function overview(year, lessons) {
     el('header', { class: 'curriculum-hero' },
       el('div', { class: 'curriculum-hero-copy' },
         el('p', { class: 'eyebrow' }, 'Australian Curriculum v9.0'),
-        el('h1', {}, 'What will you figure out today?'),
-        el('p', {}, 'Pick a short lesson, check your thinking and try a challenge away from the screen.'),
+        el('h1', {}, `Explore Year ${year}`),
+        el('p', {}, 'Follow a study plan, investigate real-world questions or find a lesson you’re curious about.'),
         yearNavigation(year)),
-      el('div', { class: 'curriculum-progress' },
-        el('strong', {}, `Year ${year} progress`),
+      el('img', { src: FIELDWORK_IMAGE, alt: '', width: 1280, height: 853, decoding: 'async' })),
+    el('nav', { class: 'curriculum-choices', 'aria-label': 'Ways to learn' },
+      el('div', {}, el('a', { href: planUrl(year) }, 'Weekly study plan'),
+        el('p', {}, 'Work through five short activities each week.')),
+      el('div', {}, el('a', { href: investigationUrl(year) }, 'Investigation Lab'),
+        el('p', {}, 'Compare clues, make a decision and explain it.')),
+      el('div', {}, el('a', { href: url(year, 'practice') }, 'Practise maths'),
+        el('p', {}, 'Get a fresh question whenever you’re ready.'))),
+    el('div', { class: 'curriculum-progress' },
+      el('div', {}, el('strong', {}, `Year ${year} progress`),
         el('progress', { value: count, max: lessons.length, 'aria-label': `Year ${year} quick checks completed` }),
-        el('p', {}, `${count} of ${lessons.length} quick checks completed`),
-        el('div', { class: 'curriculum-actions' },
-          el('a', { class: 'btn primary', href: planUrl(year) }, 'Weekly study plan'),
-          el('button', { class: 'btn ghost', type: 'button', onclick: () => {
-            const lesson = draw[Math.floor(Math.random() * draw.length)];
-            window.location.hash = url(year, lesson.id);
-          } }, 'Surprise me'),
-          el('a', { class: 'btn ghost', href: url(year, 'practice') }, 'Practise maths')))),
+        el('p', {}, `${count} of ${lessons.length} quick checks completed`)),
+      el('button', { class: 'btn ghost', type: 'button', onclick: () => {
+        const lesson = draw[Math.floor(Math.random() * draw.length)];
+        window.location.hash = url(year, lesson.id);
+      } }, 'Surprise me')),
     lessonCatalogue(year, lessons, completed),
     parentNotes(year));
 }
@@ -210,7 +216,7 @@ function lessonView(year, lesson, lessons, plan) {
       plan ? `← Back to Week ${plan.week}` : `← All Year ${year} lessons`),
     el('header', { class: 'curriculum-lesson-title' },
       el('p', { class: 'eyebrow' }, `Year ${year} · ${subject.name}`),
-      el('h1', {}, lesson.title), el('p', {}, lesson.learn)),
+      el('h1', {}, lesson.title), el('div', { class: 'curriculum-reading' }, readingParagraphs(lesson.learn, year))),
     lesson.model && lessonModels[lesson.model]?.(year),
     el('div', { class: 'curriculum-lesson-panels' }, quickCheck(year, lesson),
       el('section', { class: 'curriculum-panel curriculum-activity' },
@@ -234,6 +240,10 @@ export async function curriculumPlanView(year, week, slug) {
   if (lesson) return lessonView(year, lesson, lessons, { week, lessons: planned.lessons });
   return el('div', { class: 'wrap curriculum' }, el('h1', {}, 'Study activity unavailable'),
     el('a', { href: planUrl(year, planned ? week : null) }, `Back to the Year ${year} study plan`));
+}
+
+export async function curriculumLabView(year, slug) {
+  return investigationView(year, slug, await loadLessons(year));
 }
 
 export async function curriculumView(year = '3', slug) {

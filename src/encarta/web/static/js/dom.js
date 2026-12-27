@@ -89,3 +89,14 @@ export function gradientFor(slug) {
   const [a, b] = PALETTES[seed % PALETTES.length];
   return `linear-gradient(${90 + (seed >> 3) % 180}deg, ${a}, ${b})`;
 }
+export function readingParagraphs(text, year) {
+  if (!Intl.Segmenter) return [el('p', {}, text)];
+  const sentences = Array.from(new Intl.Segmenter('en-AU', { granularity: 'sentence' }).segment(text),
+    ({ segment }) => segment.trim()).filter(Boolean);
+  const perParagraph = year === '3' ? 1 : 2;
+  const paragraphs = [];
+  for (let start = 0; start < sentences.length; start += perParagraph) {
+    paragraphs.push(el('p', {}, sentences.slice(start, start + perParagraph).join(' ')));
+  }
+  return paragraphs;
+}
