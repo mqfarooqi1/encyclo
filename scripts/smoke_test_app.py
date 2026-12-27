@@ -160,22 +160,23 @@ def _run_checks() -> None:
     with urllib.request.urlopen(f"{BASE}/media/fieldwork-desk.webp", timeout=10) as response:
         _check("bundles the fieldwork artwork", response.headers["Content-Type"] == "image/webp"
                and response.read(12)[8:12] == b"WEBP")
-    for year in (3, 5):
+    for year, minimum_lessons in ((3, 198), (5, 206)):
         with urllib.request.urlopen(f"{BASE}/curriculum/year-{year}.json", timeout=10) as response:
             lessons = json.load(response)
-        _check(f"bundles Year {year} lessons", len(lessons) >= 168, f"{len(lessons)} lessons")
+        _check(f"bundles Year {year} lessons", len(lessons) >= minimum_lessons, f"{len(lessons)} lessons")
         _check(f"Year {year} includes every subject", {lesson["subject"] for lesson in lessons} == {
             "science", "maths", "english", "hass", "technology", "arts", "health", "languages", "thinking",
         })
         _check(f"Year {year} includes hands-on projects", sum(bool(lesson.get("steps")) for lesson in lessons) >= 4)
         _check(f"Year {year} includes interactive models", sum(bool(lesson.get("model")) for lesson in lessons) >= 4)
-        scheduled = {slug for week in plans[str(year)] for slug in week["lessons"]}
-        _check(f"Year {year} study plan links to 60 local lessons", len(scheduled) == 60 and scheduled <= {
-            lesson["id"] for lesson in lessons
-        })
+        lesson_ids = {lesson["id"] for lesson in lessons}
+        weeks = plans[str(year)]
+        scheduled = {slug for week in weeks for slug in week["lessons"]}
+        _check(f"Year {year} study plan links to 90 local lessons",
+               len(weeks) == 18 and len(scheduled) == 90 and scheduled <= lesson_ids)
         linked = {slug for item in investigations[str(year)] for slug in item["lessons"]}
-        _check(f"Year {year} has eight investigations with local lesson links",
-               len(investigations[str(year)]) == 8 and linked <= {lesson["id"] for lesson in lessons})
+        _check(f"Year {year} has 12 investigations with local lesson links",
+               len(investigations[str(year)]) == 12 and linked <= lesson_ids)
 
 
 def main(argv: list[str]) -> int:

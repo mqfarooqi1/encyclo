@@ -605,6 +605,316 @@
         "compare-an-old-photo",
         "ask-local-history"
       ]
+    },
+    {
+      "id": "snack-stall-change-case",
+      "topic": "Money and reasoning",
+      "title": "The missing change at the snack stall",
+      "summary": "Check a pretend receipt and find the change that is missing.",
+      "scenario": "At the school fair, a token stall sells snacks for play money. Sam pays with $5. The helper writes $2 change on the receipt. Use the list of prices to check it.",
+      "evidence": {
+        "caption": "Pretend snack prices",
+        "note": "Sam buys one fruit cup and two crackers.",
+        "columns": [
+          "Item",
+          "Price in cents"
+        ],
+        "rows": [
+          [
+            "Fruit cup",
+            150
+          ],
+          [
+            "Cracker",
+            60
+          ],
+          [
+            "Banana",
+            90
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "What is Sam’s total in cents?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "270c.",
+              "feedback": "Two crackers cost 120c, and 150c + 120c = 270c."
+            },
+            {
+              "text": "210c.",
+              "feedback": "That counts only one cracker."
+            },
+            {
+              "text": "330c.",
+              "feedback": "That counts three crackers instead of two."
+            }
+          ]
+        },
+        {
+          "question": "How much change should Sam get from $5?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "$2.30.",
+              "feedback": "Start with 500c and subtract 270c to get 230c."
+            },
+            {
+              "text": "$2.00.",
+              "feedback": "Paying 270c and receiving 200c uses only 470c of the original 500c."
+            },
+            {
+              "text": "$2.70.",
+              "feedback": "That is what the snacks cost."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain how you would show a helper that the change should be different.",
+      "example": "The total is $2.70. If I add $2.30 change, I get the original $5. The amount written on the receipt is 30c short.",
+      "extension": "Replace one cracker with a banana. Work out the new change and show it in two ways.",
+      "lessons": [
+        "coin-combinations",
+        "stall-job-card"
+      ]
+    },
+    {
+      "id": "bag-cover-evidence-case",
+      "topic": "Fair testing",
+      "title": "Whose library bag stayed dry?",
+      "summary": "Spot the difference between a useful result and an unfair comparison.",
+      "scenario": "Three learners tested covers on matching paper slips. A grown-up helped them add drops of water. They counted the wet spots after one minute. Use their notes to see which covers can be compared fairly.",
+      "evidence": {
+        "caption": "Practice results from one test",
+        "note": "Every cover was the same size. Fewer wet spots means less water reached the slip in this test.",
+        "columns": [
+          "Cover",
+          "Drops added",
+          "Wet spots"
+        ],
+        "rows": [
+          [
+            "Baking paper",
+            6,
+            1
+          ],
+          [
+            "Thin cloth",
+            6,
+            4
+          ],
+          [
+            "Cardboard",
+            2,
+            0
+          ]
+        ],
+        "chart": 2
+      },
+      "checks": [
+        {
+          "question": "Which two covers are fairest to compare?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Baking paper and thin cloth.",
+              "feedback": "Both had six drops and were checked after one minute."
+            },
+            {
+              "text": "Thin cloth and cardboard.",
+              "feedback": "These received different amounts of water."
+            },
+            {
+              "text": "Baking paper and cardboard.",
+              "feedback": "These also received different amounts of water."
+            }
+          ]
+        },
+        {
+          "question": "Which statement matches the fair comparison?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Fewer wet spots appeared under baking paper than under thin cloth.",
+              "feedback": "There was one spot instead of four."
+            },
+            {
+              "text": "Cardboard always keeps a bag dry.",
+              "feedback": "Cardboard received only two drops in this test."
+            },
+            {
+              "text": "Thin cloth kept all the water out.",
+              "feedback": "Four wet spots appeared under it."
+            }
+          ]
+        }
+      ],
+      "prompt": "Use the numbers to recommend a cover. Say what you would do with the cardboard next.",
+      "example": "I would choose baking paper over thin cloth for this test. I would give the cardboard six drops next time before comparing it with the others.",
+      "extension": "Plan a second test with a ten-minute wait. List two things you would keep the same.",
+      "lessons": [
+        "wet-bag-test",
+        "chilly-snack-wrap"
+      ]
+    },
+    {
+      "id": "lost-toy-map-case",
+      "topic": "Maps and careful clues",
+      "title": "The missing playground mascot",
+      "summary": "Combine two location clues to find the toy.",
+      "scenario": "A class hides a toy mascot in the playground during a game. A helper says the toy is at a spot with a bench and is not beside water. You have checked three places and written their features in a table.",
+      "evidence": {
+        "caption": "Playground places",
+        "note": "These are invented places for this puzzle.",
+        "columns": [
+          "Place",
+          "Has a bench?",
+          "Beside water?"
+        ],
+        "rows": [
+          [
+            "Picnic shelter",
+            "Yes",
+            "No"
+          ],
+          [
+            "Pond path",
+            "Yes",
+            "Yes"
+          ],
+          [
+            "Sandpit",
+            "No",
+            "No"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which place matches both clues?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The picnic shelter.",
+              "feedback": "It has a bench and is away from water."
+            },
+            {
+              "text": "The pond path.",
+              "feedback": "Its bench matches, but it is beside water."
+            },
+            {
+              "text": "The sandpit.",
+              "feedback": "It is away from water, but has no bench."
+            }
+          ]
+        },
+        {
+          "question": "If you knew only ‘away from water’, which two places could match?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The picnic shelter and sandpit.",
+              "feedback": "Both have ‘No’ in the water column."
+            },
+            {
+              "text": "The pond path and sandpit.",
+              "feedback": "The pond path is beside water."
+            },
+            {
+              "text": "Only the sandpit.",
+              "feedback": "The shelter also fits the water clue."
+            }
+          ]
+        }
+      ],
+      "prompt": "Explain which clue you checked first. Would checking in the opposite order change your answer?",
+      "example": "I checked which places had a bench, then ruled out the pond path because it is beside water. Checking the water clue first would still leave only the shelter after both checks.",
+      "extension": "Draw a map with four places. Write two clues so either one alone fits two places, but together they fit just one.",
+      "lessons": [
+        "park-route-landmarks",
+        "park-route-missing-clue"
+      ]
+    },
+    {
+      "id": "museum-box-evidence-case",
+      "topic": "Measurement and design",
+      "title": "Pack the pocket museum",
+      "summary": "Pick a box that fits an exhibit with space for padding.",
+      "scenario": "A pretend museum must move a model that is 16 cm long and 8 cm wide. It needs 1 cm of padding on each side and each end. Assume all the boxes are tall enough and the model stays flat, with its long side pointing along the box’s length.",
+      "evidence": {
+        "caption": "Measurements inside the boxes",
+        "note": "Each box is a rectangle. Measure the inside, where the model actually goes.",
+        "columns": [
+          "Box",
+          "Inside length (cm)",
+          "Inside width (cm)"
+        ],
+        "rows": [
+          [
+            "Red",
+            17,
+            10
+          ],
+          [
+            "Green",
+            18,
+            10
+          ],
+          [
+            "Yellow",
+            20,
+            9
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "How much space is needed including the padding?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "18 cm long and 10 cm wide.",
+              "feedback": "Add 2 cm to the length and 2 cm to the width."
+            },
+            {
+              "text": "17 cm long and 9 cm wide.",
+              "feedback": "That only adds padding to one end and one side."
+            },
+            {
+              "text": "18 cm long and 8 cm wide.",
+              "feedback": "Padding has been added only at the ends."
+            }
+          ]
+        },
+        {
+          "question": "Which box fits with the padding?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Green.",
+              "feedback": "It has at least 18 cm of length and 10 cm of width inside."
+            },
+            {
+              "text": "Red.",
+              "feedback": "It is wide enough but 1 cm short on length."
+            },
+            {
+              "text": "Yellow.",
+              "feedback": "It is long enough but 1 cm short on width."
+            }
+          ]
+        }
+      ],
+      "prompt": "Why might the museum use the inside measurements of each box?",
+      "example": "The model and padding sit inside the box. Measuring the outside might include the thickness of the cardboard and make the space look larger.",
+      "extension": "Draw the model and its padding on squared paper. Try a version that needs 2 cm of padding on each side and end.",
+      "lessons": [
+        "gardener-broken-ruler",
+        "museum-box-faces"
+      ]
     }
   ],
   "5": [
@@ -1211,6 +1521,332 @@
       "lessons": [
         "predict-chance-counts",
         "experimental-chance"
+      ]
+    },
+    {
+      "id": "excursion-connection-case",
+      "topic": "Timetables and trade-offs",
+      "title": "The class has to catch a train",
+      "summary": "Choose a route and see what happens when it runs late.",
+      "scenario": "The class leaves an excursion venue at 13:40. It needs to be at the train door by 14:07 and wants at least five spare minutes. Each route below includes all walking time. Work out which routes work as planned and what a delay could change.",
+      "evidence": {
+        "caption": "Pretend return routes",
+        "note": "Times are measured from when the class leaves the venue.",
+        "columns": [
+          "Route",
+          "Walk (min)",
+          "Ride (min)"
+        ],
+        "rows": [
+          [
+            "Museum Road",
+            11,
+            10
+          ],
+          [
+            "Park Road",
+            8,
+            16
+          ],
+          [
+            "River Road",
+            5,
+            14
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which routes allow at least five spare minutes?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Museum Road and River Road.",
+              "feedback": "They take 21 and 19 minutes, leaving six and eight minutes."
+            },
+            {
+              "text": "Park Road only.",
+              "feedback": "Its 24-minute trip leaves only three minutes."
+            },
+            {
+              "text": "All three routes.",
+              "feedback": "All get there before 14:07, but Park Road misses the five-minute buffer."
+            }
+          ]
+        },
+        {
+          "question": "A delay adds four minutes to River Road only. Which route now allows five spare minutes?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Museum Road only.",
+              "feedback": "River Road would arrive at 14:03 and leave only four spare minutes."
+            },
+            {
+              "text": "River Road only.",
+              "feedback": "Its new travel time is 23 minutes, leaving four minutes."
+            },
+            {
+              "text": "Park Road only.",
+              "feedback": "Its time remains 24 minutes, leaving three spare minutes."
+            }
+          ]
+        }
+      ],
+      "prompt": "Choose a route if delays are common on River Road and explain what a change in the train time would do.",
+      "example": "I would choose Museum Road because it leaves six spare minutes without relying on River Road. If the train moved five minutes earlier, the planned buffer would drop to one minute.",
+      "extension": "Recalculate all three buffers for a train leaving at 14:12. Which choices would that give the class?",
+      "lessons": [
+        "city-station-transfer",
+        "choose-trip-criteria"
+      ]
+    },
+    {
+      "id": "wetland-survey-case",
+      "topic": "Science evidence and sampling",
+      "title": "Can one wetland count tell the whole story?",
+      "summary": "Check a bold claim against the way the data were collected.",
+      "scenario": "Two volunteers count visible wading birds at a pretend wetland. They want to know whether more birds use the reed edge or the open shallows. The notes show how and when they counted.",
+      "evidence": {
+        "caption": "Practice bird counts",
+        "note": "Each row is a separate observation. The counts are birds seen, not a headcount of all birds living there.",
+        "columns": [
+          "Location",
+          "Time of day",
+          "Minutes watched",
+          "Birds seen"
+        ],
+        "rows": [
+          [
+            "Reed edge",
+            "Morning",
+            10,
+            6
+          ],
+          [
+            "Open shallows",
+            "Morning",
+            10,
+            4
+          ],
+          [
+            "Reed edge",
+            "Afternoon",
+            20,
+            11
+          ],
+          [
+            "Open shallows",
+            "Afternoon",
+            10,
+            5
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which comparison offers the best evidence about the location on that day?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Compare the two morning counts.",
+              "feedback": "Both lasted ten minutes and took place in the same part of the day."
+            },
+            {
+              "text": "Compare the two reed-edge counts.",
+              "feedback": "This compares times at one place, and the watches had different lengths."
+            },
+            {
+              "text": "Compare the reed edge afternoon with the open shallows morning.",
+              "feedback": "Both time of day and watch length differ."
+            }
+          ]
+        },
+        {
+          "question": "What is a fair next step before making a claim about where birds usually go?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Repeat matched ten-minute watches at both sites over several days.",
+              "feedback": "Repetition can test whether the pattern happens again."
+            },
+            {
+              "text": "Double the larger count.",
+              "feedback": "Changing the number adds no new evidence."
+            },
+            {
+              "text": "Ignore the locations with fewer birds.",
+              "feedback": "Leaving them out makes it impossible to compare sites fairly."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write a cautious conclusion from the morning data. What would you want to check on more days?",
+      "example": "On this morning, six birds were seen at the reed edge and four in the shallows in equal-length watches. I would repeat matched watches to see if that pattern holds.",
+      "extension": "Make a table for three mornings and two sites. Add a weather column so observers can record conditions.",
+      "lessons": [
+        "repeat-bird-lookout",
+        "wetland-leg-clues"
+      ]
+    },
+    {
+      "id": "book-fair-value-case",
+      "topic": "Percentages and decisions",
+      "title": "The best book-fair choice",
+      "summary": "Compare a discount, a fee and how many books you need.",
+      "scenario": "A class needs two books tonight for its reading table. Each option offers two copies of the same titles. The class can spend up to $30 including fees. This is a pretend sale with exact prices.",
+      "evidence": {
+        "caption": "Comparing three offers",
+        "note": "Both copies get the listed discount. Packing fees apply once to each order.",
+        "columns": [
+          "Option",
+          "List price each",
+          "Discount",
+          "Fee"
+        ],
+        "rows": [
+          [
+            "A",
+            "$16",
+            "25%",
+            "$3"
+          ],
+          [
+            "B",
+            "$14",
+            "None",
+            "$4"
+          ],
+          [
+            "C",
+            "$20",
+            "50%",
+            "$6"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "What is the total cost of option A?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "$27.",
+              "feedback": "Two books at $12 each plus $3 gives $27."
+            },
+            {
+              "text": "$24.",
+              "feedback": "That is the discounted book cost before adding the fee."
+            },
+            {
+              "text": "$35.",
+              "feedback": "That includes the $3 fee but leaves out the discount."
+            }
+          ]
+        },
+        {
+          "question": "Which offer meets the budget and costs the least?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Option C.",
+              "feedback": "It costs $26 in total, a dollar less than A."
+            },
+            {
+              "text": "Option A.",
+              "feedback": "Its total is within the budget but is still $1 more than C."
+            },
+            {
+              "text": "Option B.",
+              "feedback": "Its two books and fee cost $32, so it is over budget."
+            }
+          ]
+        }
+      ],
+      "prompt": "Would ‘Choose the lowest list price’ work for this decision? Use two offers to show why.",
+      "example": "Option B has the lowest list price but costs $32 with the fee. Option C has a higher list price but its discount and fee bring the total to $26.",
+      "extension": "Change C’s fee to $8. Recalculate the price and decide which offer wins now.",
+      "lessons": [
+        "book-fair-discount",
+        "book-sale-fine-print"
+      ]
+    },
+    {
+      "id": "shadow-measure-evidence-case",
+      "topic": "Models and data",
+      "title": "The shadow that broke the pattern",
+      "summary": "Explain the pattern and decide what to do about an unusual result.",
+      "scenario": "A group uses a torch and a paper puppet. The torch and wall stay in the same positions. The group measures the puppet’s distance from the torch and the height of its shadow. It makes two measurements at each position.",
+      "evidence": {
+        "caption": "Practice results from the shadow show",
+        "note": "All numbers are in centimetres. At 20 cm, the method notes say Amina measured to the top of the puppet’s hat, while Lee may have measured to its chin.",
+        "columns": [
+          "Distance from torch (cm)",
+          "First shadow height (cm)",
+          "Second shadow height (cm)"
+        ],
+        "rows": [
+          [
+            10,
+            24,
+            25
+          ],
+          [
+            20,
+            16,
+            9
+          ],
+          [
+            30,
+            11,
+            11
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "What pattern is supported by the readings at 10 cm and 30 cm?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The shadow was taller at 10 cm than at 30 cm.",
+              "feedback": "Both readings at 10 cm were greater than both at 30 cm."
+            },
+            {
+              "text": "The shadow was tallest at 30 cm.",
+              "feedback": "Both readings there were 11 cm, below both at 10 cm."
+            },
+            {
+              "text": "The 10 cm readings were exactly the same.",
+              "feedback": "They differed by 1 cm."
+            }
+          ]
+        },
+        {
+          "question": "What should the group do about its measurements at 20 cm?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Repeat them and agree on measuring from the bottom of the shadow to the top of the hat.",
+              "feedback": "A shared method can help explain the gap."
+            },
+            {
+              "text": "Replace the 9 with 16 without checking.",
+              "feedback": "That edits the result without taking another measurement."
+            },
+            {
+              "text": "Drop the whole test.",
+              "feedback": "The other measurements still provide evidence and the unusual pair can be checked."
+            }
+          ]
+        }
+      ],
+      "prompt": "Give a careful description of the result that still keeps the unusual reading visible.",
+      "example": "At 10 cm the shadow was taller than at 30 cm. The 20 cm readings differed by 7 cm, so I would repeat that position before using it to describe the pattern.",
+      "extension": "Design a results table for three measurements at each distance. Add a note describing exactly where the ruler starts and ends.",
+      "lessons": [
+        "shadow-puppet-distance",
+        "library-graph-gaps"
       ]
     }
   ]
