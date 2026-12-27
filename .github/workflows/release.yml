@@ -109,8 +109,9 @@ jobs:
           body: |
             Open **Years 3 & 5** for 524 lessons covering Australian Curriculum
             v9.0 topics and enrichment. Each year has a 30-week study plan, a
-            hands-on project finder and 20 investigations.
-            Lessons, plans, projects and investigations work offline.
+            hands-on project finder, 20 investigations and 30 Puzzle Club
+            challenges. Each week has a matching puzzle warm-up. Lessons,
+            plans, puzzles, projects and investigations work offline.
 
             | Machine | File |
             |---|---|

@@ -1,0 +1,1155 @@
+{
+  "3": [
+    {
+      "id": "number-under-the-mat",
+      "week": 1,
+      "topic": "maths",
+      "title": "The number under the mat",
+      "prompt": [
+        "I am a three-digit number.",
+        "My hundreds digit is 4.",
+        "My tens digit is twice my ones digit.",
+        "My ones digit is 3. What number am I?"
+      ],
+      "answer": 463,
+      "hints": [
+        "Write a box for hundreds, tens and ones.",
+        "Twice 3 is 6. Put that in the tens box."
+      ],
+      "explanation": "The hundreds digit is 4, the tens digit is 6 and the ones digit is 3. Together they make 463.",
+      "stretch": "Write clues for 527. Ask someone to build each digit in its own box.",
+      "lesson": "big-place-value"
+    },
+    {
+      "id": "seed-timeline",
+      "week": 2,
+      "topic": "science",
+      "title": "The seed’s scrapbook",
+      "prompt": "Four cards fell out of a bean plant’s scrapbook. Put them in order. Start with a seed in the soil and finish when the plant makes new seeds.",
+      "answer": [
+        "Dry seed in the soil",
+        "First leaves open",
+        "Flowers appear",
+        "Pods hold new seeds"
+      ],
+      "hints": [
+        "Find the card that comes before any leaves.",
+        "Flowers come before the new seeds in pods."
+      ],
+      "explanation": "The seed grows into a young plant, which grows leaves and flowers. Bean pods develop from flowers and hold the next seeds.",
+      "stretch": "Draw an arrow from the last card back to the first. Say what that arrow means.",
+      "lesson": "label-life-cycle"
+    },
+    {
+      "id": "fifth-of-a-flag",
+      "week": 3,
+      "topic": "maths",
+      "title": "The flag with a missing piece",
+      "prompt": "A flag has five equal strips. Two strips are green and one is yellow. What fraction is still blank?",
+      "choices": [
+        "Two fifths",
+        "Three fifths",
+        "Two thirds"
+      ],
+      "answer": "Two fifths",
+      "hints": [
+        "Count both coloured groups first.",
+        "There are five equal strips altogether. Subtract the coloured strips from five."
+      ],
+      "explanation": "Three strips are coloured. Two of the five equal strips are blank, so two fifths are blank.",
+      "stretch": "Draw a new flag that has five equal strips and exactly one fifth blank.",
+      "lesson": "fraction-complete"
+    },
+    {
+      "id": "shelf-with-tiny-steps",
+      "week": 4,
+      "topic": "words",
+      "title": "The ruler riddle",
+      "prompt": [
+        "I am usually straight, but I cannot walk.",
+        "I have little marks like steps, but nobody climbs me.",
+        "I help you find how long something is. What am I?"
+      ],
+      "choices": [
+        "A ruler",
+        "A staircase",
+        "A clock"
+      ],
+      "answer": "A ruler",
+      "hints": [
+        "Think of something on a desk.",
+        "Its tiny marks can show centimetres."
+      ],
+      "explanation": "A ruler can be straight and have many small marks. Those marks measure length rather than showing places to step.",
+      "stretch": "Write a riddle for a measuring jug. Use a clue about what it measures.",
+      "lesson": "measurement"
+    },
+    {
+      "id": "clock-without-a-smile",
+      "week": 5,
+      "topic": "words",
+      "title": "A face that never smiles",
+      "prompt": "I have a face but no eyes, and hands but no fingers. My long hand tells minutes. What am I?",
+      "choices": [
+        "An analogue clock",
+        "A mirror",
+        "A calendar"
+      ],
+      "answer": "An analogue clock",
+      "hints": [
+        "These hands can turn all the way around.",
+        "The long hand makes one full turn in an hour."
+      ],
+      "explanation": "An analogue clock has a numbered face and hands. Its long minute hand points to the minutes.",
+      "stretch": "Draw the face at 4:25. Explain why the short hand sits a little past 4.",
+      "lesson": "read-the-clock"
+    },
+    {
+      "id": "map-in-your-head",
+      "week": 6,
+      "topic": "space",
+      "title": "The park on the back of an envelope",
+      "prompt": "On your map, the library is above the pond. The park gate is to the right of the pond. Which place is directly below the library?",
+      "choices": [
+        "The pond",
+        "The park gate",
+        "The library"
+      ],
+      "answer": "The pond",
+      "hints": [
+        "Start by drawing the pond in the middle.",
+        "If the library is above it, read that same pair in the opposite direction."
+      ],
+      "explanation": "The library is above the pond. That means the pond is below the library. The gate is off to the right.",
+      "stretch": "Draw a bench below the gate. Give a friend two clues that lead to the bench.",
+      "lesson": "which-landmark"
+    },
+    {
+      "id": "three-draining-cups",
+      "week": 7,
+      "topic": "science",
+      "title": "The three cups mystery",
+      "prompt": "Mia wants to know whether sand or clay lets water through faster. She has cups with holes in their bases. Which pair is a fair test?",
+      "choices": [
+        "Matching cups, the same amount of soil and water, with sand in one and clay in the other.",
+        "A small cup of sand with a little water and a large cup of clay with more water.",
+        "Two matching cups of sand with different amounts of water."
+      ],
+      "answer": "Matching cups, the same amount of soil and water, with sand in one and clay in the other.",
+      "hints": [
+        "Decide what Mia wants to change.",
+        "Keep the cups and amounts the same so the soil type is the main change."
+      ],
+      "explanation": "The matching setup tests sand against clay. Changing the cup or the amount of water could also change what happens.",
+      "stretch": "Draw two rows in a results table. Choose one thing to measure in each row.",
+      "lesson": "soil-drainage"
+    },
+    {
+      "id": "lost-vote-marks",
+      "week": 8,
+      "topic": "maths",
+      "title": "The missing tally marks",
+      "prompt": "A class cast 18 votes. Blocks got 7 votes, drawing got 6, and the rest went to reading. How many votes went to reading?",
+      "answer": 5,
+      "hints": [
+        "Add the two groups you know.",
+        "Find the gap between that total and 18."
+      ],
+      "explanation": "Seven and six make 13. The missing five votes bring the total to 18.",
+      "stretch": "Make a new set of three vote counts that adds to 20. Cover one count for a partner.",
+      "lesson": "tally-survey"
+    },
+    {
+      "id": "coin-that-got-away",
+      "week": 9,
+      "topic": "maths",
+      "title": "The case of the missing change",
+      "prompt": "A bookmark costs 65 cents. You pay with one $1 coin. How many cents of change should you get? Enter the number of cents.",
+      "answer": 35,
+      "hints": [
+        "One dollar is 100 cents.",
+        "Count up from 65 to 70, then from 70 to 100."
+      ],
+      "explanation": "Five cents gets you to 70 and 30 more gets you to 100. That is 35 cents of change.",
+      "stretch": "Show two ways to make 35 cents with drawn Australian coins.",
+      "lesson": "shopping-change"
+    },
+    {
+      "id": "roll-or-stack",
+      "week": 10,
+      "topic": "space",
+      "title": "I roll and I stack",
+      "prompt": "On my side I can roll. On one end I can stand flat. I have two circular ends. What shape am I?",
+      "choices": [
+        "A cylinder",
+        "A sphere",
+        "A cube"
+      ],
+      "answer": "A cylinder",
+      "hints": [
+        "One curved surface helps me roll.",
+        "A ball has no flat ends and a dice-shaped cube has square faces."
+      ],
+      "explanation": "A cylinder has two flat circular ends and a curved side. An empty cardboard tube is a model of that shape.",
+      "stretch": "Find or draw another shape with a flat base that does not roll. Explain why.",
+      "lesson": "solid-shapes"
+    },
+    {
+      "id": "bag-with-no-stars",
+      "week": 11,
+      "topic": "logic",
+      "title": "The bag that cannot give you a star",
+      "prompt": "A bag contains two circles, two squares and one triangle. A friend says a star could be the next card. How would you describe a star draw?",
+      "choices": [
+        "Impossible",
+        "Unlikely but possible",
+        "Certain"
+      ],
+      "answer": "Impossible",
+      "hints": [
+        "Check the whole list of cards.",
+        "A draw can only give you a card that is in the bag."
+      ],
+      "explanation": "There are no stars, so a star draw is impossible. A triangle is possible because one triangle is in the bag.",
+      "stretch": "Invent a bag in which a star is possible but a square is impossible.",
+      "lesson": "chance"
+    },
+    {
+      "id": "picture-proof",
+      "week": 12,
+      "topic": "words",
+      "title": "A sentence you can see",
+      "prompt": "A drawing shows a cracked egg beside a bird. Which caption describes a clue you can see in the picture?",
+      "choices": [
+        "There is a crack in the egg.",
+        "The bird cracked the egg before breakfast.",
+        "The bird loves eggs."
+      ],
+      "answer": "There is a crack in the egg.",
+      "hints": [
+        "Pick a sentence you could point to in the drawing.",
+        "The picture can show a crack without telling you when or how it happened."
+      ],
+      "explanation": "The crack is visible. The picture alone cannot show what the bird did earlier or what it likes.",
+      "stretch": "Draw a muddy shoe. Write one clue you can see and one possible story about it.",
+      "lesson": "science-in-pictures"
+    },
+    {
+      "id": "snack-stall-queue",
+      "week": 13,
+      "topic": "logic",
+      "title": "Who gets the first snack?",
+      "prompt": "Ava is behind Rafi. Rafi is behind Nia. Put the three names in line from first to last.",
+      "answer": [
+        "Nia",
+        "Rafi",
+        "Ava"
+      ],
+      "hints": [
+        "Start with the person who has nobody named in front of them.",
+        "Rafi stands between the other two people."
+      ],
+      "explanation": "Nia is ahead of Rafi, and Rafi is ahead of Ava. So Nia goes first and Ava last.",
+      "stretch": "Make a new queue for four toys. Write clues that give just one order.",
+      "lesson": "fair-counter-queue"
+    },
+    {
+      "id": "seed-with-a-parachute",
+      "week": 14,
+      "topic": "science",
+      "title": "A seed with a parachute",
+      "prompt": "A garden seed is very light. It has a fluffy tuft and drifts away when the air moves. Which part is doing the work of a tiny parachute?",
+      "choices": [
+        "The fluffy tuft",
+        "The soil under the plant",
+        "The seed’s colour"
+      ],
+      "answer": "The fluffy tuft",
+      "hints": [
+        "Think about which part touches a lot of moving air.",
+        "A feathery surface can catch air more easily than a small smooth seed."
+      ],
+      "explanation": "The tuft catches moving air and helps carry the seed away from the parent plant.",
+      "stretch": "Drop a flat scrap of paper and a scrunched scrap of the same size indoors. Describe how their paths differ.",
+      "lesson": "seeds-on-the-move"
+    },
+    {
+      "id": "rainy-lunch-two-stories",
+      "week": 15,
+      "topic": "words",
+      "title": "One lunch, two stories",
+      "prompt": "Sam says, ‘I finally finished my indoor drawing!’ Ines says, ‘We missed our run on the oval.’ What do both comments fit?",
+      "choices": [
+        "The same wet lunch break",
+        "Two different days for certain",
+        "A day when everyone chose to run outside"
+      ],
+      "answer": "The same wet lunch break",
+      "hints": [
+        "Look for one event that could lead to both experiences.",
+        "Some children can enjoy being inside while others miss playing outside."
+      ],
+      "explanation": "A wet lunch can give Sam drawing time and stop Ines from running. Their viewpoints can differ even if the event is the same.",
+      "stretch": "Invent two viewpoints about a noisy assembly. Give each person a reason.",
+      "lesson": "wet-day-point-of-view"
+    },
+    {
+      "id": "turns-to-the-tree",
+      "week": 16,
+      "topic": "space",
+      "title": "The toy that kept turning",
+      "prompt": "A toy faces north. It turns a quarter turn right, then another quarter turn right. Which way does it face?",
+      "choices": [
+        "South",
+        "East",
+        "West"
+      ],
+      "answer": "South",
+      "hints": [
+        "Draw north at the top and east to the right.",
+        "Two quarter turns together make a half turn."
+      ],
+      "explanation": "The first right turn faces east. The second faces south, opposite north.",
+      "stretch": "Start facing east. Work out where the toy faces after three right turns.",
+      "lesson": "park-quarter-turns"
+    },
+    {
+      "id": "ticket-that-cannot-tell",
+      "week": 17,
+      "topic": "logic",
+      "title": "What does the old ticket prove?",
+      "prompt": "A pretend museum ticket says ‘Swimming pool, 50c, 1985’. Which claim is supported by the ticket itself?",
+      "choices": [
+        "The ticket shows a price of 50 cents.",
+        "The swimmer won a race.",
+        "Everyone at the pool liked swimming."
+      ],
+      "answer": "The ticket shows a price of 50 cents.",
+      "hints": [
+        "Read just the words and numbers on the ticket.",
+        "Find a claim you can verify without knowing the swimmer."
+      ],
+      "explanation": "The price is printed on the ticket. A race win or someone’s feelings would need extra evidence.",
+      "stretch": "Write another two-line ticket. Give one fact it proves and one question it leaves open.",
+      "lesson": "museum-object-label"
+    },
+    {
+      "id": "three-playground-choices",
+      "week": 18,
+      "topic": "logic",
+      "title": "Three friends, three stations",
+      "prompt": [
+        "Ana, Jo and Kai each choose a different station: hoops, skipping or beanbags.",
+        "Kai chooses hoops.",
+        "Ana does not choose skipping. Which station does Jo choose?"
+      ],
+      "choices": [
+        "Skipping",
+        "Beanbags",
+        "Hoops"
+      ],
+      "answer": "Skipping",
+      "hints": [
+        "Cross off Kai’s station first.",
+        "Ana must take the only station left apart from skipping."
+      ],
+      "explanation": "Kai has hoops. Ana cannot have hoops or skipping, so she has beanbags. Jo has skipping.",
+      "stretch": "Change Ana’s clue so Jo gets beanbags. Check that you still have one answer.",
+      "lesson": "playground-clue-chain"
+    },
+    {
+      "id": "track-of-whom",
+      "week": 19,
+      "topic": "science",
+      "title": "The print near the gate",
+      "prompt": "A print by a gate has three clear toe marks. There is no photograph of what made it. Which clue is safe to write down as an observation?",
+      "choices": [
+        "I counted three toe marks.",
+        "A bird definitely made the print.",
+        "The animal was looking for food."
+      ],
+      "answer": "I counted three toe marks.",
+      "hints": [
+        "Focus on what you can see and count.",
+        "An animal’s name or reason for moving would need more evidence."
+      ],
+      "explanation": "Counting three marks records what you can see. The cause of the print is still open.",
+      "stretch": "Draw a pretend track that could match two animals. Add one detail to help tell them apart.",
+      "lesson": "tracks-tell-a-little"
+    },
+    {
+      "id": "heat-on-the-move",
+      "week": 20,
+      "topic": "science",
+      "title": "The heat that travels",
+      "prompt": "A grown-up puts one end of a metal spoon in warm tap water. Its cooler handle gets warmer. What moved along the spoon?",
+      "choices": [
+        "Heat energy",
+        "A stream of tap water",
+        "A piece of the spoon"
+      ],
+      "answer": "Heat energy",
+      "hints": [
+        "Look at what changed in the handle.",
+        "Think about whether the spoon or water travels up to your hand."
+      ],
+      "explanation": "Heat energy moves from the warmer water into the spoon and towards the cooler handle.",
+      "stretch": "Draw an arrow showing where heat would move from warm hands into a cool mug.",
+      "lesson": "warm-spoon-handles"
+    },
+    {
+      "id": "flag-fourteen",
+      "week": 21,
+      "topic": "maths",
+      "title": "The parade’s missing flag",
+      "prompt": "The flags repeat in this order: star, shell, leaf. Flag 12 is a leaf. What is flag 14?",
+      "choices": [
+        "Shell",
+        "Star",
+        "Leaf"
+      ],
+      "answer": "Shell",
+      "hints": [
+        "After a leaf, the three-flag pattern starts again.",
+        "Flag 13 is a star. Move one step further."
+      ],
+      "explanation": "Flag 12 ends a repeating group. Flag 13 is star and flag 14 is shell.",
+      "stretch": "Invent a different three-flag pattern. Find what shows at position 15.",
+      "lesson": "parade-pattern-rule"
+    },
+    {
+      "id": "market-with-two-rules",
+      "week": 22,
+      "topic": "logic",
+      "title": "The ribbon that almost fits",
+      "prompt": "You have 12 tokens. You need a card pack for 4, a pencil for 3 and a sign for 2. A ribbon costs 4 more tokens. How many tokens short are you if you want all four items?",
+      "answer": 1,
+      "hints": [
+        "Add the three things you need first.",
+        "Nine tokens are used. Compare the amount left with the ribbon’s price."
+      ],
+      "explanation": "The needed items cost 9 tokens. That leaves 3, so a ribbon costing 4 is one token too much.",
+      "stretch": "Change exactly one of the prices so the ribbon fits. Show the new total.",
+      "lesson": "tokens-for-a-market-stall"
+    },
+    {
+      "id": "ramp-route-in-order",
+      "week": 23,
+      "topic": "space",
+      "title": "Get the toy to the library",
+      "prompt": "The toy needs a route with no steps. From the Gate, the only step-free path goes through the Courtyard to the Ramp. The Ramp reaches the Library. Put the places in travel order.",
+      "answer": [
+        "Gate",
+        "Courtyard",
+        "Ramp",
+        "Library"
+      ],
+      "hints": [
+        "The route begins at the Gate and ends at the Library.",
+        "The Courtyard comes before the Ramp."
+      ],
+      "explanation": "The Gate leads to the Courtyard. From there the Ramp is the way to the Library without steps.",
+      "stretch": "Draw a second step-free route. Label one landmark that helps tell the two routes apart.",
+      "lesson": "town-walk-wheel-map"
+    },
+    {
+      "id": "spinner-missing-count",
+      "week": 24,
+      "topic": "maths",
+      "title": "The spinner’s missing tally",
+      "prompt": "You spin a red-and-blue spinner 15 times and it never lands on the line. Red comes up 9 times. How many times does blue come up?",
+      "answer": 6,
+      "hints": [
+        "Every valid turn was red or blue.",
+        "Subtract the red turns from all 15 turns."
+      ],
+      "explanation": "Nine red turns and six blue turns make 15. One set of spins like this cannot prove which colour is likelier.",
+      "stretch": "Write a new tally of 15 spins in which blue comes up one more time than red.",
+      "lesson": "carnival-spinner-repeats"
+    },
+    {
+      "id": "book-with-the-moon",
+      "week": 25,
+      "topic": "words",
+      "title": "Which word gives the best clue?",
+      "prompt": "Two small blue books are on the desk. One has a silver moon on its cover and one has a yellow sun. Which single word would best help your friend find the right one if you want the moon book?",
+      "choices": [
+        "Moon",
+        "Blue",
+        "Small"
+      ],
+      "answer": "Moon",
+      "hints": [
+        "Look for a detail only one book has.",
+        "Both books are blue and small."
+      ],
+      "explanation": "The word “moon” fits only one cover. The other words fit both books.",
+      "stretch": "Write two different one-word clues for things in your room. Make each clue match just one object.",
+      "lesson": "library-helpful-lost-notice"
+    },
+    {
+      "id": "bridge-with-room-to-rest",
+      "week": 26,
+      "topic": "space",
+      "title": "The bridge that is just long enough",
+      "prompt": "Two supports have an 8 cm gap. A paper bridge needs 2 cm resting on each support. How long must the paper be in centimetres?",
+      "answer": 12,
+      "hints": [
+        "Start with the gap length.",
+        "Add 2 cm at the left end and another 2 cm at the right end."
+      ],
+      "explanation": "The gap uses 8 cm and the two resting parts use 4 cm altogether. The paper must be at least 12 cm long.",
+      "stretch": "Draw the gap and resting parts as three blocks. Change the gap to 10 cm and calculate again.",
+      "lesson": "bridge-gap-ruler"
+    },
+    {
+      "id": "frog-wheel-cards",
+      "week": 27,
+      "topic": "science",
+      "title": "The frog’s four pictures",
+      "prompt": "Put the frog’s picture cards in order. Begin at the egg and end when the frog can lay eggs of its own.",
+      "answer": [
+        "Egg",
+        "Tadpole",
+        "Young frog with a short tail",
+        "Adult frog"
+      ],
+      "hints": [
+        "The tadpole hatches from the egg.",
+        "The young frog is still changing before it reaches the adult stage."
+      ],
+      "explanation": "A frog can hatch as a tadpole, develop legs and gradually lose its tail as it changes into a frog.",
+      "stretch": "Draw a bean plant’s life cycle alongside the frog’s. Name a way the two cycles are different.",
+      "lesson": "frog-bean-stage-clues"
+    },
+    {
+      "id": "museum-of-a-thousand-grains",
+      "week": 28,
+      "topic": "science",
+      "title": "I pour, but I am made of solids",
+      "prompt": "Many tiny pieces of me can pour from a cup. Pick up just one piece and it keeps its own shape. Which visitor am I?",
+      "choices": [
+        "A cup of dry rice",
+        "A cup of water",
+        "An empty cup"
+      ],
+      "answer": "A cup of dry rice",
+      "hints": [
+        "Look at one piece rather than the whole cup.",
+        "A grain can move past its neighbours without losing its shape."
+      ],
+      "explanation": "Dry rice can pour because its grains slide past one another. The individual grains are solid.",
+      "stretch": "Make two drawings to show water flowing and rice pouring. Use dots only where they help explain what you saw.",
+      "lesson": "grains-are-small-solids"
+    },
+    {
+      "id": "shadow-with-three-clues",
+      "week": 29,
+      "topic": "logic",
+      "title": "The shadow that shrank and grew",
+      "prompt": "A shadow was 11 cm long, then 6 cm, then 8 cm. A friend says it got shorter every time. What clue answers your friend?",
+      "choices": [
+        "It grew from 6 cm to 8 cm at the end.",
+        "It began at 11 cm.",
+        "The first change was a drop of 5 cm."
+      ],
+      "answer": "It grew from 6 cm to 8 cm at the end.",
+      "hints": [
+        "Check the last pair of measurements.",
+        "Eight is greater than six."
+      ],
+      "explanation": "The shadow first shrank, then grew. The final pair is enough to show it did not shrink every time.",
+      "stretch": "Make a set of three numbers that gets longer each time. Explain how one wrong number could change the story.",
+      "lesson": "shadow-two-observations"
+    },
+    {
+      "id": "counter-three-steps-away",
+      "week": 30,
+      "topic": "logic",
+      "title": "Can you win on this roll?",
+      "prompt": "Your counter is 3 spaces from the finish. The rule says you have to land exactly on the finish. You can roll a 2, a 3 or a 4. Which roll wins now?",
+      "choices": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": "3",
+      "hints": [
+        "Count how many spaces remain.",
+        "A roll that goes beyond the finish does not win under this rule."
+      ],
+      "explanation": "A roll of 3 uses exactly the remaining spaces. Two falls short and four goes too far.",
+      "stretch": "Invent a rule for rolling past the finish. Explain what a roll of 4 would do under your new rule.",
+      "lesson": "two-player-trail-game"
+    }
+  ],
+  "5": [
+    {
+      "id": "decimal-in-disguise",
+      "week": 1,
+      "topic": "maths",
+      "title": "The decimal in disguise",
+      "prompt": [
+        "I am greater than 2.07 and less than 2.09.",
+        "My hundredths digit is 8.",
+        "I have no digits after the hundredths place. What number am I?"
+      ],
+      "answer": 2.08,
+      "hints": [
+        "Keep the same ones and tenths as both bounds.",
+        "The eighth hundredth comes between the seventh and the ninth."
+      ],
+      "explanation": "2.08 is one hundredth above 2.07 and one hundredth below 2.09. The 8 is in the hundredths place.",
+      "stretch": "Write a different number between 2.07 and 2.08. Explain which extra place you used.",
+      "lesson": "decimal-place"
+    },
+    {
+      "id": "who-packed-the-field-kit",
+      "week": 2,
+      "topic": "logic",
+      "title": "Three surveyors, three tools",
+      "prompt": [
+        "Asha, Finn and Mei each borrow one different tool: a ruler, a torch and a magnifier.",
+        "Asha borrows neither the torch nor the ruler.",
+        "Finn does not borrow the torch. Who borrows the torch?"
+      ],
+      "choices": [
+        "Mei",
+        "Finn",
+        "Asha"
+      ],
+      "answer": "Mei",
+      "hints": [
+        "Use the clue that rules out two tools for Asha.",
+        "After Asha takes the magnifier, Finn can take only the ruler."
+      ],
+      "explanation": "Asha takes the magnifier. Finn takes the ruler, so the torch is left for Mei.",
+      "stretch": "Replace one clue to make Finn the torch user while keeping only one possible solution.",
+      "lesson": "logic-grid"
+    },
+    {
+      "id": "light-behind-the-wall",
+      "week": 3,
+      "topic": "science",
+      "title": "Follow the lost ray",
+      "prompt": "A periscope uses two mirrors to help you see over a wall. Put these events in order, beginning at the lit object.",
+      "answer": [
+        "Light leaves the lit object",
+        "Light hits the upper mirror",
+        "Light reaches the lower mirror",
+        "Light enters the viewer’s eye"
+      ],
+      "hints": [
+        "Begin with the place you want to see.",
+        "The upper mirror sends light down to the lower one."
+      ],
+      "explanation": "A viewer sees the object after light travels to the upper mirror, then to the lower mirror and into their eye.",
+      "stretch": "Draw the same path with arrows. Explain why the eye comes last.",
+      "lesson": "reflection-mirror"
+    },
+    {
+      "id": "mosaic-two-fractions",
+      "week": 4,
+      "topic": "maths",
+      "title": "The unfinished fraction mosaic",
+      "prompt": "A mosaic has 12 equal squares. One quarter of the whole mosaic is red, and one third is gold. How many squares are still uncoloured?",
+      "answer": 5,
+      "hints": [
+        "A quarter of twelve is three.",
+        "A third of twelve is four. Add the coloured groups first."
+      ],
+      "explanation": "Three red squares and four gold squares use seven of the twelve. Five remain, which is five twelfths of the whole.",
+      "stretch": "Draw a new 12-square mosaic with exactly one half uncoloured. Use two fractions with different denominators for the coloured parts.",
+      "lesson": "related-fraction-sums"
+    },
+    {
+      "id": "hillside-after-rain",
+      "week": 5,
+      "topic": "science",
+      "title": "The mud that moved house",
+      "prompt": "After rain, a track had a new groove near the top of a slope and a pile of sand at the bottom. Which clue shows deposition?",
+      "choices": [
+        "The new pile of sand at the bottom",
+        "The groove where material was removed",
+        "The fact that rain fell"
+      ],
+      "answer": "The new pile of sand at the bottom",
+      "hints": [
+        "Deposition happens where carried material is left behind.",
+        "Look for a place that gained material."
+      ],
+      "explanation": "The pile is evidence of deposition because the sand settled there. The groove suggests erosion, where material was removed.",
+      "stretch": "Mark both places on a sketch. Draw an arrow between them and label what happens along the arrow.",
+      "lesson": "erosion"
+    },
+    {
+      "id": "excursion-budget-trap",
+      "week": 6,
+      "topic": "maths",
+      "title": "Can the class afford the kit?",
+      "prompt": "A class buys a kit priced at $40 with 25% off. A hall charges $4 for delivery. The class has $35. How many dollars are left after buying and delivering the kit?",
+      "answer": 1,
+      "hints": [
+        "Twenty-five percent is a quarter. Find one quarter of $40.",
+        "Subtract the discount, then add the delivery fee before checking the budget."
+      ],
+      "explanation": "The discount is $10, so the kit costs $30. With delivery it is $34, leaving $1.",
+      "stretch": "Find a delivery fee that would put the kit just $2 over budget. Explain both steps.",
+      "lesson": "priced-packs"
+    },
+    {
+      "id": "cube-face-riddle",
+      "week": 7,
+      "topic": "space",
+      "title": "The cube’s hidden face",
+      "prompt": "I am painting a cube. Every face touches four other faces along an edge. How many other faces does each face never touch along an edge?",
+      "answer": 1,
+      "hints": [
+        "A cube has six faces altogether.",
+        "Leave out the face you are painting, then count which of the five are neighbours."
+      ],
+      "explanation": "Four of the other five faces share an edge with that face. The one opposite it does not.",
+      "stretch": "Draw a cube net and mark a pair of faces that would be opposite when folded.",
+      "lesson": "nets"
+    },
+    {
+      "id": "robot-went-off-route",
+      "week": 8,
+      "topic": "space",
+      "title": "The robot’s wrong turn",
+      "prompt": "A robot begins at (2, 1). It goes 3 squares right, 2 up and 1 left. At which coordinate does it stop?",
+      "choices": [
+        "(4, 3)",
+        "(3, 4)",
+        "(5, 3)"
+      ],
+      "answer": "(4, 3)",
+      "hints": [
+        "The first number is horizontal. The second is vertical.",
+        "The two horizontal moves together make 2 squares right."
+      ],
+      "explanation": "From (2, 1) the robot goes to (5, 1), then (5, 3), then (4, 3).",
+      "stretch": "Make a different three-move route that ends at (4, 3). Check each intermediate coordinate.",
+      "lesson": "coordinates"
+    },
+    {
+      "id": "always-or-only-sometimes",
+      "week": 9,
+      "topic": "logic",
+      "title": "Break the rule with one number",
+      "prompt": "A player says, ‘Whenever you add two whole numbers, the answer is even.’ Which pair breaks that rule?",
+      "choices": [
+        "4 and 5",
+        "4 and 6",
+        "3 and 7"
+      ],
+      "answer": "4 and 5",
+      "hints": [
+        "You need one example where the sum is odd.",
+        "One even number plus one odd number makes an odd sum."
+      ],
+      "explanation": "4 + 5 = 9, which is odd. One counterexample is enough to show the rule fails.",
+      "stretch": "Write a rule about even sums that does work. Give two examples and a reason.",
+      "lesson": "counterexample"
+    },
+    {
+      "id": "last-bus-seat",
+      "week": 10,
+      "topic": "maths",
+      "title": "The last bus seat",
+      "prompt": "Fifty-one students need a seat. Each minibus has 12 student seats. How many minibuses are needed if everyone travels at once?",
+      "answer": 5,
+      "hints": [
+        "Four full minibuses carry 4 × 12 students.",
+        "The leftover students still need seats."
+      ],
+      "explanation": "Four buses hold 48 students, so three remain. A fifth bus gives those students seats.",
+      "stretch": "Explain why you would round down instead if the question were ‘How many completely full buses can be made?’",
+      "lesson": "division-remainders"
+    },
+    {
+      "id": "midnight-newsroom",
+      "week": 11,
+      "topic": "logic",
+      "title": "Put the midnight reports in order",
+      "prompt": "Four newsroom reports are filed within one hour across midnight. Put them in order from earliest to latest. Start late on Monday.",
+      "answer": [
+        "Monday 23:40",
+        "Monday 23:55",
+        "Tuesday 00:05",
+        "Tuesday 00:20"
+      ],
+      "hints": [
+        "Monday’s entries come before Tuesday’s.",
+        "After 23:59, the clock restarts at 00:00 on the next day."
+      ],
+      "explanation": "Sort by the day first and then the time. Both Monday entries come before the Tuesday entries, even though 00 looks smaller than 23.",
+      "stretch": "How many minutes pass between Monday 23:55 and Tuesday 00:05? Sketch the minute jumps across midnight.",
+      "lesson": "midnight-clock"
+    },
+    {
+      "id": "two-gardens-same-fence",
+      "week": 12,
+      "topic": "space",
+      "title": "The same fence, two different gardens",
+      "prompt": "A 3-metre by 7-metre garden and a 4-metre by 6-metre garden both use 20 metres of edging. Which has more space inside?",
+      "choices": [
+        "The 4 m by 6 m garden",
+        "The 3 m by 7 m garden",
+        "They have the same area because the edging matches"
+      ],
+      "answer": "The 4 m by 6 m garden",
+      "hints": [
+        "Multiply length by width for each garden.",
+        "Compare 3 × 7 with 4 × 6."
+      ],
+      "explanation": "The areas are 21 m² and 24 m². Equal perimeters do not force the inside areas to match.",
+      "stretch": "Find the area of a 5 m by 5 m garden with the same edging. Compare all three designs.",
+      "lesson": "area-perimeter"
+    },
+    {
+      "id": "announcement-that-works",
+      "week": 13,
+      "topic": "words",
+      "title": "What should the excursion sign say?",
+      "prompt": "A team changes its meeting point from the oval to the library at 10:15 am. Which notice gives a reader everything they need to act?",
+      "choices": [
+        "Meet at the library at 10:15 am. The meeting point moved from the oval.",
+        "Something has changed this morning.",
+        "Meet at the new place at the usual time."
+      ],
+      "answer": "Meet at the library at 10:15 am. The meeting point moved from the oval.",
+      "hints": [
+        "A reader needs a location and a time.",
+        "The old meeting point helps the notice reach people who missed the change."
+      ],
+      "explanation": "The first notice gives the new place, the time and enough background to prevent confusion.",
+      "stretch": "Rewrite the message in 12 words or fewer. Keep the new time and place.",
+      "lesson": "excursion-map-for-all"
+    },
+    {
+      "id": "footprints-at-the-wetland",
+      "week": 14,
+      "topic": "science",
+      "title": "Clues for a wader",
+      "prompt": "Two birds visit a wetland. One has long legs and walks through shallow water. The other paddles using broad webbed feet. Which explanation connects the long legs with the first bird’s behaviour?",
+      "choices": [
+        "They help it stand and walk in shallow water while its body stays above much of the water.",
+        "They prove it can only eat fish.",
+        "They show it cannot swim at all."
+      ],
+      "answer": "They help it stand and walk in shallow water while its body stays above much of the water.",
+      "hints": [
+        "Link a visible body feature to an action you actually observed.",
+        "The evidence tells you about walking, not every ability or food choice."
+      ],
+      "explanation": "Long legs can help a wading bird move in shallow water. The observations alone do not show its whole diet or all the ways it can move.",
+      "stretch": "Use an animal you know. Write one “feature helps action” sentence, then one claim you would need to test.",
+      "lesson": "wetland-leg-clues"
+    },
+    {
+      "id": "book-fair-fine-print",
+      "week": 15,
+      "topic": "words",
+      "title": "Up to half off?",
+      "prompt": "A poster says ‘Up to 50% off selected books’. Eli thinks every book is half price. Which word or phrase shows why that could be wrong?",
+      "choices": [
+        "“Up to” and “selected books”",
+        "“Books” by itself",
+        "The number “50” by itself"
+      ],
+      "answer": "“Up to” and “selected books”",
+      "hints": [
+        "One phrase sets a maximum rather than a fixed discount.",
+        "The other phrase limits which books it applies to."
+      ],
+      "explanation": "“Up to” means as much as 50%, and “selected” means only some books are included.",
+      "stretch": "Write a clearer sale sign for two pretend books with different discounts. Include their final prices.",
+      "lesson": "book-sale-fine-print"
+    },
+    {
+      "id": "shadow-shapes-in-order",
+      "week": 16,
+      "topic": "space",
+      "title": "The shape between the torch and the wall",
+      "prompt": "A torch and wall stay fixed. A paper puppet moves from close to the torch, to halfway, to close to the wall. Order those positions from the smallest shadow to the largest shadow.",
+      "answer": [
+        "Near the wall",
+        "Halfway between torch and wall",
+        "Near the torch"
+      ],
+      "hints": [
+        "The torch spreads light out across the wall.",
+        "A puppet near the torch blocks a wider slice of that spreading light."
+      ],
+      "explanation": "With the torch and wall fixed, the puppet casts the smallest shadow near the wall and the largest near the torch.",
+      "stretch": "Draw the edge of two light rays as straight lines. Show how the puppet blocks a wider part of the wall in one position.",
+      "lesson": "shadow-puppet-distance"
+    },
+    {
+      "id": "missing-day-in-the-news",
+      "week": 17,
+      "topic": "words",
+      "title": "The blank on the library graph",
+      "prompt": "The library counted 20 visitors on Monday, 28 on Tuesday and 24 on Thursday. Nobody counted on Wednesday. Which headline fits what was measured?",
+      "choices": [
+        "Tuesday had the highest count of the three recorded days.",
+        "Tuesday had the highest count all week.",
+        "Nobody visited the library on Wednesday."
+      ],
+      "answer": "Tuesday had the highest count of the three recorded days.",
+      "hints": [
+        "A missing number is different from a recorded zero.",
+        "Choose a line that limits the claim to the days recorded."
+      ],
+      "explanation": "Twenty-eight is the highest recorded count, but there is no Wednesday figure. The data also say nothing about Friday.",
+      "stretch": "Write a caption that marks Wednesday as missing and still tells the reader what the other values show.",
+      "lesson": "library-graph-gaps"
+    },
+    {
+      "id": "moon-that-borrows-light",
+      "week": 18,
+      "topic": "science",
+      "title": "The Moon borrows its shine",
+      "prompt": "I shine in the night sky, but I do not make the visible light you see. I reflect light from the Sun towards you. What am I?",
+      "choices": [
+        "The Moon",
+        "A lit torch",
+        "The Sun"
+      ],
+      "answer": "The Moon",
+      "hints": [
+        "A torch and the Sun send out their own visible light.",
+        "Look for the nearby object lit by the Sun that you often see after dark."
+      ],
+      "explanation": "The Moon reflects sunlight into our eyes. It looks bright even though it does not produce that visible light itself.",
+      "stretch": "Draw arrows from the Sun to the Moon and from the Moon to your eye. Make another drawing for a mirror and a lamp.",
+      "lesson": "space-light-moon"
+    },
+    {
+      "id": "creek-level-after-rain",
+      "week": 19,
+      "topic": "science",
+      "title": "Read the creek’s three messages",
+      "prompt": "A model creek is 12 cm deep at 10 am, 18 cm at 11 am and 14 cm at midday. How many centimetres higher is it at midday than at 10 am?",
+      "answer": 2,
+      "hints": [
+        "The 11 am peak is not the end of the comparison.",
+        "Use the first and last readings only."
+      ],
+      "explanation": "Fourteen minus twelve is 2 cm. The creek rose and then fell, yet it ended above its starting level.",
+      "stretch": "Sketch the three readings. Label the peak and the difference between the first and last point.",
+      "lesson": "two-creek-water-lines"
+    },
+    {
+      "id": "parcel-with-room-on-both-ends",
+      "week": 20,
+      "topic": "space",
+      "title": "The parcel that nearly fits",
+      "prompt": "A card model is 18.7 cm long. It needs 0.4 cm of padding at each end. Which is the shortest inside box length that will fit it?",
+      "choices": [
+        "19.5 cm",
+        "19.1 cm",
+        "18.7 cm"
+      ],
+      "answer": "19.5 cm",
+      "hints": [
+        "Padding is required at both ends.",
+        "The two padding gaps add 0.8 cm, not 0.4 cm."
+      ],
+      "explanation": "18.7 + 0.4 + 0.4 gives 19.5 cm. The other boxes allow too little space for the padding.",
+      "stretch": "If the shortest available box is 20 cm, work out how much extra room there is beyond the two padding gaps.",
+      "lesson": "parcel-length-decimals"
+    },
+    {
+      "id": "mirror-arrow-mystery",
+      "week": 21,
+      "topic": "space",
+      "title": "An arrow that survives the mirror",
+      "prompt": "A vertical mirror line flips left and right. Which arrow keeps pointing in its original direction after this flip?",
+      "choices": [
+        "An arrow pointing straight up",
+        "An arrow pointing right",
+        "An arrow pointing left"
+      ],
+      "answer": "An arrow pointing straight up",
+      "hints": [
+        "Think about which directions trade places.",
+        "Up and down are unaffected by a left-to-right flip."
+      ],
+      "explanation": "Left and right swap. A straight up arrow keeps pointing up, although its position could move to the other side of the mirror line.",
+      "stretch": "Draw a left arrow beside a vertical line. Reflect its position and direction across the line.",
+      "lesson": "paper-mirror-maze"
+    },
+    {
+      "id": "festival-with-one-clash",
+      "week": 22,
+      "topic": "logic",
+      "title": "Find the festival clash",
+      "prompt": "A puppet show runs from 13:10 to 13:25. Walking from its room to the story room takes 5 minutes. Which story can you attend from its very start after the show?",
+      "choices": [
+        "River story at 13:30",
+        "Bush story at 13:28",
+        "Mountain story at 13:24"
+      ],
+      "answer": "River story at 13:30",
+      "hints": [
+        "Work out when the walk ends.",
+        "Add 5 minutes to 13:25 and cross out any story that starts earlier."
+      ],
+      "explanation": "You reach the room at 13:30. River story starts then, while the other two start before you can arrive.",
+      "stretch": "If the show ends three minutes late, name a change to the story start time that would still let you see both.",
+      "lesson": "programme-for-all"
+    },
+    {
+      "id": "dice-sum-that-looks-lucky",
+      "week": 23,
+      "topic": "maths",
+      "title": "Two dice, one surprising favourite",
+      "prompt": "You roll two fair, ordinary dice. Which total is more likely to appear, 3 or 4?",
+      "choices": [
+        "4, because it can be made in three ordered ways",
+        "3, because smaller totals come up more often",
+        "They are equally likely because both are possible"
+      ],
+      "answer": "4, because it can be made in three ordered ways",
+      "hints": [
+        "Think of the result on the first die separately from the second.",
+        "For 3, list 1 + 2 and 2 + 1. Check which pairs make 4."
+      ],
+      "explanation": "Three has two ordered pairs. Four has 1 + 3, 2 + 2 and 3 + 1. Since the ordered pairs are equally likely, four has the better chance.",
+      "stretch": "Compare totals of 5 and 6 the same way. Make a list that someone else can check.",
+      "lesson": "two-dice-total-four"
+    },
+    {
+      "id": "garden-space-in-hundredths",
+      "week": 24,
+      "topic": "maths",
+      "title": "The garden map with one empty corner",
+      "prompt": "In a 100-square plan, 40 squares are beds and 35 squares are paths. What percentage is left for everything else? Enter the number before the percent sign.",
+      "answer": 25,
+      "hints": [
+        "Only the beds and paths are already used.",
+        "40 + 35 is the number of filled squares. Subtract it from 100."
+      ],
+      "explanation": "The plan has 75 filled squares out of 100. The 25 remaining squares are 25%, or one quarter.",
+      "stretch": "On a 200-square plan with the same proportions, find how many squares would be left.",
+      "lesson": "garden-layout-percent"
+    },
+    {
+      "id": "rain-gauges-with-a-trick",
+      "week": 25,
+      "topic": "science",
+      "title": "Two cups, one tricky result",
+      "prompt": "A wide cup in the open collects 32 mL. A narrow cup under cover collects 14 mL. A friend says the cover caused the whole difference. What is the best next test?",
+      "choices": [
+        "Use identical cups, keep the time equal and compare open with covered.",
+        "Give only the wide cup more time in the rain.",
+        "Repeat exactly the same two different cups and assume width never matters."
+      ],
+      "answer": "Use identical cups, keep the time equal and compare open with covered.",
+      "hints": [
+        "Two things changed: the cover and the mouth of the cup.",
+        "Use the same opening size for both cups."
+      ],
+      "explanation": "The first test mixes two variables. Matching cup sizes helps you test the cover more directly.",
+      "stretch": "Make a checklist of what to keep the same if two groups repeat the trial.",
+      "lesson": "rain-matching-gauges"
+    },
+    {
+      "id": "director-said-move-it",
+      "week": 26,
+      "topic": "words",
+      "title": "Who is ‘it’ on stage?",
+      "prompt": "There are two props, a lantern and a silver bird. The script says, ‘Move it behind the bird and count to two.’ Which rewrite best helps an actor?",
+      "choices": [
+        "Move the lantern behind the silver bird, then count to two.",
+        "Move it to that place and wait a bit.",
+        "Move the lantern and the bird somewhere else."
+      ],
+      "answer": "Move the lantern behind the silver bird, then count to two.",
+      "hints": [
+        "A reader needs to know what ‘it’ refers to.",
+        "Keep the destination and the length of the pause clear."
+      ],
+      "explanation": "The first direction names the lantern, where it should go and when the actor should stop.",
+      "stretch": "Write one unclear instruction and then edit it. Ask a partner which word removed the confusion.",
+      "lesson": "theatre-script-action-notes"
+    },
+    {
+      "id": "one-detour-to-a-tree",
+      "week": 27,
+      "topic": "space",
+      "title": "The detour that costs two steps",
+      "prompt": "A path runs from (1, 2) to (6, 2). A fence blocks the straight route. You must go up one square, walk across to x = 6, then go down one square. How many grid steps does the detour take?",
+      "answer": 7,
+      "hints": [
+        "Count how many horizontal steps go from x = 1 to x = 6.",
+        "Add one step up and one step down."
+      ],
+      "explanation": "The horizontal part is five steps. The two vertical moves make the route seven steps.",
+      "stretch": "Draw a detour going two squares up instead. Compare its length with the first route.",
+      "lesson": "wildlife-corridor-grid-route"
+    },
+    {
+      "id": "test-the-sorter",
+      "week": 28,
+      "topic": "logic",
+      "title": "The four cards that catch a bug",
+      "prompt": "A sorter needs a test card for each result: divisible by 2 only, divisible by 5 only, divisible by both, and divisible by neither. Which set covers all four?",
+      "choices": [
+        "6, 15, 20, 7",
+        "6, 12, 16, 18",
+        "10, 20, 25, 35"
+      ],
+      "answer": "6, 15, 20, 7",
+      "hints": [
+        "A number divisible by both 2 and 5 is divisible by 10.",
+        "Look for an even number that does not end in 0, an odd multiple of 5, a multiple of 10, and a number that fits neither rule."
+      ],
+      "explanation": "Six fits only 2, fifteen only 5, twenty both, and seven neither. The other sets miss some results.",
+      "stretch": "Write a set of four different numbers with the same coverage. Explain what would happen if you removed one.",
+      "lesson": "paper-sorter-debug-project"
+    },
+    {
+      "id": "headline-that-got-too-big",
+      "week": 29,
+      "topic": "words",
+      "title": "The headline that went too far",
+      "prompt": "A survey of 12 students in a drawing club found 8 chose drawing as their favourite activity. Which headline can the survey support?",
+      "choices": [
+        "Drawing led the vote in the drawing club survey.",
+        "Every student in the school prefers drawing.",
+        "No one likes any other activity."
+      ],
+      "answer": "Drawing led the vote in the drawing club survey.",
+      "hints": [
+        "Check who actually answered the question.",
+        "The survey did not include the entire school. Four of the club members chose something else."
+      ],
+      "explanation": "The results describe the 12 people asked. Drawing led in that group, but the school-wide claim needs wider evidence.",
+      "stretch": "Write a headline that includes the fraction who chose drawing. Simplify the fraction if you can.",
+      "lesson": "headlines-evidence-limits"
+    },
+    {
+      "id": "grain-in-the-surf",
+      "week": 30,
+      "topic": "science",
+      "title": "The grain’s trip down the beach",
+      "prompt": "Put a grain of sand’s journey in order from its starting place to where it settles.",
+      "answer": [
+        "A loose grain lies on a slope",
+        "Moving water picks up the grain",
+        "Water carries it to a lower spot",
+        "The water slows and the grain settles"
+      ],
+      "hints": [
+        "A grain must be picked up before it can move with the water.",
+        "Deposition happens at the point where the grain comes to rest."
+      ],
+      "explanation": "Removal is erosion, carrying is transportation and settling is deposition. The same grain can pass through all three processes.",
+      "stretch": "Draw four scenes. Label a clue you would look for to tell that the final scene really is deposition.",
+      "lesson": "beach-grain-sorting-water"
+    }
+  ]
+}

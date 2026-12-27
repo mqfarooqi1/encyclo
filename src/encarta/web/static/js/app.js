@@ -4,7 +4,7 @@ import { api, state, setKids, setTheme, applyTheme, onStateChange } from './api.
 import { el, clear } from './dom.js';
 import * as views from './views.js';
 import * as game from './game.js';
-import { curriculumLabView, curriculumPlanView, curriculumView } from './curriculum.js';
+import { curriculumLabView, curriculumPlanView, curriculumPuzzleView, curriculumView } from './curriculum.js';
 
 const main = document.getElementById('main');
 const searchInput = document.getElementById('q');
@@ -14,6 +14,7 @@ const ROUTES = [
   [/^\/?$/,                       () => views.homeView()],
   [/^\/curriculum\/(3|5)\/plan(?:\/([1-9]\d?)(?:\/([a-z0-9-]+))?)?$/, (m) => curriculumPlanView(m[1], m[2], m[3])],
   [/^\/curriculum\/(3|5)\/lab(?:\/([a-z0-9-]+))?$/, (m) => curriculumLabView(m[1], m[2])],
+  [/^\/curriculum\/(3|5)\/puzzles(?:\/([a-z0-9-]+))?$/, (m) => curriculumPuzzleView(m[1], m[2])],
   [/^\/curriculum(?:\/(3|5)(?:\/([a-z0-9-]+))?)?$/, (m) => curriculumView(m[1], m[2])],
   [/^\/search\/(.+)$/,            (m) => views.searchView(decodeURIComponent(m[1]))],
   [/^\/article\/([^/]+)$/,        (m) => views.articleView(m[1])],

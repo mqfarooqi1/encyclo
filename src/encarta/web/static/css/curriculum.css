@@ -45,7 +45,7 @@
 
 .curriculum-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .85rem; margin: 1rem 0; }
 .curriculum-choices > div { position: relative; padding: 1.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); }
-.curriculum-choices > div:nth-child(2) { background: var(--amber-soft); }
+.curriculum-choices > .puzzle-entry { background: var(--amber-soft); border-color: var(--accent-line); }
 .curriculum-choices a { color: var(--accent-ink); font-weight: 750; font-size: 1.1rem; }
 .curriculum-choices a::after { content: ''; position: absolute; inset: 0; border-radius: var(--r-lg); }
 .curriculum-choices > div:focus-within, .curriculum-choices > div:hover { outline: 2px solid var(--accent-line); }
@@ -204,9 +204,55 @@
 .investigation-notebook textarea { display: block; width: 100%; min-height: 7rem; resize: vertical; border: 1px solid var(--line-strong); border-radius: var(--r-md); padding: .7rem; font: inherit; color: var(--ink); background: var(--surface); }
 .investigation-notebook-status { font-size: .9rem; color: var(--accent-ink); }
 
+.puzzle-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+  margin: 1.25rem 0;
+  padding: clamp(1rem, 4vw, 3rem);
+  border-radius: var(--r-xl);
+  background: #183b38;
+  color: #fff7de;
+}
+.puzzle-hero > div > p { max-width: 36ch; }
+.puzzle-start { padding: 1.25rem; border-radius: var(--r-lg); background: #ffebb4; color: #183b38; }
+.puzzle-start h2 { margin: .4rem 0 .85rem; }
+.puzzle-start p { margin: .5rem 0 0; }
+.puzzle-start progress { display: block; width: 100%; accent-color: #15584b; }
+.puzzle-topic { font-size: .85rem; font-weight: 750; }
+.puzzle-filters .btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); }
+.puzzle-result-count { color: var(--ink-2); }
+.puzzle-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .8rem; list-style: none; padding: 0; }
+.puzzle-card { display: grid; gap: .35rem; align-content: start; height: 100%; padding: 1rem; border: 1px solid var(--line-strong); border-radius: var(--r-md); background: var(--surface); color: var(--ink); text-decoration: none; }
+.puzzle-card:hover { background: var(--accent-soft); border-color: var(--accent); }
+.puzzle-card:hover strong { text-decoration: underline; }
+.puzzle-card .puzzle-topic, .puzzle-solved { color: var(--accent-ink); }
+.puzzle-solved { font-size: .9rem; font-weight: 700; }
+.puzzle-title { background: var(--amber-soft); }
+.puzzle-title > p { max-width: 55ch; }
+.puzzle-clues { margin-bottom: 0; padding-left: 1.3rem; max-width: 55ch; font-size: 1.1rem; }
+.puzzle-clues li + li { margin-top: .4rem; }
+.puzzle-play, .puzzle-solution { max-width: 47rem; }
+.puzzle-play fieldset { max-width: 42rem; }
+.puzzle-number { display: grid; gap: .35rem; margin-bottom: 1rem; max-width: 12rem; }
+.puzzle-number label { font-weight: 700; }
+.puzzle-number input { width: 100%; min-height: 2.75rem; padding: .55rem .75rem; border: 1px solid var(--line-strong); border-radius: var(--r-md); background: var(--surface); color: var(--ink); font: inherit; }
+.puzzle-play .btn:disabled { opacity: .58; cursor: default; }
+.puzzle-hint-box { margin-top: .85rem; }
+.puzzle-hints, .puzzle-arranged { padding-left: 1.6rem; }
+.puzzle-hints:empty, .puzzle-arranged:empty { display: none; }
+.puzzle-hints li + li, .puzzle-arranged li + li { margin-top: .4rem; }
+.puzzle-solution { margin-top: 1rem; background: var(--accent-soft); }
+.puzzle-solution summary { cursor: pointer; font-weight: 750; }
+.puzzle-solution h2 { font-size: 1.15rem; }
+.puzzle-warmup { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; background: var(--amber-soft); }
+.puzzle-warmup h3, .puzzle-warmup p { margin: .1rem 0; }
+
 @media (max-width: 680px) {
   body:has(.curriculum) .masthead { position: static; }
   .curriculum-hero, .investigation-hero, .curriculum-lesson-panels { grid-template-columns: minmax(0, 1fr); }
   .curriculum-hero img, .investigation-hero img { height: auto; max-height: 13rem; }
   .investigation-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .puzzle-hero { grid-template-columns: minmax(0, 1fr); }
 }

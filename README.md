@@ -60,6 +60,11 @@ open the app. Friday’s projects in Weeks 19–30 have a materials list, steps,
 an extra challenge and an example explanation. Use **Hands-on projects** on
 the year home page to browse by subject or search for materials you already have.
 
+Open **Puzzle Club** for 30 riddles and puzzles per year. Kids can choose an
+answer, enter a number or tap cards into order. Each puzzle offers two hints,
+a worked explanation, an extra challenge and a related offline lesson. Every
+study week has a matching puzzle warm-up. Solved puzzles save in the same browser.
+
 The **Investigation Lab** has 20 cases for each year. Children read a short
 scenario and a table of clues, answer one question at a time, then explain a
 choice in their own words. An example response and an extra activity are there

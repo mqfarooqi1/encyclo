@@ -150,13 +150,15 @@ def _run_checks() -> None:
         _check("curriculum styles are wired into the app", b"/css/curriculum.css" in response.read())
     with urllib.request.urlopen(f"{BASE}/js/curriculum.js", timeout=10) as response:
         _check("serves the curriculum module", "javascript" in response.headers["Content-Type"])
-    for module in ("maths-practice", "lesson-models", "study-plan", "investigations"):
+    for module in ("maths-practice", "lesson-models", "study-plan", "investigations", "puzzles"):
         with urllib.request.urlopen(f"{BASE}/js/{module}.js", timeout=10) as response:
             _check(f"serves the {module} module", "javascript" in response.headers["Content-Type"])
     with urllib.request.urlopen(f"{BASE}/curriculum/study-weeks.json", timeout=10) as response:
         plans = json.load(response)
     with urllib.request.urlopen(f"{BASE}/curriculum/investigations.json", timeout=10) as response:
         investigations = json.load(response)
+    with urllib.request.urlopen(f"{BASE}/curriculum/puzzles.json", timeout=10) as response:
+        puzzles = json.load(response)
     with urllib.request.urlopen(f"{BASE}/media/fieldwork-desk.webp", timeout=10) as response:
         _check("bundles the fieldwork artwork", response.headers["Content-Type"] == "image/webp"
                and response.read(12)[8:12] == b"WEBP")
@@ -184,6 +186,12 @@ def _run_checks() -> None:
         linked = {slug for item in investigations[str(year)] for slug in item["lessons"]}
         _check(f"Year {year} has 20 investigations with local lesson links",
                len(investigations[str(year)]) == 20 and linked <= lesson_ids)
+        warmups = puzzles[str(year)]
+        _check(f"Year {year} has 30 offline puzzle warm-ups with local lesson links",
+               len(warmups) == len(weeks) == 30 and all(
+                   puzzle["week"] == index and puzzle["lesson"] in week["lessons"]
+                   for index, (puzzle, week) in enumerate(zip(warmups, weeks, strict=True), 1)
+               ))
 
 
 def main(argv: list[str]) -> int:
