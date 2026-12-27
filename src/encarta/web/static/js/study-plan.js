@@ -1,4 +1,5 @@
 import { el } from './dom.js';
+import { weeklyPuzzle } from './puzzles.js';
 
 export const planUrl = (year, week, lesson) => `#/curriculum/${year}/plan${week ? `/${week}` : ''}${lesson ? `/${lesson}` : ''}`;
 
@@ -54,7 +55,7 @@ export function activityCheckbox(year, id, label, onChange = () => {}, accessibl
   return el('div', { class: 'study-checkbox' }, el('label', {}, input, label), status);
 }
 
-export function studyPlanView(year, weekNumber, weeks, lessons, completedChecks) {
+export function studyPlanView(year, weekNumber, weeks, lessons, completedChecks, puzzles) {
   const done = completedActivities(year);
   const firstUnfinishedWeek = weeks.findIndex((week) => week.lessons.some((id) => !done.has(id)));
   const number = Number(weekNumber ?? (firstUnfinishedWeek < 0 ? weeks.length : firstUnfinishedWeek + 1));
@@ -67,6 +68,7 @@ export function studyPlanView(year, weekNumber, weeks, lessons, completedChecks)
     weeks.map((item, i) => el('option', { value: i + 1, selected: i + 1 === number }, `Week ${i + 1} · ${item.title}`)));
   const weekProgress = el('progress', { max: week.lessons.length, 'aria-label': `Week ${number} completed activities` });
   const summary = el('p', { role: 'status' });
+  const puzzle = puzzles.find((item) => item.week === number);
 
   function updateProgress(complete) {
     const total = week.lessons.filter((id) => complete.has(id)).length;
@@ -86,6 +88,7 @@ export function studyPlanView(year, weekNumber, weeks, lessons, completedChecks)
     el('section', { class: 'study-current', 'aria-labelledby': 'study-current-title' },
       el('h2', { id: 'study-current-title' }, `Week ${number} · ${week.title}`), el('p', {}, week.goal),
       weekProgress, summary,
+      puzzle && weeklyPuzzle(year, puzzle),
       el('ol', { class: 'study-days' }, week.lessons.map((id, index) => {
         const lesson = lessons.find((item) => item.id === id);
         if (!lesson) throw new Error(`Study plan lesson unavailable: ${id}`);

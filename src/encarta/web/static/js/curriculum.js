@@ -3,6 +3,7 @@ import { mathsPractice } from './maths-practice.js';
 import { lessonModels } from './lesson-models.js';
 import { activityCheckbox, loadStudyWeeks, planUrl, studyPlanView } from './study-plan.js';
 import { FIELDWORK_IMAGE, investigationUrl, investigationView } from './investigations.js';
+import { loadPuzzles, puzzleUrl, puzzleView } from './puzzles.js';
 
 const SUBJECTS = {
   science: { name: 'Science', icon: '🔍', description: 'Observe, predict and test your ideas.' },
@@ -159,6 +160,8 @@ function overview(year, lessons) {
         yearNavigation(year)),
       el('img', { src: FIELDWORK_IMAGE, alt: '', width: 1280, height: 853, decoding: 'async' })),
     el('nav', { class: 'curriculum-choices', 'aria-label': 'Ways to learn' },
+      el('div', { class: 'puzzle-entry' }, el('a', { href: puzzleUrl(year) }, 'Puzzle Club'),
+        el('p', {}, 'Crack a riddle or solve a short mystery.')),
       el('div', {}, el('a', { href: planUrl(year) }, 'Weekly study plan'),
         el('p', {}, 'Work through five short activities each week.')),
       el('div', {}, el('a', { href: investigationUrl(year) }, 'Investigation Lab'),
@@ -253,7 +256,10 @@ function lessonView(year, lesson, lessons, plan) {
 
 export async function curriculumPlanView(year, week, slug) {
   const [weeks, lessons] = await Promise.all([loadStudyWeeks(year), loadLessons(year)]);
-  if (!slug) return studyPlanView(year, week, weeks, lessons, completedLessons(year));
+  if (!slug) {
+    const puzzles = await loadPuzzles(year).catch(() => []);
+    return studyPlanView(year, week, weeks, lessons, completedLessons(year), puzzles);
+  }
   const planned = weeks[Number(week) - 1];
   const lesson = planned?.lessons.includes(slug) && lessons.find((item) => item.id === slug);
   if (lesson) return lessonView(year, lesson, lessons, { week, lessons: planned.lessons });
@@ -263,6 +269,10 @@ export async function curriculumPlanView(year, week, slug) {
 
 export async function curriculumLabView(year, slug) {
   return investigationView(year, slug, await loadLessons(year));
+}
+
+export async function curriculumPuzzleView(year, slug) {
+  return puzzleView(year, slug, slug ? await loadLessons(year) : []);
 }
 
 export async function curriculumView(year = '3', slug) {

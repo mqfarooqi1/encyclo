@@ -131,6 +131,37 @@ def test_curriculum_illustration_is_bundled(app, monkeypatch):
     assert data[:4] == b"RIFF" and data[8:12] == b"WEBP"
 
 
+@pytest.mark.parametrize("year", ["3", "5"])
+def test_puzzle_club_has_one_playable_warmup_per_week(app, year):
+    status, bank, headers = call(app, "/curriculum/puzzles.json")
+    assert status == 200 and headers["Content-Type"].startswith("application/json")
+    status, plans, _ = call(app, "/curriculum/study-weeks.json")
+    assert status == 200
+    puzzles = bank[year]
+    assert len(puzzles) == len({puzzle["id"] for puzzle in puzzles}) == len(plans[year]) == 30
+    assert [puzzle["week"] for puzzle in puzzles] == list(range(1, 31))
+    assert {puzzle["topic"] for puzzle in puzzles} == {"maths", "logic", "words", "science", "space"}
+
+    for puzzle, week in zip(puzzles, plans[year], strict=True):
+        assert puzzle["lesson"] in week["lessons"]
+        assert all(puzzle[field].strip() for field in ("id", "title", "explanation", "stretch"))
+        prompt = puzzle["prompt"]
+        lines = [prompt] if isinstance(prompt, str) else prompt
+        assert lines and all(line.strip() for line in lines)
+        assert len(puzzle["hints"]) == len(set(puzzle["hints"])) == 2
+        assert all(hint.strip() for hint in puzzle["hints"])
+        answer = puzzle["answer"]
+        if isinstance(answer, str):
+            choices = puzzle["choices"]
+            assert len(choices) == len(set(choices)) == 3 and answer in choices
+            assert all(choice.strip() for choice in choices)
+        elif isinstance(answer, list):
+            assert 3 <= len(answer) <= 4 and len(answer) == len(set(answer))
+            assert all(card.strip() for card in answer)
+        else:
+            assert type(answer) in {int, float}
+
+
 def test_security_headers_are_present(app):
     _, _, headers = call(app, "/api/health")
     assert "Content-Security-Policy" in headers
