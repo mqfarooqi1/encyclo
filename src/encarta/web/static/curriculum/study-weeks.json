@@ -287,6 +287,78 @@
         "carnival-coach-kindly",
         "paper-spinner-fair-game"
       ]
+    },
+    {
+      "title": "Open a pocket library",
+      "goal": "Read shelf numbers, count books in bundles and make a tiny lending desk.",
+      "reflection": "What clue helps a reader find something without asking you?",
+      "lessons": [
+        "library-shelf-addresses",
+        "library-bend-observations",
+        "library-pack-in-fours",
+        "library-helpful-lost-notice",
+        "pocket-library-lending-desk"
+      ]
+    },
+    {
+      "title": "The paper bridge test",
+      "goal": "Measure a gap, compare bridge shapes fairly and use the results to choose a design.",
+      "reflection": "What did you change, and which clues show that change helped?",
+      "lessons": [
+        "bridge-gap-ruler",
+        "bridge-one-fair-change",
+        "bridge-counters-subtract",
+        "bridge-name-the-step",
+        "paper-bridge-load-test"
+      ]
+    },
+    {
+      "title": "Life cycles on a wheel",
+      "goal": "Compare young and adult stages, count parts of a wheel and tell the story of growth.",
+      "reflection": "How can a picture show which stage comes next in a repeating cycle?",
+      "lessons": [
+        "lifecycle-wheel-quarters",
+        "frog-bean-stage-clues",
+        "lifecycle-survey-graphs",
+        "lifecycle-caption-sequence",
+        "turn-a-life-cycle-wheel"
+      ]
+    },
+    {
+      "title": "The materials museum",
+      "goal": "Describe solids and liquids, compare containers and make a sorting exhibit.",
+      "reflection": "What could you measure or observe to check how a material was sorted?",
+      "lessons": [
+        "museum-shapes-roll-stack",
+        "grains-are-small-solids",
+        "museum-measure-two-jugs",
+        "museum-label-visible-clues",
+        "materials-sort-twice"
+      ]
+    },
+    {
+      "title": "A clock made of shadows",
+      "goal": "Read minutes, compare lengths and record what changes when a light moves.",
+      "reflection": "What is one difference between your lamp model and a sunny day?",
+      "lessons": [
+        "shadow-reading-clock-minute",
+        "shadow-two-observations",
+        "shadow-length-difference",
+        "shadow-sort-evidence-words",
+        "lamp-shadow-record"
+      ]
+    },
+    {
+      "title": "Make a game for two",
+      "goal": "Try chance results, check scores and build a tabletop game with clear rules.",
+      "reflection": "What would make both players want to play again?",
+      "lessons": [
+        "game-cards-possible-draws",
+        "game-mat-repeat-note",
+        "game-score-needed",
+        "game-welcome-new-player",
+        "two-player-trail-game"
+      ]
     }
   ],
   "5": [
@@ -576,6 +648,78 @@
         "planter-unknown-count",
         "garden-shared-water-choice",
         "garden-budget-change-one"
+      ]
+    },
+    {
+      "title": "Where would a rain gauge work?",
+      "goal": "Read a scale, improve a test and compare model rain outside and under a roof.",
+      "reflection": "Which reading tells you about the collection spot, and what could affect it?",
+      "lessons": [
+        "rain-gauge-small-intervals",
+        "rain-matching-gauges",
+        "rain-water-share",
+        "rain-report-limited-claim",
+        "rain-shelter-small-model"
+      ]
+    },
+    {
+      "title": "Design a pocket theatre",
+      "goal": "Measure stage space, check sight lines and test a miniature backdrop.",
+      "reflection": "What change helps viewers see the main action more clearly?",
+      "lessons": [
+        "theatre-split-floor-grid",
+        "theatre-flat-matte-light",
+        "theatre-triangle-view-angles",
+        "theatre-script-action-notes",
+        "pocket-theatre-sight-lines"
+      ]
+    },
+    {
+      "title": "Draw a wildlife link",
+      "goal": "Use coordinates, compare fractions and explain how a habitat plan could help an animal move.",
+      "reflection": "Which assumptions did your model make about what an animal needs?",
+      "lessons": [
+        "wildlife-corridor-grid-route",
+        "wildlife-gliding-feature",
+        "wildlife-path-fraction-tiles",
+        "wildlife-links-local-choice",
+        "draw-a-tree-link-plan"
+      ]
+    },
+    {
+      "title": "Build a paper sorting machine",
+      "goal": "Try number rules, test a repeatable method and improve written instructions.",
+      "reflection": "What should a good rule do with an item that fits two categories?",
+      "lessons": [
+        "sorting-multiple-rule-steps",
+        "sorting-paper-trial-repeat",
+        "sorting-tray-factors",
+        "sorting-instructions-edge-case",
+        "paper-sorter-debug-project"
+      ]
+    },
+    {
+      "title": "Check a story told with numbers",
+      "goal": "Compare graphs, look for missing voices and write a headline that fits the evidence.",
+      "reflection": "What is the difference between a surprising result and a result you can trust?",
+      "lessons": [
+        "graph-starting-scale",
+        "school-survey-visible-sample",
+        "survey-most-common-choice",
+        "headlines-evidence-limits",
+        "two-charts-one-story"
+      ]
+    },
+    {
+      "title": "Model a changing beach",
+      "goal": "Compare lengths and timelines, then use a small model to test where grains settle.",
+      "reflection": "Which details help your model comparison, and what is missing from a real beach?",
+      "lessons": [
+        "beach-tray-width-decimals",
+        "beach-grain-sorting-water",
+        "beach-check-time-24-hour",
+        "beach-notes-change-label",
+        "beach-grain-size-trials"
       ]
     }
   ]

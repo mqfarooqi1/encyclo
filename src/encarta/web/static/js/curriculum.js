@@ -81,19 +81,21 @@ function parentNotes(year, lesson) {
       'Browse ACARA work samples ↗'));
 }
 
-function yearNavigation(active) {
+function yearNavigation(active, slug) {
   return el('nav', { class: 'curriculum-years', 'aria-label': 'School year' },
     ['3', '5'].map((year) => el('a', {
-      href: url(year), 'aria-current': year === active ? 'page' : null,
+      href: url(year, slug), 'aria-current': year === active ? 'page' : null,
     }, `Year ${year}`)));
 }
 
-function lessonCatalogue(year, lessons, completed) {
-  const saved = filters.get(year);
-  const search = el('input', { type: 'search', id: 'lesson-search', placeholder: 'Fractions, shadows, stories…' });
-  const subject = el('select', { id: 'lesson-subject' }, el('option', { value: '' }, 'All lessons'),
-    el('option', { value: 'projects' }, 'Hands-on projects'),
-    el('option', { value: 'models' }, 'Interactive models'),
+function lessonCatalogue(year, lessons, completed, projectsOnly = false) {
+  const filterKey = url(year, projectsOnly ? 'projects' : null);
+  const saved = filters.get(filterKey);
+  const search = el('input', { type: 'search', id: 'lesson-search',
+    placeholder: projectsOnly ? 'Paper, torch, bridge…' : 'Fractions, shadows, stories…' });
+  const subject = el('select', { id: 'lesson-subject' }, el('option', { value: '' }, projectsOnly ? 'All projects' : 'All lessons'),
+    !projectsOnly && el('option', { value: 'projects' }, 'Hands-on projects'),
+    !projectsOnly && el('option', { value: 'models' }, 'Interactive models'),
     el('option', { value: 'reasoning' }, 'Explain your reasoning'),
     Object.entries(SUBJECTS).map(([key, value]) => el('option', { value: key }, value.name)));
   search.value = saved?.query ?? '';
@@ -102,18 +104,20 @@ function lessonCatalogue(year, lessons, completed) {
   const count = el('p', { class: 'curriculum-result-count', role: 'status' });
 
   function update() {
-    filters.set(year, { query: search.value, subject: subject.value });
+    filters.set(filterKey, { query: search.value, subject: subject.value });
     const words = search.value.trim().toLocaleLowerCase('en-AU').split(/\s+/).filter(Boolean);
     const matched = lessons.filter((lesson) => {
       if (subject.value && ![
         lesson.subject, lesson.steps ? 'projects' : null, lesson.model ? 'models' : null,
         lesson.reasoning ? 'reasoning' : null,
       ].includes(subject.value)) return false;
-      const text = [lesson.title, lesson.learn, lesson.question, lesson.activity, lesson.code, SUBJECTS[lesson.subject].name]
+      const text = [lesson.title, lesson.learn, lesson.question, lesson.activity, lesson.code,
+        SUBJECTS[lesson.subject].name, ...(lesson.materials ?? [])]
         .join(' ').toLocaleLowerCase('en-AU');
       return words.every((word) => text.includes(word));
     });
-    count.textContent = `${matched.length} ${matched.length === 1 ? 'lesson' : 'lessons'}`;
+    const item = projectsOnly ? 'project' : 'lesson';
+    count.textContent = `${matched.length} ${item}${matched.length === 1 ? '' : 's'}`;
     const sections = Object.entries(SUBJECTS).map(([key, subjectInfo]) => {
       const group = matched.filter((lesson) => lesson.subject === key);
       if (!group.length) return null;
@@ -129,15 +133,15 @@ function lessonCatalogue(year, lessons, completed) {
                   : lesson.reasoning && el('span', {}, 'Explain your reasoning'))))));
     }).filter(Boolean);
     results.replaceChildren(...sections);
-    if (!sections.length) results.append(el('p', {}, 'No lessons match. Try a different word or subject.'));
+    if (!sections.length) results.append(el('p', {}, `No ${item}s match. Try a different word or subject.`));
   }
 
   search.addEventListener('input', update);
   subject.addEventListener('change', update);
   update();
-  return el('section', { class: 'curriculum-catalogue', 'aria-label': 'Lesson catalogue' },
+  return el('section', { class: 'curriculum-catalogue', 'aria-label': projectsOnly ? 'Project catalogue' : 'Lesson catalogue' },
     el('div', { class: 'curriculum-filters' },
-      el('div', { class: 'curriculum-field' }, el('label', { for: 'lesson-search' }, 'Find a lesson'), search),
+      el('div', { class: 'curriculum-field' }, el('label', { for: 'lesson-search' }, projectsOnly ? 'Find a project' : 'Find a lesson'), search),
       el('div', { class: 'curriculum-field' }, el('label', { for: 'lesson-subject' }, 'Show'), subject)), count, results);
 }
 
@@ -159,6 +163,8 @@ function overview(year, lessons) {
         el('p', {}, 'Work through five short activities each week.')),
       el('div', {}, el('a', { href: investigationUrl(year) }, 'Investigation Lab'),
         el('p', {}, 'Compare clues, make a decision and explain it.')),
+      el('div', {}, el('a', { href: url(year, 'projects') }, 'Hands-on projects'),
+        el('p', {}, 'Find something to make, test or try together.')),
       el('div', {}, el('a', { href: url(year, 'practice') }, 'Practise maths'),
         el('p', {}, 'Get a fresh question whenever you’re ready.'))),
     el('div', { class: 'curriculum-progress' },
@@ -171,6 +177,16 @@ function overview(year, lessons) {
       } }, 'Surprise me')),
     lessonCatalogue(year, lessons, completed),
     parentNotes(year));
+}
+
+function projectCatalogue(year, lessons) {
+  return el('div', { class: 'wrap curriculum' },
+    el('a', { class: 'curriculum-back', href: url(year) }, `← All Year ${year} lessons`),
+    el('header', { class: 'curriculum-lesson-title' },
+      el('h1', {}, `Year ${year} hands-on projects`),
+      el('p', {}, 'Pick something to make or investigate. You can search by a topic or by materials you have.'),
+      yearNavigation(year, 'projects')),
+    lessonCatalogue(year, lessons.filter((lesson) => lesson.steps), completedLessons(year), true));
 }
 
 function quickCheck(year, lesson) {
@@ -253,6 +269,7 @@ export async function curriculumView(year = '3', slug) {
   if (slug === 'practice') return mathsPractice(year, url(year));
   const lessons = await loadLessons(year);
   if (!slug) return overview(year, lessons);
+  if (slug === 'projects') return projectCatalogue(year, lessons);
   const lesson = lessons.find((item) => item.id === slug);
   if (lesson) return lessonView(year, lesson, lessons);
   return el('div', { class: 'wrap curriculum' },

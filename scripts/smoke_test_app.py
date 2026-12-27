@@ -160,7 +160,7 @@ def _run_checks() -> None:
     with urllib.request.urlopen(f"{BASE}/media/fieldwork-desk.webp", timeout=10) as response:
         _check("bundles the fieldwork artwork", response.headers["Content-Type"] == "image/webp"
                and response.read(12)[8:12] == b"WEBP")
-    for year, minimum_lessons in ((3, 228), (5, 236)):
+    for year, minimum_lessons in ((3, 258), (5, 266)):
         with urllib.request.urlopen(f"{BASE}/curriculum/year-{year}.json", timeout=10) as response:
             lessons = json.load(response)
         _check(f"bundles Year {year} lessons", len(lessons) >= minimum_lessons, f"{len(lessons)} lessons")
@@ -172,18 +172,18 @@ def _run_checks() -> None:
         lesson_ids = {lesson["id"] for lesson in lessons}
         weeks = plans[str(year)]
         scheduled = {slug for week in weeks for slug in week["lessons"]}
-        _check(f"Year {year} study plan links to 120 local lessons",
-               len(weeks) == 24 and len(scheduled) == 120 and scheduled <= lesson_ids)
+        _check(f"Year {year} study plan links to 150 local lessons",
+               len(weeks) == 30 and len(scheduled) == 150 and scheduled <= lesson_ids)
         project_ids = {week["lessons"][-1] for week in weeks[18:]}
         guided = {
             lesson["id"] for lesson in lessons
             if lesson.get("materials") and lesson.get("steps") and lesson.get("reasoning")
         }
-        _check(f"Year {year} includes six new guided projects",
-               len(project_ids) == 6 and project_ids <= guided)
+        _check(f"Year {year} includes 12 guided Friday projects",
+               len(project_ids) == 12 and project_ids <= guided)
         linked = {slug for item in investigations[str(year)] for slug in item["lessons"]}
-        _check(f"Year {year} has 16 investigations with local lesson links",
-               len(investigations[str(year)]) == 16 and linked <= lesson_ids)
+        _check(f"Year {year} has 20 investigations with local lesson links",
+               len(investigations[str(year)]) == 20 and linked <= lesson_ids)
 
 
 def main(argv: list[str]) -> int:

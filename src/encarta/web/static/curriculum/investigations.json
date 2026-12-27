@@ -1230,6 +1230,320 @@
         "town-route-remaining-time",
         "town-walk-wheel-map"
       ]
+    },
+    {
+      "id": "missing-library-copy",
+      "topic": "Reading records",
+      "title": "Which copy is out on loan?",
+      "summary": "Match book numbers when two covers look the same.",
+      "scenario": "A little library has two books called Moon Walk. One copy is on the shelf and one is out. Check the copy numbers and marks on the covers.",
+      "evidence": {
+        "caption": "Lending cards",
+        "note": "Different copies have different numbers even if they have the same title.",
+        "columns": [
+          "Copy",
+          "Title",
+          "Cover mark",
+          "Status"
+        ],
+        "rows": [
+          [
+            14,
+            "Moon Walk",
+            "Blue star",
+            "Here"
+          ],
+          [
+            17,
+            "Moon Walk",
+            "Silver circle",
+            "On loan"
+          ],
+          [
+            21,
+            "Rainy Day",
+            "Blue star",
+            "Here"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which number belongs to the copy of Moon Walk that is on loan?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "17.",
+              "feedback": "Its title and ‘On loan’ label both match."
+            },
+            {
+              "text": "14.",
+              "feedback": "It has the right title, but it is here."
+            },
+            {
+              "text": "21.",
+              "feedback": "The title is Rainy Day and the book is here."
+            }
+          ]
+        },
+        {
+          "question": "A reader returns a Moon Walk with a silver circle. What should you do?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Move card 17 to ‘Here’.",
+              "feedback": "The silver circle identifies copy 17."
+            },
+            {
+              "text": "Move card 14 to ‘On loan’.",
+              "feedback": "The blue-star copy is already here."
+            },
+            {
+              "text": "Move card 21 to ‘On loan’.",
+              "feedback": "That card belongs to a different title."
+            }
+          ]
+        }
+      ],
+      "prompt": "Why would the book’s title alone be a weak clue?",
+      "example": "Two copies share the title. I need the copy number, the cover mark or the lending status as well.",
+      "extension": "Add a third Moon Walk with a different number. Write a clue that identifies only that copy.",
+      "lessons": [
+        "pocket-library-lending-desk",
+        "library-shelf-addresses"
+      ]
+    },
+    {
+      "id": "bridge-load-clue-table",
+      "topic": "Fair testing",
+      "title": "Which paper bridge made a fair comparison?",
+      "summary": "Use the gap and load counts to explain a test result.",
+      "scenario": "Three paper bridges use equal amounts of paper. The same counters go in the middle each time, but one bridge crosses a shorter gap. Look for two bridges that span the same distance.",
+      "evidence": {
+        "caption": "Model bridge results",
+        "note": "The last number records counters held before the bridge bent enough to lose one.",
+        "columns": [
+          "Bridge",
+          "Gap (cm)",
+          "Counters held"
+        ],
+        "rows": [
+          [
+            "Flat",
+            10,
+            4
+          ],
+          [
+            "Folded sides",
+            10,
+            9
+          ],
+          [
+            "Rolled edges",
+            6,
+            12
+          ]
+        ],
+        "chart": 2
+      },
+      "checks": [
+        {
+          "question": "Which bridges are fairest to compare?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Flat and Folded sides.",
+              "feedback": "Both crossed a 10 cm gap with the same paper and counters."
+            },
+            {
+              "text": "Flat and Rolled edges.",
+              "feedback": "Their gaps were different."
+            },
+            {
+              "text": "Folded sides and Rolled edges.",
+              "feedback": "One crossed 10 cm and the other crossed 6 cm."
+            }
+          ]
+        },
+        {
+          "question": "What did the matched comparison show?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Folded sides held five more counters than Flat.",
+              "feedback": "Nine is five more than four."
+            },
+            {
+              "text": "Rolled edges must be strongest at any gap.",
+              "feedback": "We only tested rolled edges at 6 cm."
+            },
+            {
+              "text": "Both matched bridges held the same number.",
+              "feedback": "They held four and nine."
+            }
+          ]
+        }
+      ],
+      "prompt": "How could you find out whether Rolled edges is better than Folded sides?",
+      "example": "I would give both bridges a 10 cm gap and use the same paper and counters.",
+      "extension": "Draw a table for two repeat tests at the same gap.",
+      "lessons": [
+        "paper-bridge-load-test",
+        "bridge-one-fair-change"
+      ]
+    },
+    {
+      "id": "museum-sort-one-more-clue",
+      "topic": "Classifying",
+      "title": "Find the museum object from two clues",
+      "summary": "Read the sorting table and decide which clue you still need.",
+      "scenario": "Someone labels a mystery object ‘clear’ and ‘has a flat base’. Three cards describe objects from the pretend museum. Check both features.",
+      "evidence": {
+        "caption": "Museum cards",
+        "note": "One clue can fit more than one object.",
+        "columns": [
+          "Object",
+          "Clear?",
+          "Flat base?"
+        ],
+        "rows": [
+          [
+            "Glass marble",
+            "Yes",
+            "No"
+          ],
+          [
+            "Paper box",
+            "No",
+            "Yes"
+          ],
+          [
+            "Plastic tub",
+            "Yes",
+            "Yes"
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which object has both features?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Plastic tub.",
+              "feedback": "It is clear and has a flat base."
+            },
+            {
+              "text": "Glass marble.",
+              "feedback": "It is clear but has a rounded surface instead of a flat base."
+            },
+            {
+              "text": "Paper box.",
+              "feedback": "It has a flat base, but the card says it is not clear."
+            }
+          ]
+        },
+        {
+          "question": "If you know only that the object is clear, which cards still fit?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Glass marble and Plastic tub.",
+              "feedback": "Both have ‘Yes’ in the clear column."
+            },
+            {
+              "text": "Paper box and Plastic tub.",
+              "feedback": "The paper box is not clear."
+            },
+            {
+              "text": "Plastic tub alone.",
+              "feedback": "The marble is also clear."
+            }
+          ]
+        }
+      ],
+      "prompt": "What second clue lets you choose between the two clear objects?",
+      "example": "The object has a flat base. The tub has one and this marble does not.",
+      "extension": "Invent a fourth card that matches both clues. Add a new clue that would tell your objects apart.",
+      "lessons": [
+        "materials-sort-twice",
+        "museum-label-visible-clues"
+      ]
+    },
+    {
+      "id": "shadow-shorter-then-longer",
+      "topic": "Science data",
+      "title": "Spot the change in a shadow record",
+      "summary": "Read three measurements before making a claim.",
+      "scenario": "A class draws the shadow of one toy in three lamp positions. Each time, they measure from the toy to the end of the shadow.",
+      "evidence": {
+        "caption": "Toy shadow lengths",
+        "note": "The lamp is moved to a new marked position for each reading.",
+        "columns": [
+          "Lamp position",
+          "Length (cm)"
+        ],
+        "rows": [
+          [
+            "A",
+            12
+          ],
+          [
+            "B",
+            7
+          ],
+          [
+            "C",
+            9
+          ]
+        ],
+        "chart": 1
+      },
+      "checks": [
+        {
+          "question": "Where was the shadow shortest?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Position B.",
+              "feedback": "Seven centimetres is less than nine and twelve."
+            },
+            {
+              "text": "Position A.",
+              "feedback": "At 12 cm this was the longest."
+            },
+            {
+              "text": "Position C.",
+              "feedback": "Nine is more than seven."
+            }
+          ]
+        },
+        {
+          "question": "Which sentence describes all three readings?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The shadow got shorter from A to B, then longer from B to C.",
+              "feedback": "It went from 12 to 7 to 9 cm."
+            },
+            {
+              "text": "The shadow got shorter at every move.",
+              "feedback": "It grew from 7 to 9 cm at the last move."
+            },
+            {
+              "text": "The shadow got longer at every move.",
+              "feedback": "It first dropped from 12 to 7 cm."
+            }
+          ]
+        }
+      ],
+      "prompt": "What would you measure again to check your result?",
+      "example": "I would put the lamp back in each marked place and measure from the same part of the toy each time.",
+      "extension": "Draw a different set of three readings that gets shorter at both moves.",
+      "lessons": [
+        "lamp-shadow-record",
+        "shadow-length-difference"
+      ]
     }
   ],
   "5": [
@@ -2479,6 +2793,328 @@
       "lessons": [
         "two-dice-total-four",
         "rerule-the-carnival"
+      ]
+    },
+    {
+      "id": "gauges-different-openings",
+      "topic": "Evidence and fair tests",
+      "title": "Did shelter change the rain reading?",
+      "summary": "Compare matched gauges and decide what the readings show.",
+      "scenario": "Learners use three cups during the same ten-second pretend rain test. They want to compare the effect of a cover. Two cups have the same width at the opening, and one is wider.",
+      "evidence": {
+        "caption": "Collected water in a model test",
+        "note": "Cup width is measured across the opening.",
+        "columns": [
+          "Cup",
+          "Opening (cm)",
+          "Location",
+          "Water (mL)"
+        ],
+        "rows": [
+          [
+            "A",
+            6,
+            "Open",
+            30
+          ],
+          [
+            "B",
+            6,
+            "Covered",
+            12
+          ],
+          [
+            "C",
+            10,
+            "Covered",
+            22
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which two cups are best for comparing the cover?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "A and B.",
+              "feedback": "They have the same opening size and different locations."
+            },
+            {
+              "text": "A and C.",
+              "feedback": "They differ in location and opening size."
+            },
+            {
+              "text": "B and C.",
+              "feedback": "They are both covered, and their openings differ."
+            }
+          ]
+        },
+        {
+          "question": "What conclusion uses the matched readings?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The covered cup collected 18 mL less in this test.",
+              "feedback": "Thirty minus twelve is 18."
+            },
+            {
+              "text": "The roof blocks all water.",
+              "feedback": "Cup B still collected 12 mL."
+            },
+            {
+              "text": "The wide cup proves a cover makes rain heavier.",
+              "feedback": "That cup also had a different opening size."
+            }
+          ]
+        }
+      ],
+      "prompt": "What would you change for a better repeat?",
+      "example": "I would keep the two matching cups, swap their sides and use the same amount of pretend rain.",
+      "extension": "Sketch a table for two more repeats and add a column for anything unusual about the pour.",
+      "lessons": [
+        "rain-matching-gauges",
+        "rain-shelter-small-model"
+      ]
+    },
+    {
+      "id": "theatre-seat-tradeoffs",
+      "topic": "Design and evidence",
+      "title": "Which stage layout meets both needs?",
+      "summary": "Check the view and backstage space before recommending a layout.",
+      "scenario": "A theatre team needs at least 45 cm² of backstage floor in a model. It also wants the puppet visible from all three test seats. The floor areas are measured inside the back curtain.",
+      "evidence": {
+        "caption": "Model layouts",
+        "note": "A clear seat has an uninterrupted view of the puppet.",
+        "columns": [
+          "Layout",
+          "Backstage (cm²)",
+          "Clear seats out of 3"
+        ],
+        "rows": [
+          [
+            "A",
+            50,
+            2
+          ],
+          [
+            "B",
+            45,
+            3
+          ],
+          [
+            "C",
+            40,
+            3
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which layout meets both requirements?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "B only.",
+              "feedback": "It has 45 cm² and all three seats are clear."
+            },
+            {
+              "text": "A only.",
+              "feedback": "Its floor area is large enough, but only two seats have a clear view."
+            },
+            {
+              "text": "C only.",
+              "feedback": "All seats are clear, but 40 cm² is too small."
+            }
+          ]
+        },
+        {
+          "question": "Which change could make A meet both requirements?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Move the tall prop so the third seat can see, keeping the same backstage area.",
+              "feedback": "A already has enough backstage area. The view is the part that needs work."
+            },
+            {
+              "text": "Add 5 cm² to backstage and keep the prop where it is.",
+              "feedback": "That does not fix the blocked view."
+            },
+            {
+              "text": "Remove one clear seat from the test.",
+              "feedback": "The team asked for a clear view from three seats."
+            }
+          ]
+        }
+      ],
+      "prompt": "Make a recommendation and say what you would retest after moving the prop.",
+      "example": "I would use B as it is. For a redesigned A, I would recheck all three seats because a moved prop could block a different view.",
+      "extension": "Raise the area requirement to 48 cm². Explain what would need to change now.",
+      "lessons": [
+        "pocket-theatre-sight-lines",
+        "theatre-split-floor-grid"
+      ]
+    },
+    {
+      "id": "sort-tests-missing-cards",
+      "topic": "Algorithms and evidence",
+      "title": "Which test covers every sorting result?",
+      "summary": "Choose examples that check both ordinary and tricky inputs.",
+      "scenario": "A paper sorter uses four destinations: multiple of two only, multiple of five only, both, and neither. The team can choose one group of four cards to test each destination.",
+      "evidence": {
+        "caption": "Proposed test sets",
+        "note": "Read each numbered card. A number can fit both rules or neither.",
+        "columns": [
+          "Set",
+          "Card 1",
+          "Card 2",
+          "Card 3",
+          "Card 4"
+        ],
+        "rows": [
+          [
+            "A",
+            6,
+            15,
+            20,
+            7
+          ],
+          [
+            "B",
+            8,
+            12,
+            16,
+            18
+          ],
+          [
+            "C",
+            10,
+            20,
+            25,
+            35
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which set tests all four destinations?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Set A.",
+              "feedback": "Six is two only, 15 is five only, 20 fits both and seven fits neither."
+            },
+            {
+              "text": "Set B.",
+              "feedback": "All four numbers fit only the rule for two."
+            },
+            {
+              "text": "Set C.",
+              "feedback": "It tests ‘both’ and ‘five only’, but misses the other destinations."
+            }
+          ]
+        },
+        {
+          "question": "What would happen if card 20 in Set A were replaced by 12?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "The ‘both’ destination would lose its test.",
+              "feedback": "Twelve is divisible by two but has a remainder when divided by five."
+            },
+            {
+              "text": "The ‘neither’ destination would lose its test.",
+              "feedback": "Seven still tests ‘neither’."
+            },
+            {
+              "text": "Every destination would still be tested.",
+              "feedback": "No card would now test ‘both’."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write a different group of four numbers that can test the sorter and label each kind.",
+      "example": "Four tests ‘two only’, 25 tests ‘five only’, 30 tests ‘both’ and 11 tests ‘neither’.",
+      "extension": "Add a fifth card that tests ‘both’ again. Explain why it tests the same decision.",
+      "lessons": [
+        "paper-sorter-debug-project",
+        "sorting-instructions-edge-case"
+      ]
+    },
+    {
+      "id": "two-survey-headline-check",
+      "topic": "Data and claims",
+      "title": "Which headline fits both groups?",
+      "summary": "Compare the numbers before choosing the title.",
+      "scenario": "Two groups of 12 choose an activity from three options. Each person makes one choice. A writer wants to announce what the groups chose.",
+      "evidence": {
+        "caption": "Activity votes",
+        "note": "A mode is the most frequent choice in a group.",
+        "columns": [
+          "Group",
+          "Drawing",
+          "Building",
+          "Reading"
+        ],
+        "rows": [
+          [
+            "Lunch club",
+            6,
+            4,
+            2
+          ],
+          [
+            "After-school club",
+            3,
+            7,
+            2
+          ]
+        ]
+      },
+      "checks": [
+        {
+          "question": "Which pair gives the modes in order?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Drawing at lunch, Building after school.",
+              "feedback": "Six is the largest lunch count and seven is the largest after-school count."
+            },
+            {
+              "text": "Building at lunch, Drawing after school.",
+              "feedback": "Neither group has those choices as its highest count."
+            },
+            {
+              "text": "Reading in both groups.",
+              "feedback": "Reading has the smallest count in each group."
+            }
+          ]
+        },
+        {
+          "question": "What changes if you combine the groups?",
+          "correct": 0,
+          "options": [
+            {
+              "text": "Building has the most votes overall, with 11.",
+              "feedback": "Building has 4 + 7 votes. Drawing has 6 + 3 and Reading has 2 + 2."
+            },
+            {
+              "text": "Drawing and Building tie with ten votes each.",
+              "feedback": "Drawing has nine and Building has eleven."
+            },
+            {
+              "text": "Reading leads with four votes.",
+              "feedback": "Reading has four, but both other options have more."
+            }
+          ]
+        }
+      ],
+      "prompt": "Write a headline that mentions both the combined result and the difference between the groups.",
+      "example": "Building led the two groups combined, but the lunch club chose Drawing most often.",
+      "extension": "Create a new second group that makes Drawing and Building tie overall. Check that the group still has 12 votes.",
+      "lessons": [
+        "two-charts-one-story",
+        "survey-most-common-choice"
       ]
     }
   ]
