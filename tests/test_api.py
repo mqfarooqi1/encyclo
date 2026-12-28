@@ -165,18 +165,23 @@ def test_puzzle_club_has_one_playable_warmup_per_week(app, year):
 def test_kindergarten_content_has_playable_picture_games(app):
     status, activities, headers = call(app, "/curriculum/kindergarten.json")
     assert status == 200 and headers["Content-Type"].startswith("application/json")
-    assert len(activities) == len({activity["id"] for activity in activities}) == 36
-    topics = {"numbers", "sounds", "shapes", "explore", "make", "friends"}
-    assert {activity["topic"] for activity in activities} == topics
-    assert all(sum(activity["topic"] == topic for activity in activities) == 6 for topic in topics)
-    assert sum("count" in activity.get("scene", {}) for activity in activities) >= 2
+    assert len(activities) == len({activity["id"] for activity in activities}) == 60
+    topics = {"numbers": 12, "sounds": 12, "shapes": 12, "puzzles": 6, "explore": 6, "make": 6, "friends": 6}
+    assert {activity["topic"] for activity in activities} == set(topics)
+    assert all(sum(activity["topic"] == topic for activity in activities) == count for topic, count in topics.items())
+    assert sum("count" in activity.get("scene", {}) for activity in activities) == 5
+    assert sum("order" in activity for activity in activities) == 7
     for activity in activities:
         assert activity["id"] not in topics
         fields = ("id", "title", "icon", "prompt", "hint", "feedback", "play")
         assert all(activity[field].strip() for field in fields)
-        options = [choice["label"] for choice in activity["choices"]]
+        cards = activity["order"] if "order" in activity else activity["choices"]
+        options = [card["label"] for card in cards]
         assert 2 <= len(options) <= 3 and len(options) == len(set(options))
-        assert activity["answer"] in options
+        if "order" in activity:
+            assert len(cards) == 3 and not {"answer", "choices"} & activity.keys()
+        else:
+            assert activity["answer"] in options
         scene = activity.get("scene", {})
         if "count" in scene:
             assert scene["icon"] and scene["item"]
