@@ -161,8 +161,10 @@ def _run_checks() -> None:
         puzzles = json.load(response)
     with urllib.request.urlopen(f"{BASE}/curriculum/kindergarten.json", timeout=10) as response:
         kindergarten = json.load(response)
-    _check("bundles 36 Kindergarten activities in six topics",
-           len(kindergarten) == 36 and len({activity["topic"] for activity in kindergarten}) == 6)
+    _check("bundles 60 Kindergarten activities in seven topics",
+           len(kindergarten) == 60 and len({activity["topic"] for activity in kindergarten}) == 7)
+    _check("bundles seven Kindergarten picture sequences",
+           sum(len(activity.get("order", [])) == 3 for activity in kindergarten) == 7)
     with urllib.request.urlopen(f"{BASE}/media/fieldwork-desk.webp", timeout=10) as response:
         _check("bundles the fieldwork artwork", response.headers["Content-Type"] == "image/webp"
                and response.read(12)[8:12] == b"WEBP")

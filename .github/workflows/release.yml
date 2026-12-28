@@ -108,8 +108,8 @@ jobs:
           generate_release_notes: true
           body: |
             Open **School years** to choose Kindergarten, Year 3 or Year 5.
-            Kindergarten has 36 Foundation activities with picture choices,
-            tap-to-count games and things to try together.
+            Kindergarten has 60 Foundation activities with picture choices,
+            tap-to-count games, picture sequences and things to try together.
             Years 3 and 5 have 524 lessons covering Australian Curriculum
             v9.0 topics and enrichment. Each of those years has a 30-week study plan, a
             hands-on project finder, 20 investigations and 30 Puzzle Club

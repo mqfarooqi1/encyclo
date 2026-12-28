@@ -8,6 +8,7 @@ const TOPICS = {
   numbers: { name: 'Count & compare', icon: '🔢', colour: 'peach', example: 'Count stars and share snacks.' },
   sounds: { name: 'Sounds & stories', icon: '📖', colour: 'lilac', example: 'Find rhymes and tell what happens next.' },
   shapes: { name: 'Shapes & patterns', icon: '🟠', colour: 'gold', example: 'Spot shapes and finish a pattern.' },
+  puzzles: { name: 'Little puzzles', icon: '🧩', colour: 'aqua', example: 'Match clues and put pictures in order.' },
   explore: { name: 'Little scientists', icon: '🌱', colour: 'mint', example: 'Look closely and find a clue.' },
   make: { name: 'Make & move', icon: '🖍️', colour: 'blue', example: 'Draw, build and move your body.' },
   friends: { name: 'Friends & feelings', icon: '🤝', colour: 'rose', example: 'Take turns and find words for feelings.' },
@@ -116,34 +117,76 @@ function choicePicture(choice) {
   return choice.icon ? icon(choice.icon) : null;
 }
 
-function play(activity, next) {
-  const topic = TOPICS[activity.topic];
-  const feedback = el('p', { class: 'curriculum-feedback k-feedback', role: 'status', tabindex: '-1' });
-  const options = [...activity.choices];
-  const offset = hashString(activity.id) % options.length;
-  options.push(...options.splice(0, offset));
+function hint(activity, feedback) {
+  feedback.dataset.result = 'retry';
+  feedback.textContent = `Try again. ${activity.hint}`;
+}
+
+function finish(activity, feedback) {
+  const saved = complete(activity.id);
+  feedback.dataset.result = 'correct';
+  feedback.textContent = `You got it! ${activity.feedback}${saved ? '' : ' This browser could not save your progress.'}`;
+  feedback.focus({ preventScroll: true });
+}
+
+function choiceGame(activity, options, feedback) {
   const answers = el('div', { class: 'k-answers', role: 'group', 'aria-label': 'Choose a picture or answer' });
   for (const choice of options) {
     const button = el('button', { class: 'k-answer', type: 'button', 'aria-label': choice.alt, onclick: () => {
       if (choice.label !== activity.answer) {
-        feedback.dataset.result = 'retry';
-        feedback.textContent = `Try again. ${activity.hint}`;
+        hint(activity, feedback);
         return;
       }
 
-      const saved = complete(activity.id);
       button.classList.add('k-right');
-      feedback.dataset.result = 'correct';
-      feedback.textContent = `You got it! ${activity.feedback}${saved ? '' : ' This browser could not save your progress.'}`;
-      feedback.focus({ preventScroll: true });
+      finish(activity, feedback);
       for (const answer of answers.children) answer.disabled = true;
     } }, choicePicture(choice), el('strong', {}, choice.label));
     answers.append(button);
   }
+  return answers;
+}
 
+function orderGame(activity, options, feedback) {
+  let placed = 0;
+  const row = el('ol', { class: 'k-order', 'aria-label': 'Your picture order' });
+  const answers = el('div', { class: 'k-answers', role: 'group', 'aria-label': 'Put the pictures in order' });
+  for (const choice of options) {
+    const button = el('button', { class: 'k-answer', type: 'button', onclick: () => {
+      if (choice !== activity.order[placed]) {
+        hint(activity, feedback);
+        return;
+      }
+
+      row.append(el('li', {}, choicePicture(choice), el('span', {}, choice.label)));
+      placed += 1;
+      button.disabled = true;
+      if (placed === activity.order.length) {
+        finish(activity, feedback);
+      } else {
+        feedback.dataset.result = 'progress';
+        feedback.textContent = `${placed} of ${activity.order.length} in place. Tap what comes next.`;
+        answers.querySelector('button:not(:disabled)').focus({ preventScroll: true });
+      }
+    } }, choicePicture(choice), el('strong', {}, choice.label));
+    answers.append(button);
+  }
+
+  return el('div', {}, el('p', { class: 'k-count' }, 'Tap the first picture, then the next.'), answers, row);
+}
+
+function play(activity, next) {
+  const topic = TOPICS[activity.topic];
+  const feedback = el('p', { class: 'curriculum-feedback k-feedback', role: 'status', tabindex: '-1' });
+  const cards = activity.order ?? activity.choices;
+  const offset = activity.order ? 1 + hashString(activity.id) % (cards.length - 1)
+    : hashString(activity.id) % cards.length;
+  const options = [...cards.slice(offset), ...cards.slice(0, offset)];
+  const answers = activity.order ? orderGame(activity, options, feedback) : choiceGame(activity, options, feedback);
   const scene = activity.scene;
+  const readOptions = options.map((choice) => choice.alt ?? choice.label).join(', ');
   const readQuestion = () => [activity.prompt, scene?.words && `${scene.words}.`,
-    `Choose from ${options.map((choice) => choice.alt ?? choice.label).join(', ')}.`].filter(Boolean).join(' ');
+    `The choices are ${readOptions}.`].filter(Boolean).join(' ');
 
   return layout(
     el('div', { class: 'curriculum-actions' },

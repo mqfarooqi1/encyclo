@@ -43,12 +43,12 @@ Landing page: **<https://mqfarooqi1.github.io/encyclo/>**.
 ## Australian Curriculum · Kindergarten, Year 3 & Year 5
 
 Open **School years** from the main navigation and choose a year. Kindergarten
-also has its own shortcut in Kids Mode. It offers **36 Foundation activities**
-covering early counting, sounds and stories, shapes, observing, making and
-getting along. Children tap pictures to answer, count objects on screen and
-try a follow-up activity together. Read-aloud is available when the browser
-has an installed offline English voice. Each year's progress saves in the
-browser used to open the app.
+also has its own shortcut in Kids Mode. It offers **60 Foundation activities**
+covering early counting, sounds and stories, shapes, simple puzzles, observing,
+making and getting along. Children tap pictures to answer, count objects and
+put pictures in order, then try a follow-up activity together. Read-aloud is
+available when the browser has an installed offline English voice. Each year's
+progress saves in the browser used to open the app.
 
 The Year 3 and Year 5 library has **524
 lessons**, with 258 for Year 3 and 266 for Year 5. Search for a topic or filter

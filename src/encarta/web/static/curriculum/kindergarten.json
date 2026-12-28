@@ -939,5 +939,637 @@
     "hint": "Being quiet can mean many things.",
     "feedback": "A gentle question lets your friend tell you if they want to.",
     "play": "Practise asking a toy, “How are you feeling?” Let it answer in its own time."
+  },
+  {
+    "id": "ladybird-count",
+    "topic": "numbers",
+    "title": "Count the ladybirds",
+    "icon": "🐞",
+    "prompt": "Tap each ladybird. How many are there?",
+    "choices": [
+      {
+        "label": "4"
+      },
+      {
+        "label": "3"
+      },
+      {
+        "label": "5"
+      }
+    ],
+    "answer": "4",
+    "hint": "Tap each new ladybird once.",
+    "feedback": "Four ladybirds counted.",
+    "play": "Draw four spots on a paper leaf. Touch each spot and count.",
+    "scene": {
+      "icon": "🐞",
+      "count": 4,
+      "item": "Ladybird"
+    }
+  },
+  {
+    "id": "eight-shells",
+    "topic": "numbers",
+    "title": "Shells on the sand",
+    "icon": "🐚",
+    "prompt": "Tap each shell. How many shells are there?",
+    "choices": [
+      {
+        "label": "8"
+      },
+      {
+        "label": "7"
+      },
+      {
+        "label": "9"
+      }
+    ],
+    "answer": "8",
+    "hint": "Point to the shells you have not counted yet.",
+    "feedback": "Eight shells counted.",
+    "play": "Make two rows of four marks. Count all the marks together.",
+    "scene": {
+      "icon": "🐚",
+      "count": 8,
+      "item": "Shell"
+    }
+  },
+  {
+    "id": "ten-kites",
+    "topic": "numbers",
+    "title": "Kites in the sky",
+    "icon": "🪁",
+    "prompt": "Tap each kite. How many kites can you count?",
+    "choices": [
+      {
+        "label": "10"
+      },
+      {
+        "label": "9"
+      },
+      {
+        "label": "8"
+      }
+    ],
+    "answer": "10",
+    "hint": "Count each kite one time.",
+    "feedback": "You counted ten kites.",
+    "play": "Touch each finger as you say a number from one to ten.",
+    "scene": {
+      "icon": "🪁",
+      "count": 10,
+      "item": "Kite"
+    }
+  },
+  {
+    "id": "fewer-fish",
+    "topic": "numbers",
+    "title": "One fish swims away",
+    "icon": "🐟",
+    "prompt": "There are five fish. One swims away. How many are left?",
+    "choices": [
+      {
+        "label": "4"
+      },
+      {
+        "label": "5"
+      },
+      {
+        "label": "6"
+      }
+    ],
+    "answer": "4",
+    "hint": "Start at five and go back one.",
+    "feedback": "Five take away one leaves four.",
+    "play": "Draw five fish. Cover one with a scrap of paper and count the fish you can see.",
+    "scene": {
+      "words": "Five fish before one swims away",
+      "icons": [
+        "🐟",
+        "🐟",
+        "🐟",
+        "🐟",
+        "🐟"
+      ]
+    }
+  },
+  {
+    "id": "same-number-different-space",
+    "topic": "numbers",
+    "title": "Same count, different spots",
+    "icon": "🪨",
+    "prompt": "One row has three pebbles close together. The other has three pebbles spread out. Which row has more?",
+    "choices": [
+      {
+        "label": "They have the same number"
+      },
+      {
+        "label": "The close row"
+      },
+      {
+        "label": "The spread-out row"
+      }
+    ],
+    "answer": "They have the same number",
+    "hint": "Count the pebbles in each row.",
+    "feedback": "Moving the pebbles apart does not change how many there are.",
+    "play": "Set out three blocks in a row. Spread them apart and count again.",
+    "scene": {
+      "words": "Three close pebbles and three spread-out pebbles",
+      "icons": [
+        "🪨🪨🪨",
+        "🪨　🪨　🪨"
+      ]
+    }
+  },
+  {
+    "id": "number-stepping-stones",
+    "topic": "numbers",
+    "title": "Three stepping stones",
+    "icon": "🔢",
+    "prompt": "Tap the numbers from smallest to biggest.",
+    "order": [
+      {
+        "label": "4"
+      },
+      {
+        "label": "5"
+      },
+      {
+        "label": "6"
+      }
+    ],
+    "hint": "Count up slowly from four.",
+    "feedback": "The order is four, five, six.",
+    "play": "Write 4, 5 and 6 on paper. Pretend that a toy steps on them in order."
+  },
+  {
+    "id": "boat-rhyme",
+    "topic": "sounds",
+    "title": "A rhyme for boat",
+    "icon": "⛵",
+    "prompt": "Which word rhymes with boat?",
+    "choices": [
+      {
+        "label": "Goat",
+        "icon": "🐐"
+      },
+      {
+        "label": "Book",
+        "icon": "📘"
+      },
+      {
+        "label": "Moon",
+        "icon": "🌙"
+      }
+    ],
+    "answer": "Goat",
+    "hint": "Listen to the ends of boat and goat.",
+    "feedback": "Boat and goat have the same ending sound.",
+    "play": "Say boat, goat and coat. Clap once for every word."
+  },
+  {
+    "id": "log-rhyme",
+    "topic": "sounds",
+    "title": "A rhyme for log",
+    "icon": "🪵",
+    "prompt": "Which word rhymes with log?",
+    "choices": [
+      {
+        "label": "Frog",
+        "icon": "🐸"
+      },
+      {
+        "label": "Leaf",
+        "icon": "🍃"
+      },
+      {
+        "label": "Bus",
+        "icon": "🚌"
+      }
+    ],
+    "answer": "Frog",
+    "hint": "Listen for the same sound at the end.",
+    "feedback": "Log and frog rhyme.",
+    "play": "Make a pretend frog hop when you say a word that rhymes with log."
+  },
+  {
+    "id": "fish-first-sound",
+    "topic": "sounds",
+    "title": "Same start as fish",
+    "icon": "🐟",
+    "prompt": "Which starts with the same sound as fish?",
+    "choices": [
+      {
+        "label": "Fan",
+        "icon": "🪭"
+      },
+      {
+        "label": "Mug",
+        "icon": "☕"
+      },
+      {
+        "label": "Kite",
+        "icon": "🪁"
+      }
+    ],
+    "answer": "Fan",
+    "hint": "Say fish and fan slowly. Listen to the start.",
+    "feedback": "Fish and fan start with the same sound.",
+    "play": "Draw a fish and a fan. Say both words as you point to them."
+  },
+  {
+    "id": "bus-ending-sound",
+    "topic": "sounds",
+    "title": "Listen to the end of bus",
+    "icon": "🚌",
+    "prompt": "Which word ends with the same sound as bus?",
+    "choices": [
+      {
+        "label": "Mouse",
+        "icon": "🐭"
+      },
+      {
+        "label": "Dog",
+        "icon": "🐶"
+      },
+      {
+        "label": "Map",
+        "icon": "🗺️"
+      }
+    ],
+    "answer": "Mouse",
+    "hint": "Say each word slowly and listen to the very last sound.",
+    "feedback": "Bus and mouse both end with the same hiss sound.",
+    "play": "Find something you can name. Say its name slowly and listen to the last sound."
+  },
+  {
+    "id": "banana-beats",
+    "topic": "sounds",
+    "title": "Clap banana",
+    "icon": "🍌",
+    "prompt": "Say ba-na-na. How many claps do you hear?",
+    "choices": [
+      {
+        "label": "3"
+      },
+      {
+        "label": "2"
+      },
+      {
+        "label": "1"
+      }
+    ],
+    "answer": "3",
+    "hint": "Clap once for ba, once for na, then once more.",
+    "feedback": "Banana has three beats.",
+    "play": "Clap picnic, apple and banana. Which word needs the most claps?",
+    "scene": {
+      "words": "A banana",
+      "icons": [
+        "🍌"
+      ]
+    }
+  },
+  {
+    "id": "teddy-story-order",
+    "topic": "sounds",
+    "title": "Teddy packs a bag",
+    "icon": "🧸",
+    "prompt": "Teddy opens the bag, puts in a book and closes the bag. Tap what happens first, next and last.",
+    "order": [
+      {
+        "label": "Open the bag",
+        "icon": "🎒"
+      },
+      {
+        "label": "Put in a book",
+        "icon": "📘"
+      },
+      {
+        "label": "Close the bag",
+        "icon": "🔒"
+      }
+    ],
+    "hint": "Think about when the bag needs to be open and when Teddy is finished.",
+    "feedback": "Teddy opens the bag first, puts in the book and closes it last.",
+    "play": "Act out the story with a toy. Tell it again using first, next and last."
+  },
+  {
+    "id": "rectangle-door",
+    "topic": "shapes",
+    "title": "Find the long rectangle",
+    "icon": "🚪",
+    "prompt": "Which shape has four square corners and two long sides?",
+    "choices": [
+      {
+        "label": "Long rectangle",
+        "shape": "rectangle"
+      },
+      {
+        "label": "Triangle",
+        "shape": "triangle"
+      },
+      {
+        "label": "Square",
+        "shape": "square"
+      }
+    ],
+    "answer": "Long rectangle",
+    "hint": "Look for four corners and two sides that are longer.",
+    "feedback": "This rectangle has four square corners. Two sides are longer than the other two.",
+    "play": "Draw a window with two long sides and two short sides."
+  },
+  {
+    "id": "turned-square",
+    "topic": "shapes",
+    "title": "Turned, but the same shape",
+    "icon": "◼️",
+    "prompt": "A square turns onto a corner. What shape is it now?",
+    "choices": [
+      {
+        "label": "A square turned sideways",
+        "shape": "tilted-square"
+      },
+      {
+        "label": "A circle",
+        "shape": "circle"
+      },
+      {
+        "label": "A triangle",
+        "shape": "triangle"
+      }
+    ],
+    "answer": "A square turned sideways",
+    "hint": "Turning the paper does not take away any sides or corners.",
+    "feedback": "It still has four equal sides and four square corners.",
+    "play": "Turn a square scrap of paper slowly. Count the sides at each turn."
+  },
+  {
+    "id": "same-corners",
+    "topic": "shapes",
+    "title": "How many corners on this shape?",
+    "icon": "🔺",
+    "prompt": "How many corners does a triangle have?",
+    "choices": [
+      {
+        "label": "3"
+      },
+      {
+        "label": "4"
+      },
+      {
+        "label": "0"
+      }
+    ],
+    "answer": "3",
+    "hint": "Trace around the sides. Count each point once.",
+    "feedback": "A triangle has three corners.",
+    "play": "Make a triangle with three pencils. Point to the corners.",
+    "scene": {
+      "words": "A triangle pointing up",
+      "icons": [
+        "🔺"
+      ]
+    }
+  },
+  {
+    "id": "berry-pattern",
+    "topic": "shapes",
+    "title": "Finish the berry pattern",
+    "icon": "🍓",
+    "prompt": "Strawberry, berry, berry. Strawberry, berry. What comes next?",
+    "choices": [
+      {
+        "label": "Berry",
+        "icon": "🫐"
+      },
+      {
+        "label": "Strawberry",
+        "icon": "🍓"
+      },
+      {
+        "label": "Banana",
+        "icon": "🍌"
+      }
+    ],
+    "answer": "Berry",
+    "hint": "The same group starts with a strawberry and needs two berries.",
+    "feedback": "A berry finishes the second group.",
+    "play": "Invent a pattern that starts with one clap and then two taps.",
+    "scene": {
+      "words": "Strawberry, berry, berry, strawberry, berry, blank",
+      "icons": [
+        "🍓",
+        "🫐",
+        "🫐",
+        "🍓",
+        "🫐",
+        "❔"
+      ]
+    }
+  },
+  {
+    "id": "toy-between",
+    "topic": "shapes",
+    "title": "Which toy is in the middle?",
+    "icon": "🧸",
+    "prompt": "From left to right sit a duck, teddy and a ball. Which is between the duck and the ball?",
+    "choices": [
+      {
+        "label": "Teddy",
+        "icon": "🧸"
+      },
+      {
+        "label": "Duck",
+        "icon": "🦆"
+      },
+      {
+        "label": "Ball",
+        "icon": "⚽"
+      }
+    ],
+    "answer": "Teddy",
+    "hint": "Between means having one thing on each side.",
+    "feedback": "Teddy is between the duck and the ball.",
+    "play": "Place three safe toys in a row. Point to the one between the other two.",
+    "scene": {
+      "words": "Duck, teddy, ball",
+      "icons": [
+        "🦆",
+        "🧸",
+        "⚽"
+      ]
+    }
+  },
+  {
+    "id": "pencils-by-length",
+    "topic": "shapes",
+    "title": "Short, longer, longest",
+    "icon": "✏️",
+    "prompt": "Tap the strips from shortest to longest.",
+    "order": [
+      {
+        "label": "Short strip",
+        "shape": "short"
+      },
+      {
+        "label": "Middle strip",
+        "shape": "medium"
+      },
+      {
+        "label": "Long strip",
+        "shape": "long"
+      }
+    ],
+    "hint": "Compare how far the strips stretch from end to end.",
+    "feedback": "The short strip goes first. The longest strip goes last.",
+    "play": "Find three pencils or paper strips. Line up one end, then put them in length order."
+  },
+  {
+    "id": "boots-before-puddle",
+    "topic": "puzzles",
+    "title": "Ready for a puddle",
+    "icon": "🥾",
+    "prompt": "Mia puts on boots, steps outside, then jumps in a puddle. Tap the pictures in story order.",
+    "order": [
+      {
+        "label": "Put on boots",
+        "icon": "🥾"
+      },
+      {
+        "label": "Go outside",
+        "icon": "🚪"
+      },
+      {
+        "label": "Jump in a puddle",
+        "icon": "💧"
+      }
+    ],
+    "hint": "Look for what Mia does before opening the door. The jump is last.",
+    "feedback": "Boots go on first. Mia goes outside next and jumps last.",
+    "play": "Pretend to do the moves. Tell a grown-up what you did first."
+  },
+  {
+    "id": "plant-a-seed-order",
+    "topic": "puzzles",
+    "title": "A little garden job",
+    "icon": "🌱",
+    "prompt": "You put a seed in soil, water it and wait for a sprout. Tap the pictures in order.",
+    "order": [
+      {
+        "label": "Plant the seed",
+        "icon": "🌰"
+      },
+      {
+        "label": "Water the soil",
+        "icon": "💧"
+      },
+      {
+        "label": "See a sprout",
+        "icon": "🌱"
+      }
+    ],
+    "hint": "The seed goes into the soil before it gets water in this story.",
+    "feedback": "First plant and water the seed. The sprout comes after it starts growing.",
+    "play": "Draw three pictures to tell the seed story. Put them on the table in order."
+  },
+  {
+    "id": "clean-up-order",
+    "topic": "puzzles",
+    "title": "Pack the blocks away",
+    "icon": "🧱",
+    "prompt": "Open the box, put the blocks in, then put the lid back. Tap the pictures in order.",
+    "order": [
+      {
+        "label": "Open the box",
+        "icon": "📦"
+      },
+      {
+        "label": "Put the blocks in",
+        "icon": "🧱"
+      },
+      {
+        "label": "Put the lid back",
+        "icon": "🔒"
+      }
+    ],
+    "hint": "Think about when the box needs to be open.",
+    "feedback": "Open the box before putting the blocks in. The lid goes back last.",
+    "play": "Act this out with a box and two safe toys."
+  },
+  {
+    "id": "build-photo-order",
+    "topic": "puzzles",
+    "title": "Make a tiny tower",
+    "icon": "🗼",
+    "prompt": "A child puts down one block, stacks another and draws the finished tower. Tap the pictures in order.",
+    "order": [
+      {
+        "label": "Put down one block",
+        "icon": "🟫"
+      },
+      {
+        "label": "Stack the next block",
+        "icon": "🧱"
+      },
+      {
+        "label": "Draw the tower",
+        "icon": "🖍️"
+      }
+    ],
+    "hint": "The tower has to stand before you can draw it.",
+    "feedback": "Start with a base, add a block, then draw what you made.",
+    "play": "Use two safe blocks. Point to the base and draw what you see."
+  },
+  {
+    "id": "what-fits-both-clues",
+    "topic": "puzzles",
+    "title": "I roll and I am round",
+    "icon": "⚽",
+    "prompt": "I am round. I can roll across the floor. What am I?",
+    "choices": [
+      {
+        "label": "Ball",
+        "icon": "⚽"
+      },
+      {
+        "label": "Book",
+        "icon": "📘"
+      },
+      {
+        "label": "Box",
+        "icon": "📦"
+      }
+    ],
+    "answer": "Ball",
+    "hint": "Look for something with a round outside.",
+    "feedback": "A ball can roll because it is round all the way around.",
+    "play": "Pick a safe toy and give two clues about it. Ask someone to guess."
+  },
+  {
+    "id": "odd-one-out",
+    "topic": "puzzles",
+    "title": "One is for wearing",
+    "icon": "🧦",
+    "prompt": "Two things can be used to eat soup. One is for wearing. Which is for wearing?",
+    "choices": [
+      {
+        "label": "Sock",
+        "icon": "🧦"
+      },
+      {
+        "label": "Spoon",
+        "icon": "🥄"
+      },
+      {
+        "label": "Bowl",
+        "icon": "🥣"
+      }
+    ],
+    "answer": "Sock",
+    "hint": "Think about what goes on your foot.",
+    "feedback": "A sock is for wearing. A bowl and spoon can be used for soup.",
+    "play": "Draw two things that go together and one that does not. Ask a grown-up to find it."
   }
 ]
