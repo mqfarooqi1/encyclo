@@ -249,10 +249,55 @@
 .puzzle-warmup { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; background: var(--amber-soft); }
 .puzzle-warmup h3, .puzzle-warmup p { margin: .1rem 0; }
 
+.kindergarten { max-width: 70rem; }
+.kindergarten > .curriculum-years { margin: 0 0 1.25rem; }
+.kindergarten > .curriculum-years a { padding: .75rem 1rem; }
+.k-hero, .k-heading { border-radius: var(--r-xl); padding: clamp(1rem, 4vw, 2.4rem); margin: 1rem 0; }
+.k-hero { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; gap: 1rem; background: #173d38; color: #fff8e5; }
+.k-hero h1, .k-heading h1 { margin: .15em 0; }
+.k-hero p, .k-heading p { margin: .4rem 0 0; font-size: 1.08rem; }
+.k-launch { padding: 1.15rem; border-radius: var(--r-lg); background: #ffebb3; color: #183c35; }
+.k-launch a, .kindergarten .curriculum-next { min-height: 3rem; }
+.k-grid { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .85rem; }
+.k-card { min-height: 7rem; height: 100%; display: grid; align-content: start; gap: .35rem; padding: 1rem; border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--surface); color: var(--ink); text-decoration: none; }
+.k-card:hover strong { text-decoration: underline; }
+.k-card strong { font-size: 1.23rem; }
+.k-icon { display: inline-block; font-size: 2rem; line-height: 1.15; }
+.k-peach, .k-lilac, .k-gold, .k-mint, .k-blue, .k-rose { color: #213637; }
+.k-peach { background: #fde6cc; }
+.k-lilac { background: #eee2fc; }
+.k-gold { background: #fff1bd; }
+.k-mint { background: #d9f2de; }
+.k-blue { background: #dfedff; }
+.k-rose { background: #f9e0e8; }
+.k-done { font-weight: 700; }
+.k-play, .k-try { max-width: 48rem; }
+.k-play h2 { font-size: clamp(1.35rem, 3.8vw, 1.8rem); }
+.k-picture { display: flex; gap: .45rem; flex-wrap: wrap; margin-top: .9rem; align-items: center; }
+.k-picture .k-icon { font-size: clamp(1.5rem, 7vw, 2.3rem); }
+.k-count { margin: .5rem 0 0; color: var(--ink-2); }
+.k-count-item, .k-answer { border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); border-radius: var(--r-md); padding: .5rem; font: inherit; cursor: pointer; }
+.k-count-item { min-width: 2.8rem; min-height: 2.8rem; }
+.k-count-item[aria-pressed="true"], .k-answer.k-right { background: var(--accent-soft); border-color: var(--accent); }
+.k-count-item:hover, .k-answer:hover:not(:disabled) { border-color: var(--accent); }
+.k-answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr)); gap: .65rem; margin-top: 1rem; }
+.k-answer { display: grid; justify-items: center; align-content: center; gap: .45rem; min-height: 4.35rem; font-size: 1.15rem; }
+.k-answer:disabled { cursor: default; }
+.k-answer:disabled:not(.k-right) { opacity: .65; }
+.k-shape { display: block; width: 2.4rem; height: 2.4rem; background: #287482; }
+.k-shape-circle { border-radius: 50%; }
+.k-shape-triangle { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.k-shape-short, .k-shape-long, .k-shape-medium { height: .65rem; border-radius: .3rem; }
+.k-shape-short { width: 1.2rem; }
+.k-shape-medium { width: 1.8rem; }
+.k-shape-long { width: 3rem; }
+.k-try { margin-top: 1rem; background: var(--amber-soft); }
+
 @media (max-width: 680px) {
   body:has(.curriculum) .masthead { position: static; }
   .curriculum-hero, .investigation-hero, .curriculum-lesson-panels { grid-template-columns: minmax(0, 1fr); }
   .curriculum-hero img, .investigation-hero img { height: auto; max-height: 13rem; }
   .investigation-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .puzzle-hero { grid-template-columns: minmax(0, 1fr); }
+  .k-hero { grid-template-columns: minmax(0, 1fr); }
 }

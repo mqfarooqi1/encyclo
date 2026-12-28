@@ -162,6 +162,29 @@ def test_puzzle_club_has_one_playable_warmup_per_week(app, year):
             assert type(answer) in {int, float}
 
 
+def test_kindergarten_content_has_playable_picture_games(app):
+    status, activities, headers = call(app, "/curriculum/kindergarten.json")
+    assert status == 200 and headers["Content-Type"].startswith("application/json")
+    assert len(activities) == len({activity["id"] for activity in activities}) == 36
+    topics = {"numbers", "sounds", "shapes", "explore", "make", "friends"}
+    assert {activity["topic"] for activity in activities} == topics
+    assert all(sum(activity["topic"] == topic for activity in activities) == 6 for topic in topics)
+    assert sum("count" in activity.get("scene", {}) for activity in activities) >= 2
+    for activity in activities:
+        assert activity["id"] not in topics
+        fields = ("id", "title", "icon", "prompt", "hint", "feedback", "play")
+        assert all(activity[field].strip() for field in fields)
+        options = [choice["label"] for choice in activity["choices"]]
+        assert 2 <= len(options) <= 3 and len(options) == len(set(options))
+        assert activity["answer"] in options
+        scene = activity.get("scene", {})
+        if "count" in scene:
+            assert scene["icon"] and scene["item"]
+            assert 1 <= scene["count"] <= 10 and str(scene["count"]) == activity["answer"]
+        elif scene:
+            assert scene["words"] and scene["icons"]
+
+
 def test_security_headers_are_present(app):
     _, _, headers = call(app, "/api/health")
     assert "Content-Security-Policy" in headers

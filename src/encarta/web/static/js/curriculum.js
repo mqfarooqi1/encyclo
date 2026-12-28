@@ -82,11 +82,12 @@ function parentNotes(year, lesson) {
       'Browse ACARA work samples ↗'));
 }
 
-function yearNavigation(active, slug) {
+export function yearNavigation(active, slug) {
   return el('nav', { class: 'curriculum-years', 'aria-label': 'School year' },
-    ['3', '5'].map((year) => el('a', {
-      href: url(year, slug), 'aria-current': year === active ? 'page' : null,
-    }, `Year ${year}`)));
+    ['kindergarten', '3', '5'].map((year) => el('a', {
+      href: url(year, year === 'kindergarten' ? undefined : slug),
+      'aria-current': year === active ? 'page' : null,
+    }, year === 'kindergarten' ? 'Kindergarten' : `Year ${year}`)));
 }
 
 function lessonCatalogue(year, lessons, completed, projectsOnly = false) {
