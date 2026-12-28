@@ -5,12 +5,14 @@ import { el, clear } from './dom.js';
 import * as views from './views.js';
 import * as game from './game.js';
 import { curriculumLabView, curriculumPlanView, curriculumPuzzleView, curriculumView } from './curriculum.js';
+import { kindergartenView } from './kindergarten.js';
 
 const main = document.getElementById('main');
 const searchInput = document.getElementById('q');
 const suggestBox = document.getElementById('suggest');
 
 const ROUTES = [
+  [/^\/curriculum\/kindergarten(?:\/([a-z0-9-]+))?$/, (m) => kindergartenView(m[1])],
   [/^\/?$/,                       () => views.homeView()],
   [/^\/curriculum\/(3|5)\/plan(?:\/([1-9]\d?)(?:\/([a-z0-9-]+))?)?$/, (m) => curriculumPlanView(m[1], m[2], m[3])],
   [/^\/curriculum\/(3|5)\/lab(?:\/([a-z0-9-]+))?$/, (m) => curriculumLabView(m[1], m[2])],
@@ -38,7 +40,7 @@ const ROUTES = [
 
 const TABS = [
   ['#/', 'Home'],
-  ['#/curriculum', 'Years 3 & 5'],
+  ['#/curriculum', 'School years'],
   ['#/trails', 'Explorer Trails'],
   ['#/categories', 'Browse'],
   ['#/timeline', 'Timeline'],

@@ -87,7 +87,7 @@ export async function homeView() {
 
   root.append(el('section', { class: 'band' }, wrap(
     el('a', { class: 'curriculum-entry', href: '#/curriculum' },
-      el('span', {}, el('strong', {}, 'Australian Curriculum · Years 3 & 5'),
+      el('span', {}, el('strong', {}, 'Australian Curriculum · Kindergarten, Year 3 & Year 5'),
         el('span', {}, 'Explore maths, science and more with short lessons and hands-on challenges.')),
       el('span', { 'aria-hidden': 'true' }, '→')),
   )));
@@ -200,6 +200,7 @@ function stat(value, label) {
    fewer choices, larger targets and a clear first thing to do. */
 
 const KID_TILES = [
+  { href: '#/curriculum/kindergarten', icon: '🪁', title: 'Kindergarten', sub: 'Play with sounds, numbers and pictures', pal: 'amber' },
   { href: '#/curriculum', icon: '💡', title: 'Years 3 & 5', sub: 'Find a lesson or challenge', pal: 'teal' },
   { href: '#/trails', icon: '🧭', title: 'Explorer Trails', sub: 'Quizzes and badges', pal: 'teal' },
   { href: '#/random', icon: '🎲', title: 'Surprise me', sub: 'Something random', pal: 'violet' },

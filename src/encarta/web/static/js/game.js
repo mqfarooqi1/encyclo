@@ -255,7 +255,7 @@ export function stopSpeech() {
   speaking = null;
 }
 
-export function readAloudButton(getText, label = 'Read aloud') {
+export function readAloudButton(getText, label = 'Read aloud', { localOnly = false, rate } = {}) {
   const button = el('button', { class: 'aloud', type: 'button', 'aria-pressed': 'false' },
     el('span', { 'aria-hidden': 'true' }, '🔊'), el('span', {}, label));
 
@@ -273,13 +273,24 @@ export function readAloudButton(getText, label = 'Read aloud') {
       button.lastChild.textContent = label;
       return;
     }
+    const voices = localOnly ? window.speechSynthesis.getVoices().filter((voice) =>
+      voice.localService && /^en(?:-|$)/i.test(voice.lang)) : [];
+    const voice = voices.find((item) => item.lang.toLowerCase() === 'en-au') ?? voices[0];
+    if (localOnly && !voice) {
+      button.lastChild.textContent = 'No offline voice';
+      button.title = 'Read the question together if your device has no offline English voice.';
+      return;
+    }
     const utterance = new SpeechSynthesisUtterance(getText());
-    utterance.rate = state.kids ? 0.88 : 1.0;
-    utterance.onend = () => {
-      speaking = null;
+    if (voice) utterance.voice = voice;
+    utterance.rate = rate ?? (state.kids ? 0.88 : 1.0);
+    function resetLabel(text) {
+      if (speaking === utterance) speaking = null;
       button.setAttribute('aria-pressed', 'false');
-      button.lastChild.textContent = label;
-    };
+      button.lastChild.textContent = text;
+    }
+    utterance.onend = () => resetLabel(label);
+    utterance.onerror = () => resetLabel(label);
     speaking = utterance;
     window.speechSynthesis.speak(utterance);
     button.setAttribute('aria-pressed', 'true');

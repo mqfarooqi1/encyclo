@@ -1,0 +1,943 @@
+[
+  {
+    "id": "star-count",
+    "topic": "numbers",
+    "title": "Count the stars",
+    "icon": "⭐",
+    "prompt": "Tap each star. How many stars are there?",
+    "choices": [
+      {
+        "label": "3"
+      },
+      {
+        "label": "2"
+      },
+      {
+        "label": "4"
+      }
+    ],
+    "answer": "3",
+    "hint": "Point to each star once.",
+    "feedback": "Three stars counted.",
+    "play": "Clap three times together. Count each clap.",
+    "scene": {
+      "icon": "⭐",
+      "count": 3,
+      "item": "Star"
+    }
+  },
+  {
+    "id": "apple-basket",
+    "topic": "numbers",
+    "title": "The apple basket",
+    "icon": "🍎",
+    "prompt": "How many apples are in the basket?",
+    "choices": [
+      {
+        "label": "6"
+      },
+      {
+        "label": "5"
+      },
+      {
+        "label": "7"
+      }
+    ],
+    "answer": "6",
+    "hint": "Touch each apple as you count.",
+    "feedback": "There are six apples.",
+    "play": "Put six socks in a pile. Move one at a time and count again.",
+    "scene": {
+      "icon": "🍎",
+      "count": 6,
+      "item": "Apple"
+    }
+  },
+  {
+    "id": "empty-nest",
+    "topic": "numbers",
+    "title": "The empty nest",
+    "icon": "🪺",
+    "prompt": "The birds flew away. How many birds are in the nest now?",
+    "choices": [
+      {
+        "label": "0"
+      },
+      {
+        "label": "1"
+      },
+      {
+        "label": "2"
+      }
+    ],
+    "answer": "0",
+    "hint": "Look for a bird in the nest.",
+    "feedback": "There are zero. Zero means none.",
+    "play": "Put two toys on a chair. Take both away. Say how many are left.",
+    "scene": {
+      "words": "An empty nest",
+      "icons": [
+        "🪺"
+      ]
+    }
+  },
+  {
+    "id": "more-picnic-fruit",
+    "topic": "numbers",
+    "title": "Which picnic plate has more?",
+    "icon": "🍓",
+    "prompt": "Which plate has more pieces of fruit?",
+    "choices": [
+      {
+        "label": "Strawberries",
+        "icon": "🍓🍓🍓🍓",
+        "alt": "Strawberries, four pieces"
+      },
+      {
+        "label": "Bananas",
+        "icon": "🍌🍌",
+        "alt": "Bananas, two pieces"
+      }
+    ],
+    "answer": "Strawberries",
+    "hint": "Count each group. Four comes after two.",
+    "feedback": "Four strawberries are more than two bananas.",
+    "play": "Make two piles of pencils, one with three and one with five. Point to the bigger group."
+  },
+  {
+    "id": "join-the-ducks",
+    "topic": "numbers",
+    "title": "Ducks meet at the pond",
+    "icon": "🦆",
+    "prompt": "Two ducks meet three more ducks. How many ducks are together?",
+    "choices": [
+      {
+        "label": "5"
+      },
+      {
+        "label": "4"
+      },
+      {
+        "label": "6"
+      }
+    ],
+    "answer": "5",
+    "hint": "Start at two. Count on three more.",
+    "feedback": "Two and three make five.",
+    "play": "Put two socks beside three socks. Move them into one pile and count.",
+    "scene": {
+      "words": "Two ducks, then three more ducks",
+      "icons": [
+        "🦆",
+        "🦆",
+        "➕",
+        "🦆",
+        "🦆",
+        "🦆"
+      ]
+    }
+  },
+  {
+    "id": "share-the-crackers",
+    "topic": "numbers",
+    "title": "One for you, one for me",
+    "icon": "🫓",
+    "prompt": "Share four crackers equally between two toys. How many does each toy get?",
+    "choices": [
+      {
+        "label": "2"
+      },
+      {
+        "label": "1"
+      },
+      {
+        "label": "3"
+      }
+    ],
+    "answer": "2",
+    "hint": "Give each toy one before giving anyone another.",
+    "feedback": "Each toy gets two crackers.",
+    "play": "Use four paper squares. Give one to each toy, then one more to each.",
+    "scene": {
+      "words": "Four crackers",
+      "icons": [
+        "🫓",
+        "🫓",
+        "🫓",
+        "🫓"
+      ]
+    }
+  },
+  {
+    "id": "first-sound-sun",
+    "topic": "sounds",
+    "title": "Same sound as sun",
+    "icon": "☀️",
+    "prompt": "Which starts like sun?",
+    "choices": [
+      {
+        "label": "Sock",
+        "icon": "🧦"
+      },
+      {
+        "label": "Cat",
+        "icon": "🐱"
+      },
+      {
+        "label": "Dog",
+        "icon": "🐶"
+      }
+    ],
+    "answer": "Sock",
+    "hint": "Say sun slowly. Listen to the first sound.",
+    "feedback": "Sun and sock have the same first sound.",
+    "play": "Say sun and sock together. Find another word that begins the same way."
+  },
+  {
+    "id": "first-sound-moon",
+    "topic": "sounds",
+    "title": "Same sound as moon",
+    "icon": "🌙",
+    "prompt": "Which starts like moon?",
+    "choices": [
+      {
+        "label": "Mouse",
+        "icon": "🐭"
+      },
+      {
+        "label": "Leaf",
+        "icon": "🍃"
+      },
+      {
+        "label": "Fish",
+        "icon": "🐟"
+      }
+    ],
+    "answer": "Mouse",
+    "hint": "Say moon slowly. Start with your lips together.",
+    "feedback": "Moon and mouse begin with the same sound.",
+    "play": "Draw a moon and a mouse. Say both words as you point to them."
+  },
+  {
+    "id": "cat-and-hat",
+    "topic": "sounds",
+    "title": "A rhyme for cat",
+    "icon": "🐱",
+    "prompt": "Which word rhymes with cat?",
+    "choices": [
+      {
+        "label": "Hat",
+        "icon": "🧢"
+      },
+      {
+        "label": "Cup",
+        "icon": "🥤"
+      },
+      {
+        "label": "Dog",
+        "icon": "🐶"
+      }
+    ],
+    "answer": "Hat",
+    "hint": "Listen to the end of cat, then say hat.",
+    "feedback": "Cat and hat have the same ending sound.",
+    "play": "Say cat, hat and mat. Can you think of another rhyme?"
+  },
+  {
+    "id": "rainbow-claps",
+    "topic": "sounds",
+    "title": "Clap a word",
+    "icon": "🌈",
+    "prompt": "Say rain-bow. How many claps does it have?",
+    "choices": [
+      {
+        "label": "2"
+      },
+      {
+        "label": "1"
+      },
+      {
+        "label": "3"
+      }
+    ],
+    "answer": "2",
+    "hint": "Clap for rain. Clap for bow.",
+    "feedback": "Rainbow has two beats.",
+    "play": "Clap your name in parts. Ask a grown-up to clap theirs.",
+    "scene": {
+      "words": "A rainbow",
+      "icons": [
+        "🌈"
+      ]
+    }
+  },
+  {
+    "id": "find-small-m",
+    "topic": "sounds",
+    "title": "Big M, little m",
+    "icon": "🔤",
+    "prompt": "Which little letter matches big M?",
+    "choices": [
+      {
+        "label": "m"
+      },
+      {
+        "label": "s"
+      },
+      {
+        "label": "t"
+      }
+    ],
+    "answer": "m",
+    "hint": "The little letter has two humps.",
+    "feedback": "M and m are the same letter.",
+    "play": "Trace a big M and a little m with your finger."
+  },
+  {
+    "id": "boots-and-puddles",
+    "topic": "sounds",
+    "title": "Where did the puddle come from?",
+    "icon": "🥾",
+    "prompt": "Jo put on boots. Outside, Jo jumped in a puddle. What could have made the puddle?",
+    "choices": [
+      {
+        "label": "Rain",
+        "icon": "🌧️"
+      },
+      {
+        "label": "A dry towel",
+        "icon": "🧻"
+      },
+      {
+        "label": "A sunny picture",
+        "icon": "🖼️"
+      }
+    ],
+    "answer": "Rain",
+    "hint": "A puddle is a little pool of water.",
+    "feedback": "Rain can collect on the ground and make puddles.",
+    "play": "Tell the story again. Say what Jo did first and what Jo did next."
+  },
+  {
+    "id": "round-without-corners",
+    "topic": "shapes",
+    "title": "A shape with no corners",
+    "icon": "🟠",
+    "prompt": "Which shape is round with no corners?",
+    "choices": [
+      {
+        "label": "Circle",
+        "shape": "circle"
+      },
+      {
+        "label": "Square",
+        "shape": "square"
+      },
+      {
+        "label": "Triangle",
+        "shape": "triangle"
+      }
+    ],
+    "answer": "Circle",
+    "hint": "Trace the outline with your finger. Does it have a point?",
+    "feedback": "A circle goes round without any corners.",
+    "play": "Find something round, like the top of a cup. Trace the edge in the air."
+  },
+  {
+    "id": "three-corner-shape",
+    "topic": "shapes",
+    "title": "A shape with three corners",
+    "icon": "🔺",
+    "prompt": "Which shape has three corners?",
+    "choices": [
+      {
+        "label": "Triangle",
+        "shape": "triangle"
+      },
+      {
+        "label": "Circle",
+        "shape": "circle"
+      },
+      {
+        "label": "Square",
+        "shape": "square"
+      }
+    ],
+    "answer": "Triangle",
+    "hint": "Point to each corner as you count.",
+    "feedback": "A triangle has three corners.",
+    "play": "Draw a triangle pointing up. Turn the page. Is it still a triangle?"
+  },
+  {
+    "id": "picnic-pattern",
+    "topic": "shapes",
+    "title": "Finish the fruit pattern",
+    "icon": "🍌",
+    "prompt": "Apple, banana, apple, banana. What comes next?",
+    "choices": [
+      {
+        "label": "Apple",
+        "icon": "🍎"
+      },
+      {
+        "label": "Banana",
+        "icon": "🍌"
+      },
+      {
+        "label": "Pear",
+        "icon": "🍐"
+      }
+    ],
+    "answer": "Apple",
+    "hint": "Start the same two-fruit group again.",
+    "feedback": "The pattern repeats apple, banana. An apple comes next.",
+    "play": "Make a pattern with a spoon and a fork. Ask someone to put the next one down.",
+    "scene": {
+      "words": "Apple, banana, apple, banana, blank",
+      "icons": [
+        "🍎",
+        "🍌",
+        "🍎",
+        "🍌",
+        "❔"
+      ]
+    }
+  },
+  {
+    "id": "two-circles-and-a-square",
+    "topic": "shapes",
+    "title": "Finish the shape parade",
+    "icon": "🟩",
+    "prompt": "Two circles, one square, two circles. What comes next?",
+    "choices": [
+      {
+        "label": "Square",
+        "shape": "square"
+      },
+      {
+        "label": "Circle",
+        "shape": "circle"
+      },
+      {
+        "label": "Triangle",
+        "shape": "triangle"
+      }
+    ],
+    "answer": "Square",
+    "hint": "Look for the group of three at the start.",
+    "feedback": "Two circles and one square repeat. The next shape is a square.",
+    "play": "Make this pattern with two taps and one clap. Repeat it slowly together.",
+    "scene": {
+      "words": "Circle, circle, square, circle, circle, blank",
+      "icons": [
+        "🟢",
+        "🟢",
+        "🟦",
+        "🟢",
+        "🟢",
+        "❔"
+      ]
+    }
+  },
+  {
+    "id": "teddy-under-chair",
+    "topic": "shapes",
+    "title": "Where is teddy?",
+    "icon": "🧸",
+    "prompt": "Teddy is on the floor, below the chair seat. Where is teddy?",
+    "choices": [
+      {
+        "label": "Under the chair",
+        "icon": "⬇️"
+      },
+      {
+        "label": "On the chair",
+        "icon": "⬆️"
+      },
+      {
+        "label": "Next to the chair",
+        "icon": "➡️"
+      }
+    ],
+    "answer": "Under the chair",
+    "hint": "The chair seat is above teddy.",
+    "feedback": "Teddy is under the chair.",
+    "play": "Put a toy under, beside and on top of a box. Say where it is each time."
+  },
+  {
+    "id": "longest-ribbon",
+    "topic": "shapes",
+    "title": "Find the longest strip",
+    "icon": "📏",
+    "prompt": "Which strip goes the farthest from end to end?",
+    "choices": [
+      {
+        "label": "Strip B",
+        "shape": "long",
+        "alt": "Strip B, five units long"
+      },
+      {
+        "label": "Strip A",
+        "shape": "short",
+        "alt": "Strip A, two units long"
+      },
+      {
+        "label": "Strip C",
+        "shape": "medium",
+        "alt": "Strip C, three units long"
+      }
+    ],
+    "answer": "Strip B",
+    "hint": "Look at how far each coloured strip reaches.",
+    "feedback": "Strip B is the longest.",
+    "play": "Put two pencils next to each other. Line up one end before you compare."
+  },
+  {
+    "id": "seed-or-stone",
+    "topic": "explore",
+    "title": "A little seed",
+    "icon": "🌱",
+    "prompt": "Which could grow into a plant?",
+    "choices": [
+      {
+        "label": "A seed",
+        "icon": "🌰"
+      },
+      {
+        "label": "A rock",
+        "icon": "🪨"
+      },
+      {
+        "label": "A spoon",
+        "icon": "🥄"
+      }
+    ],
+    "answer": "A seed",
+    "hint": "A new plant can start inside a seed.",
+    "feedback": "A seed can grow when it gets what it needs.",
+    "play": "Draw a seed, then draw a tiny plant coming out of it."
+  },
+  {
+    "id": "leaf-clue",
+    "topic": "explore",
+    "title": "Look closely at a leaf",
+    "icon": "🍃",
+    "prompt": "You notice lines on a leaf. Which is a clue you can see?",
+    "choices": [
+      {
+        "label": "The leaf has lines.",
+        "icon": "🍃"
+      },
+      {
+        "label": "The plant is happy.",
+        "icon": "🙂"
+      },
+      {
+        "label": "The leaf likes rain.",
+        "icon": "🌧️"
+      }
+    ],
+    "answer": "The leaf has lines.",
+    "hint": "Choose the thing you can point to with your finger.",
+    "feedback": "The lines are something you can see.",
+    "play": "Use a grown-up’s plant or a picture. Show one thing you can see on a leaf."
+  },
+  {
+    "id": "toy-push",
+    "topic": "explore",
+    "title": "Get the toy moving",
+    "icon": "🚗",
+    "prompt": "A toy car is beside your hand. What can make it roll away?",
+    "choices": [
+      {
+        "label": "A push",
+        "icon": "➡️"
+      },
+      {
+        "label": "A wave",
+        "icon": "👋"
+      },
+      {
+        "label": "A smile",
+        "icon": "🙂"
+      }
+    ],
+    "answer": "A push",
+    "hint": "Your hand needs to touch the car to push it.",
+    "feedback": "A gentle push can make the car roll away.",
+    "play": "Push a toy car gently on a clear floor. Watch where it stops."
+  },
+  {
+    "id": "cloth-or-lid",
+    "topic": "explore",
+    "title": "The little spill",
+    "icon": "💧",
+    "prompt": "Which could soak up a small drop of water?",
+    "choices": [
+      {
+        "label": "A cloth",
+        "icon": "🧽"
+      },
+      {
+        "label": "A plastic lid",
+        "icon": "🔘"
+      },
+      {
+        "label": "A metal spoon",
+        "icon": "🥄"
+      }
+    ],
+    "answer": "A cloth",
+    "hint": "One choice can hold water inside it.",
+    "feedback": "A cloth soaks up the drop. Water can stay on top of a spoon or lid.",
+    "play": "With a grown-up, put one drop on cloth and one on a lid. See what changes."
+  },
+  {
+    "id": "shadow-clue",
+    "topic": "explore",
+    "title": "Something follows your toy",
+    "icon": "🔦",
+    "prompt": "A torch shines on a solid toy. What can you see behind the toy?",
+    "choices": [
+      {
+        "label": "A shadow",
+        "icon": "⬛"
+      },
+      {
+        "label": "A second toy",
+        "icon": "🧸"
+      },
+      {
+        "label": "A puddle",
+        "icon": "💧"
+      }
+    ],
+    "answer": "A shadow",
+    "hint": "The toy gets in the way of some of the light.",
+    "feedback": "The toy blocks light and makes a shadow.",
+    "play": "With a grown-up, point a torch at a toy on a table. Keep the light away from eyes."
+  },
+  {
+    "id": "rainy-window",
+    "topic": "explore",
+    "title": "A clue on the window",
+    "icon": "🌧️",
+    "prompt": "Which clue could show it is raining outside?",
+    "choices": [
+      {
+        "label": "Drops are falling past the window.",
+        "icon": "💧"
+      },
+      {
+        "label": "A toy is on the floor.",
+        "icon": "🧸"
+      },
+      {
+        "label": "A pencil is on the table.",
+        "icon": "✏️"
+      }
+    ],
+    "answer": "Drops are falling past the window.",
+    "hint": "Look for water falling outdoors.",
+    "feedback": "Falling drops are a clue that it could be raining.",
+    "play": "Look out a window with a grown-up. Say one thing you notice about the weather."
+  },
+  {
+    "id": "tap-and-clap",
+    "topic": "make",
+    "title": "Keep the beat going",
+    "icon": "👏",
+    "prompt": "Tap, clap, tap, clap. What comes next?",
+    "choices": [
+      {
+        "label": "Tap",
+        "icon": "☝️"
+      },
+      {
+        "label": "Clap",
+        "icon": "👏"
+      },
+      {
+        "label": "Wave",
+        "icon": "👋"
+      }
+    ],
+    "answer": "Tap",
+    "hint": "Start the same two moves again.",
+    "feedback": "Tap comes next in the tap, clap pattern.",
+    "play": "Make a new two-move pattern with a partner.",
+    "scene": {
+      "words": "Tap, clap, tap, clap, blank",
+      "icons": [
+        "☝️",
+        "👏",
+        "☝️",
+        "👏",
+        "❔"
+      ]
+    }
+  },
+  {
+    "id": "wide-base",
+    "topic": "make",
+    "title": "Build a steady tower",
+    "icon": "🧱",
+    "prompt": "Which block is a good base for a small tower?",
+    "choices": [
+      {
+        "label": "A wide flat block",
+        "icon": "🟫"
+      },
+      {
+        "label": "A round ball",
+        "icon": "⚽"
+      },
+      {
+        "label": "A tiny block on its corner",
+        "icon": "🔹"
+      }
+    ],
+    "answer": "A wide flat block",
+    "hint": "A base needs to sit flat on the floor.",
+    "feedback": "A wide flat base helps the tower stay steady.",
+    "play": "Try two short towers with big blocks. Compare how they stand."
+  },
+  {
+    "id": "fold-a-book",
+    "topic": "make",
+    "title": "Make a tiny book",
+    "icon": "📘",
+    "prompt": "You want paper to open like a book. What can you do first?",
+    "choices": [
+      {
+        "label": "Fold the paper in half.",
+        "icon": "📄"
+      },
+      {
+        "label": "Put the paper in water.",
+        "icon": "💧"
+      },
+      {
+        "label": "Roll it into a ball.",
+        "icon": "⚪"
+      }
+    ],
+    "answer": "Fold the paper in half.",
+    "hint": "Think about what joins the two sides of a book.",
+    "feedback": "A fold joins the sides so the paper can open.",
+    "play": "Fold paper in half. Draw a cover and one picture inside."
+  },
+  {
+    "id": "slow-like-a-turtle",
+    "topic": "make",
+    "title": "Move like a turtle",
+    "icon": "🐢",
+    "prompt": "Which move could you use to pretend you are a slow turtle?",
+    "choices": [
+      {
+        "label": "Take slow steps.",
+        "icon": "🐢"
+      },
+      {
+        "label": "Rush across the room.",
+        "icon": "💨"
+      },
+      {
+        "label": "Jump very fast.",
+        "icon": "⬆️"
+      }
+    ],
+    "answer": "Take slow steps.",
+    "hint": "A turtle in this pretend game is taking its time.",
+    "feedback": "Slow steps help show your pretend turtle.",
+    "play": "On a clear spot, take three slow steps. Try slow finger steps if you prefer to sit."
+  },
+  {
+    "id": "round-print",
+    "topic": "make",
+    "title": "Make a round print",
+    "icon": "🎨",
+    "prompt": "Which edge could help you trace a circle?",
+    "choices": [
+      {
+        "label": "The top of a cup",
+        "icon": "🥤"
+      },
+      {
+        "label": "The edge of a square block",
+        "icon": "🟫"
+      },
+      {
+        "label": "One straight ruler edge",
+        "icon": "📏"
+      }
+    ],
+    "answer": "The top of a cup",
+    "hint": "Look for a round edge.",
+    "feedback": "The top of the cup has a round edge.",
+    "play": "Put a cup on paper and trace around it with a pencil."
+  },
+  {
+    "id": "puppet-tells-a-story",
+    "topic": "make",
+    "title": "Make a puppet say hello",
+    "icon": "🧸",
+    "prompt": "How could you show a puppet greeting another puppet?",
+    "choices": [
+      {
+        "label": "Make it wave and say hello.",
+        "icon": "👋"
+      },
+      {
+        "label": "Hide it in a box.",
+        "icon": "📦"
+      },
+      {
+        "label": "Leave the room.",
+        "icon": "🚪"
+      }
+    ],
+    "answer": "Make it wave and say hello.",
+    "hint": "Think about what you might do when you greet someone.",
+    "feedback": "A wave and a greeting can start your pretend scene.",
+    "play": "Use two socks or two toys as puppets. Let each say hello in turn."
+  },
+  {
+    "id": "name-a-feeling",
+    "topic": "friends",
+    "title": "A lost toy",
+    "icon": "🧸",
+    "prompt": "Ali says, “I feel like crying. I cannot find my toy.” How might Ali feel?",
+    "choices": [
+      {
+        "label": "Sad",
+        "icon": "😢"
+      },
+      {
+        "label": "Excited",
+        "icon": "🤩"
+      },
+      {
+        "label": "Sleepy",
+        "icon": "😴"
+      }
+    ],
+    "answer": "Sad",
+    "hint": "Listen to what Ali says about crying and the lost toy.",
+    "feedback": "Sad could fit how Ali feels. You can ask Ali what would help.",
+    "play": "Take turns naming a feeling while moving a toy. Ask what could help that toy."
+  },
+  {
+    "id": "take-a-turn",
+    "topic": "friends",
+    "title": "Two friends, one truck",
+    "icon": "🚚",
+    "prompt": "Two friends want the same toy truck. What could they try?",
+    "choices": [
+      {
+        "label": "Take turns.",
+        "icon": "🤝"
+      },
+      {
+        "label": "Grab it.",
+        "icon": "✊"
+      },
+      {
+        "label": "Hide it.",
+        "icon": "📦"
+      }
+    ],
+    "answer": "Take turns.",
+    "hint": "Find a way both people get a chance.",
+    "feedback": "Taking turns gives both friends time with the truck.",
+    "play": "Roll a ball back and forth with someone. Say “your turn” each time."
+  },
+  {
+    "id": "invite-a-friend",
+    "topic": "friends",
+    "title": "Room for one more",
+    "icon": "👋",
+    "prompt": "A child is watching your game. What could you say to invite them?",
+    "choices": [
+      {
+        "label": "Would you like to play with us?"
+      },
+      {
+        "label": "You have to watch."
+      },
+      {
+        "label": "Only I can play."
+      }
+    ],
+    "answer": "Would you like to play with us?",
+    "hint": "An invitation gives them a choice.",
+    "feedback": "Asking kindly gives them a chance to join.",
+    "play": "Ask a toy to join a pretend game. Show the toy one rule."
+  },
+  {
+    "id": "ask-for-help",
+    "topic": "friends",
+    "title": "The lid will not open",
+    "icon": "🫙",
+    "prompt": "Your lunch box lid is stuck. What could you say to a grown-up you know?",
+    "choices": [
+      {
+        "label": "Can you help me open it, please?"
+      },
+      {
+        "label": "I will hide my lunch box."
+      },
+      {
+        "label": "I do not need anyone."
+      }
+    ],
+    "answer": "Can you help me open it, please?",
+    "hint": "Use words to tell them what you need.",
+    "feedback": "Asking for help tells a grown-up what is hard right now.",
+    "play": "Pretend a toy needs help with a lid. Practise asking for help politely."
+  },
+  {
+    "id": "a-quiet-place",
+    "topic": "friends",
+    "title": "Too noisy at the table",
+    "icon": "👂",
+    "prompt": "The table is noisy. Sam wants somewhere quieter. What could help?",
+    "choices": [
+      {
+        "label": "Ask a grown-up to help find a quiet spot."
+      },
+      {
+        "label": "Make even more noise."
+      },
+      {
+        "label": "Tell Sam to stop talking."
+      }
+    ],
+    "answer": "Ask a grown-up to help find a quiet spot.",
+    "hint": "Think about Sam’s need for a quieter place.",
+    "feedback": "A grown-up can help Sam find a place that feels more comfortable.",
+    "play": "Draw or point to a spot where you like to sit quietly."
+  },
+  {
+    "id": "ask-how-they-feel",
+    "topic": "friends",
+    "title": "Find out how a friend feels",
+    "icon": "💬",
+    "prompt": "A friend is quiet today. How can you find out how they feel?",
+    "choices": [
+      {
+        "label": "Ask them gently."
+      },
+      {
+        "label": "Guess and tell everyone."
+      },
+      {
+        "label": "Decide from their shoes."
+      }
+    ],
+    "answer": "Ask them gently.",
+    "hint": "Being quiet can mean many things.",
+    "feedback": "A gentle question lets your friend tell you if they want to.",
+    "play": "Practise asking a toy, “How are you feeling?” Let it answer in its own time."
+  }
+]

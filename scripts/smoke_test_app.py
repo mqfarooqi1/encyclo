@@ -150,7 +150,7 @@ def _run_checks() -> None:
         _check("curriculum styles are wired into the app", b"/css/curriculum.css" in response.read())
     with urllib.request.urlopen(f"{BASE}/js/curriculum.js", timeout=10) as response:
         _check("serves the curriculum module", "javascript" in response.headers["Content-Type"])
-    for module in ("maths-practice", "lesson-models", "study-plan", "investigations", "puzzles"):
+    for module in ("maths-practice", "lesson-models", "study-plan", "investigations", "puzzles", "kindergarten"):
         with urllib.request.urlopen(f"{BASE}/js/{module}.js", timeout=10) as response:
             _check(f"serves the {module} module", "javascript" in response.headers["Content-Type"])
     with urllib.request.urlopen(f"{BASE}/curriculum/study-weeks.json", timeout=10) as response:
@@ -159,6 +159,10 @@ def _run_checks() -> None:
         investigations = json.load(response)
     with urllib.request.urlopen(f"{BASE}/curriculum/puzzles.json", timeout=10) as response:
         puzzles = json.load(response)
+    with urllib.request.urlopen(f"{BASE}/curriculum/kindergarten.json", timeout=10) as response:
+        kindergarten = json.load(response)
+    _check("bundles 36 Kindergarten activities in six topics",
+           len(kindergarten) == 36 and len({activity["topic"] for activity in kindergarten}) == 6)
     with urllib.request.urlopen(f"{BASE}/media/fieldwork-desk.webp", timeout=10) as response:
         _check("bundles the fieldwork artwork", response.headers["Content-Type"] == "image/webp"
                and response.read(12)[8:12] == b"WEBP")
